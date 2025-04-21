@@ -71,34 +71,34 @@ selectedState: string = '';
 
 constructor(private sanitizer: DomSanitizer) {}
 
-ngOnInit(){
-  this.states = [...new Set(this.BRANCH_LOCATIONS.map((branch:any) => this.getStateFromAddress(branch.address)))] as string[];
+ngOnInit() {
+  this.states = [...new Set(this.BRANCH_LOCATIONS.map((branch: any) => this.getStateFromAddress(branch.address)))] as string[];
+
   if (navigator.geolocation) {
     navigator.geolocation.getCurrentPosition(position => {
-      const userLat = position.coords.latitude;
-      const userLng = position.coords.longitude;
-      console.log(userLat,'userLat...');
-      console.log(userLng,'userLng..');
-      
-      this.userLat = userLat;
-      this.userLng = userLng;
-      // Determine nearest location from `locations`
+      this.userLat = position.coords.latitude;
+      this.userLng = position.coords.longitude;
+
+      // Find nearest branch directly
       let minDistance = Infinity;
-      let nearest = '';
+      let nearestBranch = this.BRANCH_LOCATIONS[0];
+
       for (let loc of this.BRANCH_LOCATIONS) {
-        const distance = this.getDistance(userLat, userLng, loc.lat, loc.lng);
+        const distance = this.getDistance(this.userLat, this.userLng, loc.lat, loc.lng);
         if (distance < minDistance) {
           minDistance = distance;
-          nearest = loc.name;
+          nearestBranch = loc;
         }
       }
-      // Dynamically set the flag to true for ngIf
-      (this as any)[nearest] = true;
-      // Also find and set the nearestBranch from BRANCH_LOCATIONS
-      this.findNearestBranch();
+
+      // Set nearestBranch and update map
+      this.nearestBranch = nearestBranch;
+      const url = `https://maps.google.com/maps?q=${nearestBranch.lat},${nearestBranch.lng}&z=15&output=embed`;
+      this.mapUrl = this.sanitizer.bypassSecurityTrustResourceUrl(url);
     });
   }
 }
+
 
 selectBranch(branch: any) {
   this.nearestBranch['key'] = branch.key;
@@ -155,18 +155,18 @@ getStateFromAddress(address: string): string {
 }
 
 onStateChange(event: Event) {
+  console.log(event,'event..');
   const selectElement = event.target as HTMLSelectElement;
   this.selectedState = selectElement.value;
-
   this.locations = this.BRANCH_LOCATIONS.filter(
     (branch:any) => this.getStateFromAddress(branch.address) === this.selectedState
   );
 }
 
 onLocationChange(event: Event) {
+  console.log(event,'event..');
   const selectElement = event.target as HTMLSelectElement;
   const locationKey = selectElement.value;
-
   // this.selectedLocation = this.BRANCH_LOCATIONS.find((loc:any) => loc.key === locationKey);
   this.nearestBranch = this.BRANCH_LOCATIONS.find((loc:any) => loc.key === locationKey);
 }

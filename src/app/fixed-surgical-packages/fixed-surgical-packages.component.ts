@@ -12,24 +12,6 @@ export class FixedSurgicalPackagesComponent {
   surgicalPackages: { [key: string]: any[] } = {};
   packages: any[] = [];
 
-  fixed_surgical_paclages = [
-    {
-      id:1,
-      name: 'Knee Replacement Surgery',
-      price: '1,49,000/-',
-      img: 'assets/images/knee-thumb.jpg',
-      desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio...'
-    },
-
-  ]
-
-  surgeryPackages = Array(9).fill({
-    name: 'Knee Replacement Surgery',
-    price: '1,49,000/-',
-    img: 'assets/images/knee-thumb.jpg',
-    desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio...'
-  });
-
 constructor(private http: HttpClient) {}
 ngOnInit(): void {
   this.getFixedSurgicalJsonData();
