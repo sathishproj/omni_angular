@@ -60,6 +60,15 @@ selectedState: string = '';
       phone:'1234567889'
     },
     {
+      key: 'vizag',
+      name: 'OMNI RK Multi Specialty Hospital',
+      lat: 17.7183946,
+      lng: 83.3111361,
+      address: 'RK Beach Rd, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530003',
+      phone: '1234567890',
+      iframeUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.5565941356035!2d83.3111361!3d17.7183946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a394315b6aa6577%3A0x3699aded6ece84dd!2sOMNI%20RK%20Multi%20Specialty%20Hospital!5e0!3m2!1sen!2sin!4v1745143810828!5m2!1sen!2sin'
+    },    
+    {
       key: 'giggles',
       name: 'Giggles by Omni RK',
       lat: 17.718362979950925,
@@ -81,13 +90,17 @@ ngOnInit() {
 
       // Find nearest branch directly
       let minDistance = Infinity;
-      let nearestBranch = this.BRANCH_LOCATIONS[0];
+      let nearestBranch = this.BRANCH_LOCATIONS[0]
+      console.log(nearestBranch,'nearestBranch111');
+      ;
 
       for (let loc of this.BRANCH_LOCATIONS) {
         const distance = this.getDistance(this.userLat, this.userLng, loc.lat, loc.lng);
         if (distance < minDistance) {
           minDistance = distance;
           nearestBranch = loc;
+          console.log(nearestBranch,'nearestBranch..');
+          
         }
       }
 
@@ -126,6 +139,8 @@ findNearestBranch() {
     if (distance < minDistance) {
       minDistance = distance;
       this.nearestBranch = branch;
+      console.log(this.nearestBranch,'nearestBranch');
+      
     }
   }
   if (this.nearestBranch) {
