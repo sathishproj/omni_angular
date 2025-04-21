@@ -47,10 +47,10 @@ selectedState: string = '';
       key: 'kothapet',
       name: 'OMNI Hospitals',
       lat: 17.3686691,
-      lng: 17.3686691,
+      lng: 78.538822, // ✅ Corrected
       address: 'Plot No.W-11,B-9, Sy. No.9/1/A Near SVC Cinema Theatre opp PVT Market Building Kothapet, Dilsukhnagar, Hyderabad, Telangana 500036',
-      phone:'1234567889'
-    },
+      phone: '1234567889'
+    },    
     {
       key: 'kurnool',
       name: 'OMNI Hospitals Kurnool',
