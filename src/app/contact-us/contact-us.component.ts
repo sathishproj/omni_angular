@@ -33,7 +33,8 @@ selectedState: string = '';
       lat: 17.485269683418686,
       lng: 78.4083654749371,
       address: 'Mumbai Hwy, opp. BIG BAZAR, Balaji Nagar, Kukatpally, Hyderabad, Telangana 500072',
-      phone:'1234567889'
+      phone:'1234567889',
+      img:"omni_kukkatpally_contact_us.svg"
     },
     {
       key: 'udai',
@@ -41,7 +42,8 @@ selectedState: string = '';
       lat:17.3969257,
       lng: 78.472412,
       address: '5-9-92/A/1, Chapel Rd, near Fateh Maidan, Fateh Maidan, Abids, Hyderabad, Telangana 500001',
-      phone:'1234567889'
+      phone:'1234567889',
+      img:"udai_omni.svg"
     },
     {
       key: 'kothapet',
@@ -49,7 +51,8 @@ selectedState: string = '';
       lat: 17.3686691,
       lng: 78.538822, // ✅ Corrected
       address: 'Plot No.W-11,B-9, Sy. No.9/1/A Near SVC Cinema Theatre opp PVT Market Building Kothapet, Dilsukhnagar, Hyderabad, Telangana 500036',
-      phone: '1234567889'
+      phone: '1234567889',
+      img:"kothapet_location_image.svg"
     },    
     {
       key: 'kurnool',
@@ -57,7 +60,8 @@ selectedState: string = '';
       lat: 15.823561600000001,
       lng: 78.0415378,
       address: '46/679-C, NH40, Budhawara Peta, Alluri Sitarama Raju Nagar, Kurnool, Andhra Pradesh 518002',
-      phone:'1234567889'
+      phone:'1234567889',
+      img:"kurnool_location_image.svg"
     },
     {
       key: 'vizag',
@@ -66,7 +70,8 @@ selectedState: string = '';
       lng: 83.3111361,
       address: 'RK Beach Rd, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530003',
       phone: '1234567890',
-      iframeUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.5565941356035!2d83.3111361!3d17.7183946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a394315b6aa6577%3A0x3699aded6ece84dd!2sOMNI%20RK%20Multi%20Specialty%20Hospital!5e0!3m2!1sen!2sin!4v1745143810828!5m2!1sen!2sin'
+      img:"vizag_location_image.svg"
+      // iframeUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.5565941356035!2d83.3111361!3d17.7183946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a394315b6aa6577%3A0x3699aded6ece84dd!2sOMNI%20RK%20Multi%20Specialty%20Hospital!5e0!3m2!1sen!2sin!4v1745143810828!5m2!1sen!2sin'
     },    
     {
       key: 'giggles',
@@ -74,7 +79,8 @@ selectedState: string = '';
       lat: 17.718362979950925,
       lng: 83.31482030053034,
       address: 'Beside Omni Hospitals, Waltair Main Rd, Opp Lions Club Of, Ram Nagar, Visakhapatnam, Andhra Pradesh 530002',
-      phone:'1234567889'
+      phone:'1234567889',
+      img:"giggles_vizag_location.svg"
     }
   ]
 
@@ -164,10 +170,12 @@ calculateDistance(lat1: number, lon1: number, lat2: number, lon2: number): numbe
   return R * c;
 }
 getStateFromAddress(address: string): string {
-  // Assumes state is the second last word in the address
   const parts = address.split(',');
-  return parts[parts.length - 2].trim();
+  const lastPart = parts[parts.length - 1].trim(); // "Telangana 500072" or "Andhra Pradesh 530003"
+  const stateName = lastPart.replace(/\d+/g, '').trim(); // Remove the pincode
+  return stateName;
 }
+
 
 onStateChange(event: Event) {
   console.log(event,'event..');
