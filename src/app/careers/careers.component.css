@@ -1,12 +1,6 @@
 .bg_lgt_blue{
 background-color: #008FD50D;
 }
-.dots-left::before, .dots-right::after {
-    content: '••';
-    color: #00aaff;
-    margin: 0 10px;
-    font-weight: bold;
-  }
   .border_gray{
     border:1px solid #666666;
   }
