@@ -22,6 +22,8 @@ import { BookAnAppointmentComponent } from './book-an-appointment/book-an-appoin
 import { BoardMembersComponent } from './board-members/board-members.component';
 import { FixedSurgicalPackagesComponent } from './fixed-surgical-packages/fixed-surgical-packages.component';
 import { ContactUsComponent } from './contact-us/contact-us.component';
+import { DoctorDetailsComponent } from './doctor-details/doctor-details.component';
+import { ThankYouComponent } from './thank-you/thank-you.component';
 
 const routes: Routes = [
   { path: '', redirectTo: 'home', pathMatch: 'full' },
@@ -46,6 +48,8 @@ const routes: Routes = [
   { path: 'board-members', component: BoardMembersComponent },
   { path: 'fixed-surgical-packages', component: FixedSurgicalPackagesComponent},
   { path: 'contact-us', component: ContactUsComponent},
+  { path: 'doctor-details', component: DoctorDetailsComponent},
+  { path: 'thank-you', component: ThankYouComponent},
   { path: '**', redirectTo: 'home', pathMatch: 'full' },
 ];
 

@@ -23,18 +23,19 @@
 .old-price {
     text-decoration: line-through;
     font-size: 18px;
+    color: rgba(0, 143, 213, 1);
 }
 
 .new-price {
     font-size: 25px;
     font-weight: bold;
-    color: black;
+    color: rgba(0, 143, 213, 1);
 }
 
 .discount {
     background: #8CC63F;
     color: white;
-    width: 80px;
+    width: 100px;
     border-radius: 5px;
     font-size: 18px;
     text-align: center;
@@ -86,6 +87,7 @@
     font-family: 'roboto';
     font-weight: 900;
     font-size: 17px;
+    color: #008FD5;
 }
 
 @media (max-width: 480px) {
@@ -168,4 +170,17 @@
 .selected_bg{
     background-color: #008FD5;
     color: white !important;
+}
+.quetion_txt{
+    color: rgba(0, 0, 0, 1);
+    font-family: 'Roboto';
+    font-weight: 500;
+    font-size: 18px;
+}
+.answer_txt{
+    color: rgba(130, 130, 130, 1);
+    font-family: 'Roboto';
+    font-weight: 500;
+    font-size: 14px;
+
 }

@@ -39,22 +39,21 @@ getHealthPackageDetails(){
 
 getDoctorsDetails(){
   this.http.get<any>('assets/json_data_files/depertment_details.json').subscribe(res => {
-    console.log(res,'ressss...');
-    
   })
 }
   ngOnDestroy() {
     this.renderer.setStyle(document.body, 'background-color', 'rgb(234, 232, 232)');
   }
   getDiscount(oldPrice: number, newPrice: number): string {
-
     return ((1 - newPrice / oldPrice) * 100).toFixed(0) + '% Off';
-
   }
   viewPackageDetails(selected_index: number) {
+    console.log(selected_index,'selected_index');
+    
     this.router.navigate(['/package-details'], {
       queryParams: {
         selected_Id: selected_index,
+        selected_loc:this.selected
       }
     });
   }
@@ -102,6 +101,8 @@ getDoctorsDetails(){
       this.displayAllPackages();
     } else {
       this.displayedPackages = this.allPackages[location] || [];
+      console.log(this.displayedPackages,'displayedPackages...');
+      
     }
   }
   displayAllPackages() {

@@ -85,7 +85,9 @@
     border: 1px solid #000;
     border-radius: 15px;
     position: relative;
-    background-color: #fff;
+    /* background-color: rgba(0, 143, 213, 1); */
+    /* color: white; */
+    font-weight: 900;
   }
 
   .contact-header {
@@ -93,9 +95,9 @@
     top: -18px;
     left: 50%;
     transform: translateX(-50%);
-    background-color: #fff;
+    background-color: white;
     padding: 0 100px;
-    border: 1px solid #000;
+    border: 1px solid rgb(8, 8, 8);
     border-radius: 25px;
   }
 
@@ -112,9 +114,9 @@
       top: -18px;
       left: 50%;
       transform: translateX(-50%);
-      background-color: #fff;
+      background-color: white;
       padding: 0 30px;
-      border: 1px solid #000;
+      border: 1px solid rgb(8, 8, 8);
       border-radius: 25px;
     }
 
@@ -241,7 +243,7 @@
 .form_label {
   /* color: rgba(130, 130, 130, 1); */
   font-size: 18px;
-  font-weight: 300;
+  font-weight: 500;
   font-family: 'Roboto', sans-serif;
 }
 
@@ -252,4 +254,8 @@
   font-family: 'Roboto', sans-serif;
   width: 100%;
   max-width: 550px;
+}
+textarea,
+input{
+  border: 1px solid #000;
 }

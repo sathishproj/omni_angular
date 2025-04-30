@@ -6,7 +6,7 @@
         "oldPrice": 20605,
         "newPrice": 6000,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       },
       {
         "id": 2,
@@ -14,7 +14,7 @@
         "oldPrice": 14555,
         "newPrice": 3999,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       }
     ],
     "Kothapet": [
@@ -24,7 +24,7 @@
         "oldPrice": 7755,
         "newPrice": 2999,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       }
     ],
     "Kukatpally": [
@@ -34,7 +34,7 @@
         "oldPrice": 4890,
         "newPrice": 1800,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       },
       {
         "id": 5,
@@ -42,7 +42,7 @@
         "oldPrice": 6310,
         "newPrice": 2500,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       }
     ],
     "Nampally": [
@@ -52,7 +52,7 @@
         "oldPrice": 2845,
         "newPrice": 999,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       }
     ],
     "Vizag": [
@@ -62,7 +62,7 @@
         "oldPrice": 6315,
         "newPrice": 2500,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       },
       {
         "id": 8,
@@ -70,7 +70,7 @@
         "oldPrice": 7660,
         "newPrice": 2500,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       }
     ],
     "Kurnool": [
@@ -80,7 +80,7 @@
         "oldPrice": 4095,
         "newPrice": 1800,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       },
       {
         "id": 10,
@@ -88,7 +88,7 @@
         "oldPrice": 3000,
         "newPrice": 1200,
         "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry...",
-        "image": "assets/health_checkup/whole_body_checkup.svg"
+        "image": "assets/health_checkup/health_checkup_package_dummy_assets.png"
       }
     ]
   }

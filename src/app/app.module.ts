@@ -34,6 +34,8 @@ import { BookAnAppointmentComponent } from './book-an-appointment/book-an-appoin
 import { BoardMembersComponent } from './board-members/board-members.component';
 import { FixedSurgicalPackagesComponent } from './fixed-surgical-packages/fixed-surgical-packages.component';
 import { ContactUsComponent } from './contact-us/contact-us.component';
+import { DoctorDetailsComponent } from './doctor-details/doctor-details.component';
+import { ThankYouComponent } from './thank-you/thank-you.component';
 
 @NgModule({
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
@@ -64,7 +66,9 @@ import { ContactUsComponent } from './contact-us/contact-us.component';
     // FixedSurgicalPackagesComponent,
     BoardMembersComponent,
     FixedSurgicalPackagesComponent,
-    ContactUsComponent
+    ContactUsComponent,
+    DoctorDetailsComponent,
+    ThankYouComponent
   ],
   imports: [
     BrowserModule,

@@ -1,225 +1,177 @@
-.head_bg {
-    background-color: #008FD5;
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
-    border-bottom-left-radius: 18px;
-    border-bottom-right-radius: 18px;
-}
-
-.package_box {
-    border: 2px solid #008FD5;
-    border-radius: 10px;
-}
-
-:host {
-    background-color: white;
-    display: block;
-}
-
-.head_text {
-    font-weight: 900;
-    font-size: 35px;
-    font-family: 'roboto';
-}
-
-.area_des_txt {
-    font-size: 15px;
-    font-family: 'roboto';
-    font-weight: 300;
-}
-
-.del_txt {
-    position: relative;
-    display: inline-block;
-    font-weight: 300;
-    font-size: 15px;
-    font-family: 'roboto';
-}
-
-.book_an_appointment {
-    border: 2px solid #FFFFFF;
-    color: #FFFFFF;
-    font-size: 20px;
+.package_title {
+    color: rgba(0, 143, 213, 1);
+    font-family: 'Roboto';
     font-weight: 500;
-    font-family: 'roboto';
+    font-size: 2.5rem;
 }
 
-.book_an_appointment:hover {
-    border: 2px solid #FFFFFF;
-    background-color: white;
-    color: #008FD5;
-}
-
-.del_txt::before {
-    content: "";
-    position: absolute;
-    top: 18px;
-    left: 0;
-    width: 100%;
-    height: 1px;
-    background-color: white;
-}
-
-.percentage_btn {
-    background-color: #8CC63F;
-    color: white;
-    font-size: 15px;
-    font-weight: 600;
-    font-family: 'roboto';
-}
-
-.discount_price {
+.package_price {
+    color: #000;
     font-weight: 700;
-    font-family: 'roboto';
-    font-size: 25px;
+    font-family: 'Roboto';
+    font-size: 2rem;
+}
+
+label {
+    color: #828282;
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: 'Roboto';
+}
+
+input.form-control {
+    border-radius: 5px;
+    padding: 8px;
+    border: 1px solid rgba(102, 102, 102, 1);
+}
+
+.img_border {
+    border-radius: 5px;
+    max-width: 100%;
+    height: auto;
+}
+
+.sub_btn {
+    background-color: rgba(0, 143, 213, 1);
+    color: #fff;
+    font-weight: 500;
+    font-family: 'Roboto';
+    padding: 10px 80px;
+    border-radius: 40px;
+    border: none;
+    font-size: 1rem;
+}
+
+
+.package-label {
+    background-color: #008fd5;
+    color: white;
+    font-weight: 500;
+    font-family: 'Roboto', sans-serif;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.custom-box-shadow {
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    background-color: white;
 }
 
 ul li {
-    color: #00699C;
-    font-weight: 400;
-    font-family: 'roboto';
-    font-size: 20px;
+    color: #555;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    font-family: 'Roboto', sans-serif;
 }
 
-.line {
-    width: 60px;
-    height: 3px;
+.translate-middle-y {
+    transform: translateY(-101%) !important;
 }
 
-.line-left {
-    background-color: #8CC63F;
-}
-
-.line-right {
-    background: #008FD5;
-}
-
-.package_text {
-    color: #000000;
-    font-size: 25px;
+.view_book_btn {
+    color: rgba(140, 198, 63, 1);
+    font-family: 'Roboto';
+    font-size: 8px;
     font-weight: 500;
-    font-family: 'roboto';
-    text-transform: uppercase;
+    border: 1px solid rgba(140, 198, 63, 1);
+    border-radius: 10px;
+    background-color: white;
+    padding: 8px 25px;
 }
 
-
-
-@media (max-width: 768px) {
-
-    .head_text,
-    .package_text {
-        font-size: 20px;
-    }
-
-    ul li {
-        font-size: 15px;
-    }
-
-    .discount_price {
-        font-size: 16px;
-    }
-
-    .area_des_txt,
-    .percentage_btn,
-    .btn {
-        font-size: 12px;
-    }
+.view_book_btn:hover {
+    color: white;
+    font-family: 'Roboto';
+    font-size: 8px;
+    font-weight: 500;
+    border: 1px solid rgba(140, 198, 63, 1);
+    border-radius: 10px;
+    background-color: rgba(140, 198, 63, 1);
+    padding: 8px 25px;
 }
 
-@media (max-width: 480px) {
-    .w_dth {
-        width: 88%;
-    }
-    .head_text,
-    .package_text {
-        font-size: 16px;
-    }
-
-    ul li {
-        font-size: 12px;
-    }
-
-    .discount_price {
-        font-size: 13px;
-    }
-
-    .area_des_txt,
-    .del_txt,
-    .percentage_btn,
-    .btn {
-        font-size: 10px;
-    }
+.badge_bg {
+    background-color: rgba(140, 198, 63, 1);
+    color: white;
+    font-weight: 600;
+    font-family: 'Roboto';
+    font-size: 10px;
 }
 
-@media (max-width: 768px) {
-    .discount_price {
-        font-size: 20px;
-    }
-
-    .package_text {
-        font-size: 16px;
-    }
-
-    ul li {
-        font-size: 12px;
-    }
-
-    .area_des_txt,
-    .percentage_btn,
-    .del_txt {
-        font-size: 14px;
-    }
+.package_title {
+    color: rgba(0, 143, 213, 1);
+    font-weight: 900;
+    font-size: 15px;
+    font-family: 'Roboto';
 }
 
-@media (max-width: 480px) {
-    .discount_price {
-        font-size: 16px;
-    }
-
-    ul li {
-        font-size: 15px;
-    }
-
-    .area_des_txt,
-    .percentage_btn,
-    .del_txt {
-        font-size: 12px;
-    }
- 
+.orginal_price {
+    color: rgba(0, 143, 213, 1);
+    font-weight: 300;
+    font-size: 10px;
+    font-family: 'Roboto';
 }
 
-@media (max-width: 1024px) {
+.discount_price {
+    color: rgba(0, 143, 213, 1);
+    font-weight: 700;
+    font-size: 15px;
+    font-family: 'Roboto';
+}
 
-    .head_text {
-        font-size: 15px;
-    }
+.border_lg_blue {
+    border: 2px solid rgba(0, 143, 213, 1);
+    border-radius: 10px;
+}
 
-    ul li {
-        font-size: 15px;
-    }
+.faqs_quetions {
+    color: rgba(0, 0, 0, 1);
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Roboto';
+}
 
-    .area_des_txt,
-    .percentage_btn,
-    .del_txt,
-    .btn {
-        font-size: 12px;
+.faqs_answer {
+    color: rgba(130, 130, 130, 1);
+    font-size: 12px;
+    font-weight: 500;
+    font-family: 'Roboto';
+}
+
+.more_package_txt {
+    color: rgba(0, 143, 213, 1);
+    font-weight: 700;
+    font-family: 'Roboto';
+    font-size: 25px;
+}
+
+.hr_line {
+    position: relative;
+    top: -37px;
+    width: 82%;
+    left: 16%;
+    color: rgba(102, 102, 102, 1);
+}
+
+@media (max-width: 576px) {
+    .hr_line {
+        display: none;
     }
 }
 
-@media (max-width: 912px) {
-
-    .head_text {
-        font-size: 15px;
+@media (min-width: 577px) and (max-width: 991px) {
+    .hr_line {
+        width: 90%;
+        left: 5%;
     }
+}
 
-    ul li {
-        font-size: 15px;
-    }
-
-    .area_des_txt,
-    .percentage_btn,
-    .del_txt,
-    .btn {
-        font-size: 12px;
+/* Target Nest Hub Max and similar resolutions */
+@media (max-width: 1280px) and (min-width: 1024px) {
+    .hr_line {
+        width: 85%;
+        left: 24%;
+        display: block;
     }
 }
