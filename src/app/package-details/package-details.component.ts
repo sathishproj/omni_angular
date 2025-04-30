@@ -169,13 +169,10 @@ export class PackageDetailsComponent {
     this.activatedRoutesData();
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition(position => {
-        let nearestBranch = this.BRANCH_LOCATIONS[0];
-        this.selected_map_location = nearestBranch;
-        console.log(this.selected_map_location, 'selected_map_location');
+        const nearestBranch = this.BRANCH_LOCATIONS[0]; // Assuming it's an object
+        // this.selected_map_location = nearestBranch.name.toLowerCase(); // ✅ extract name string
         const url = `https://maps.google.com/maps?q=${nearestBranch.lat},${nearestBranch.lng}&z=15&output=embed`;
         this.mapUrl = this.sanitizer.bypassSecurityTrustResourceUrl(url);
-        this.cdr.detectChanges();
-
       });
     }
   }
@@ -186,16 +183,14 @@ export class PackageDetailsComponent {
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
       console.log(params, 'params....');
+      
+      const loc = (params['selected_loc'] || '').toLowerCase();
+      this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
   
       this.selectedPackageId = Number(params['selected_Id']);
       if (this.selectedPackageId) {
         this.selectedPackage = this.packages.find(pkg => pkg.id === this.selectedPackageId);
       }
-  
-      const loc = (params['selected_loc'] || '').toLowerCase();
-      this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
-  
-      console.log(this.selected_map_location, 'selected loc..');
     });
   }
   
