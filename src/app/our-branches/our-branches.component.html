@@ -23,7 +23,7 @@
               </p>
 
               <div class="row text-center mt-3  mx-5" *ngIf="(getting_location == 'Vizag' || '')">
-                <div class="col-4 col-md-4 mb-3 mb-md-0  py-2 " *ngFor="let loc of locationImages; let i = index"
+                <!-- <div class="col-4 col-md-4 mb-3 mb-md-0  py-2 " *ngFor="let loc of locationImages; let i = index"
                   [ngClass]="{'border_end': i < 2}" 
                   >
                   <img [src]="'assets/locations/' + loc.image" [alt]="loc.name" class="border" width="150px"
@@ -31,7 +31,22 @@
                   <div class="small mt-1" style="color: black; font-weight: bold; font-size: 17px;">
                     {{ loc.name }}
                   </div>
+                </div> -->
+
+                <div class="custom-box-shadow">
+                  <div class="row justify-content-center text-center align-items-center">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                      <div class="p-3 border rounded-4">
+                        <img src="assets/locations/omni_vishakapatnam_circle_image.svg" alt="OMNI Hospitals Visakhapatnam" class="" />
+                        <img src="assets/locations/women_child_circle_image.svg" alt="Giggles Women & Children’s Hospital" class="mx-2" />
+                        <img src="assets/locations/fertility_circle_image.svg" alt="Giggles Fertility Center" class="" />
+
+                      </div>
+                    </div>
+                  </div>
                 </div>
+                
+
               </div>
 
             </div>

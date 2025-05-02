@@ -24,6 +24,7 @@ import { FixedSurgicalPackagesComponent } from './fixed-surgical-packages/fixed-
 import { ContactUsComponent } from './contact-us/contact-us.component';
 import { DoctorDetailsComponent } from './doctor-details/doctor-details.component';
 import { ThankYouComponent } from './thank-you/thank-you.component';
+import { FixedSurgeryDetailsComponent } from './fixed-surgery-details/fixed-surgery-details.component';
 
 const routes: Routes = [
   { path: '', redirectTo: 'home', pathMatch: 'full' },
@@ -49,6 +50,7 @@ const routes: Routes = [
   { path: 'fixed-surgical-packages', component: FixedSurgicalPackagesComponent},
   { path: 'contact-us', component: ContactUsComponent},
   { path: 'doctor-details', component: DoctorDetailsComponent},
+  { path: 'fixed-surgery-details', component: FixedSurgeryDetailsComponent},
   { path: 'thank-you', component: ThankYouComponent},
   { path: '**', redirectTo: 'home', pathMatch: 'full' },
 ];

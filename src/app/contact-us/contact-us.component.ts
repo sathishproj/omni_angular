@@ -49,7 +49,7 @@ selectedState: string = '';
       key: 'kothapet',
       name: 'OMNI Hospitals',
       lat: 17.3686691,
-      lng: 78.538822, // ✅ Corrected
+      lng: 78.538822,
       address: 'Plot No.W-11,B-9, Sy. No.9/1/A Near SVC Cinema Theatre opp PVT Market Building Kothapet, Dilsukhnagar, Hyderabad, Telangana 500036',
       phone: '1234567889',
       img:"kothapet_location_image.svg"
@@ -96,17 +96,12 @@ ngOnInit() {
 
       // Find nearest branch directly
       let minDistance = Infinity;
-      let nearestBranch = this.BRANCH_LOCATIONS[0]
-      console.log(nearestBranch,'nearestBranch111');
-      ;
-
+      let nearestBranch = this.BRANCH_LOCATIONS[0];
       for (let loc of this.BRANCH_LOCATIONS) {
         const distance = this.getDistance(this.userLat, this.userLng, loc.lat, loc.lng);
         if (distance < minDistance) {
           minDistance = distance;
           nearestBranch = loc;
-          console.log(nearestBranch,'nearestBranch..');
-          
         }
       }
 
@@ -141,12 +136,10 @@ findNearestBranch() {
 
   for (const branch of this.BRANCH_LOCATIONS) {
     const distance = this.calculateDistance(this.userLat!, this.userLng!, branch.lat, branch.lng);
-    
     if (distance < minDistance) {
       minDistance = distance;
       this.nearestBranch = branch;
       console.log(this.nearestBranch,'nearestBranch');
-      
     }
   }
   if (this.nearestBranch) {
@@ -176,9 +169,7 @@ getStateFromAddress(address: string): string {
   return stateName;
 }
 
-
 onStateChange(event: Event) {
-  console.log(event,'event..');
   const selectElement = event.target as HTMLSelectElement;
   this.selectedState = selectElement.value;
   this.locations = this.BRANCH_LOCATIONS.filter(
@@ -187,10 +178,14 @@ onStateChange(event: Event) {
 }
 
 onLocationChange(event: Event) {
-  console.log(event,'event..');
   const selectElement = event.target as HTMLSelectElement;
   const locationKey = selectElement.value;
-  // this.selectedLocation = this.BRANCH_LOCATIONS.find((loc:any) => loc.key === locationKey);
   this.nearestBranch = this.BRANCH_LOCATIONS.find((loc:any) => loc.key === locationKey);
+  const index = this.BRANCH_LOCATIONS.findIndex((b: any) => b.key === this.nearestBranch.key);
+  if (index > -1) {
+    const selected = this.BRANCH_LOCATIONS[index];
+    const rest = this.BRANCH_LOCATIONS.filter((b: any) => b.key !== this.nearestBranch.key);
+    this.BRANCH_LOCATIONS = [selected, ...rest]; 
+  }
 }
 }
