@@ -7,7 +7,6 @@
         <div class="card p-3 shadow-sm">
           <div class="row">
             <div class="col-md-4">
-              <!-- <img src="assets/locations/omni_hospital_image.svg" alt="Omni Kukatpally" class="img-fluid rounded"> -->
               <img
                 src="assets/locations/{{getting_location=='Kukatpally'?'omni_hospital_image.svg':getting_location=='Kothapet'?'kothapet_branch.svg':getting_location=='UDAI OMNI - Nampally'?'udai_omni_branch.svg':getting_location=='Vizag'?'vizag_branch.svg':getting_location=='Giggles Vizag'?'giggles_branch.svg':'kurnool_branch.svg'}}"
                 alt="Omni Kukatpally" class="img-fluid rounded">
@@ -21,34 +20,40 @@
               <p class="small text-muted">
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis molestias deleniti!
               </p>
-
-              <div class="row text-center mt-3  mx-5" *ngIf="(getting_location == 'Vizag' || '')">
-                <!-- <div class="col-4 col-md-4 mb-3 mb-md-0  py-2 " *ngFor="let loc of locationImages; let i = index"
-                  [ngClass]="{'border_end': i < 2}" 
-                  >
-                  <img [src]="'assets/locations/' + loc.image" [alt]="loc.name" class="border" width="150px"
-                    style="cursor: pointer; border-radius: 80%; height: 150px !important; object-fit: cover;">
-                  <div class="small mt-1" style="color: black; font-weight: bold; font-size: 17px;">
-                    {{ loc.name }}
-                  </div>
-                </div> -->
-
-                <div class="custom-box-shadow">
-                  <div class="row justify-content-center text-center align-items-center">
-                    <div class="col-md-4 mb-4 mb-md-0">
-                      <div class="p-3 border rounded-4">
-                        <img src="assets/locations/omni_vishakapatnam_circle_image.svg" alt="OMNI Hospitals Visakhapatnam" class="" />
-                        <img src="assets/locations/women_child_circle_image.svg" alt="Giggles Women & Children’s Hospital" class="mx-2" />
-                        <img src="assets/locations/fertility_circle_image.svg" alt="Giggles Fertility Center" class="" />
-
+              <div class="col-md-3 p-0 m-0" (click)="openDirections(getting_location)" *ngIf="(getting_location != 'Vizag' || '')">
+                <button class="direction_btn"><img class="" src="assets/locations/location_icon.svg" alt="">Get
+                  Direction</button>
+              </div>
+              <div class="row mt-3  mx-1" *ngIf="(getting_location == 'Vizag' || '')">
+                <div class="sub_branches">
+                  <div class="row justify-content-start text-start align-items-end">
+                    <div class="col-md-3 p-0 m-0" (click)="openDirections(getting_location)">
+                      <button class="direction_btn"><img class="" src="assets/locations/location_icon.svg" alt="">Get
+                        Direction</button>
+                    </div>
+                    <div class="col-md-5 col-lg-5 mb-4 mb-md-0">
+                      <div class="p-4 border_sub rounded-4 d-flex justify-content-center">
+                        <div>
+                          <img class="img_card" src="assets/locations/omni_vishakapatnam_circle_image.svg"
+                            alt="OMNI Hospitals Visakhapatnam"/>
+                        </div>
+                        <div class="line mt-2 ms-3 me-2"></div>
+                        <div class="">
+                          <a href="https://giggles.co.in/vizag/" target="_blank">
+                          <img class="img_card" src="assets/locations/women_child_circle_image.svg"
+                            alt="Giggles Women & Children’s Hospital" />
+                          </a>
+                        </div>
+                        <div class="line mt-2 ms-3 me-2"></div>
+                        <div>
+                          <img class="img_card" src="assets/locations/fertility_circle_image.svg" alt="Giggles Fertility Center"
+                            />
+                        </div>
                       </div>
                     </div>
                   </div>
                 </div>
-                
-
               </div>
-
             </div>
 
           </div>
