@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { NavigationEnd, Router } from '@angular/router';
 
 @Component({
   selector: 'app-book-an-appointment',
@@ -6,17 +7,83 @@ import { Component } from '@angular/core';
   styleUrls: ['./book-an-appointment.component.css']
 })
 export class BookAnAppointmentComponent {
-  locations = ['Kothapet', 'Kukkatpally', 'Vizag'];
-  departmentsByLocation: { [key: string]: string[] } = {
-    'Kothapet': ['Cardiology', 'Neurology', 'Pediatrics'],
-    'Kukkatpally': ['Orthopedics', 'Dermatology'],
-    'Vizag': ['ENT', 'General Surgery']
-  };
+  showEmergencyModal = false;
 
-  selectedLocation: string = '';
-  filteredDepartments: string[] = [];
+  emergencyNumbers = [
+    { place: 'Kothapet', phone: '040 - 25365895' },
+    { place: 'Kukatpally', phone: '040 - 25365895' },
+    { place: 'Nampally', phone: '040 - 25365895' },
+    { place: 'Vizag', phone: '040 - 25365895' },
+    { place: 'Giggles - Vizag', phone: '040 - 25365895' },
+    { place: 'Kurnool', phone: '040 - 25365895' },
+  ];
 
-  onLocationChange() {
-    this.filteredDepartments = this.departmentsByLocation[this.selectedLocation] || [];
+  locations_details = [
+    {
+      id: 1, location_name: 'Kothapet', img: 'omni_kothapet.png'
+    },
+    {
+      id: 2, location_name: 'Kukatpally', img: 'omni_kukatpally.png'
+    },
+    {
+      id: 3, location_name: 'UDAI OMNI - Nampally', img: 'udai_omni.png'
+    },
+    {
+      id: 4, location_name: 'Vizag', img: 'omni_vizag.png'
+    },
+    {
+      id: 5, location_name: 'Giggles Vizag', img: 'giggles_vizag_building.png'
+    },
+    {
+      id: 6, location_name: 'Kurnool', img: 'kurnool_location.png'
+    }
+  ]
+
+  constructor(private router: Router){
+  this.router.events.subscribe((event) => {
+    if (event instanceof NavigationEnd) {
+      window.scrollTo({ top: 0, behavior: 'smooth' }); // or just: window.scrollTo(0, 0);
+    }
+  });
+  }
+  
+  toggleEmergencyModal() {
+    this.showEmergencyModal = !this.showEmergencyModal;
+  }
+  
+  submitForm() {
+    this.router.navigate(['/thank-you']).then(success => {
+      if (success) {
+        console.log('Navigation to Thank you page successful');
+      } else {
+        console.log('Navigation failed');
+      }
+    }).catch(error => console.error('Navigation error:', error));
+  }
+  goToHealthPackages(){
+    this.router.navigate(['/health-checkup']).then(success => {
+      if (success) {
+        console.log('Navigation to Thank you page successful');
+      } else {
+        console.log('Navigation failed');
+      }
+    }).catch(error => console.error('Navigation error:', error));
+  }
+
+  routeToLocation(location:string, selected_image:string){
+    const modalElement = document.getElementById('branchesModal');
+  const modalInstance = bootstrap.Modal.getInstance(modalElement);
+  if (modalInstance) {
+    modalInstance.hide();
+  }
+
+  setTimeout(() => {
+    this.router.navigate(['/our-branches'], {
+      queryParams: {
+        selected_location: location,
+        selected_image:selected_image
+      }
+    });
+  }, 300);
   }
 }

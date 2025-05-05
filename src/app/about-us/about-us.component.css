@@ -239,3 +239,52 @@ body {
 .text_lgt_blue{
   color: rgba(0, 143, 213, 1);
 }
+.gradient-border {
+  height: 2px; /* or 1px */
+  width: 100%;
+  background: linear-gradient(to right, #1e90ff 50%, #8bc34a 50%);
+}
+.eye_wh{
+  width: 40px;
+  height: 40px;
+}
+.bg_ltgreen{
+  background-color: #8CC63F;
+  border-top-right-radius: 70px;
+}
+.bg_blue{
+  background-color: #008FD5;
+  border-top-right-radius: 70px;
+}
+.bg_gray{
+  background-color: #6666661A;
+}
+.left-box {
+  width: 160px; /* Fixed width for icon section */
+}
+
+.right-box {
+  flex: 1;
+}
+
+.vision_fz{
+  font-size: 13px;
+    font-weight: 500;
+}
+.mobile_left_box{
+  width: 110px;
+}
+.mobile_eye_wh{
+  width: 30px;
+  height: 30px;
+}
+.tabs_scroll{
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+}
+#mobileTab .nav-link.active .mobile_left_box {
+  background-color: #008FD5 !important;
+}
+
+
