@@ -13,7 +13,7 @@
                      [ngClass]="details['id']==1?'border-top border_top_radius pt-4':details['id']==5?'border-bottom border_bottom_radius':''">
                      
                     <!-- Doctor Image -->
-                    <div class="col-md-3 col-12 d-flex align-items-center justify-content-center mb-3 mb-md-0">
+                    <div class="col-md-3 col-12 d-flex align-items-center justify-content-center mb-3 mb-md-0" (click)="goToDoctorDetails()">
                         <img src="assets/our_doctors/{{details['doctor_profile']}}" 
                              alt="" 
                              class="img-fluid rounded-circle" 
@@ -21,7 +21,7 @@
                     </div>
             
                     <!-- Doctor Name & Details -->
-                    <div class="col-md-6 col-12 text-center text-md-start">
+                    <div class="col-md-6 col-12 text-center text-md-start" (click)="goToDoctorDetails()">
                         <h2 class="fs-5 fw-bold">{{details['doctor_name']}}</h2>
                         <p class="mb-0">{{details['doctor_details']}}</p>
                         <h5 class="fw_normal mt-2">{{details['specialist']}}</h5>
@@ -44,7 +44,7 @@
                             </div>
                         </div>
                         <div class="my-3 text-center text-md-start">
-                            <button class="button_radius py-2 px-4 w-md-auto">Book Appointment</button>
+                            <button class="button_radius py-2 px-4 w-md-auto" (click)="goToBookAppointment()">Book Appointment</button>
                         </div>
                     </div>
             

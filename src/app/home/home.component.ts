@@ -100,19 +100,19 @@ export class HomeComponent {
     {
       name: 'Vikshitha V',
       location: 'Hyderabad',
-      image: 'https://s3-alpha-sig.figma.com/img/a845/ffd0/453273b291cf22ee3a3b6fb91e97e833?Expires=1745193600&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=a9wY7S26nCnlQ3XSaOR0ROr3NCtKQUWs4s-~FUuE8y0pGEFtsamsz0fGf6K3YbyDNQjuKFpYLxQUGDjgVocU7qGOhryaWDgK~AcJPQfDAsCzMvD2A17ChufdAyPuNP7Oc7IHMdbem2ANu8bRAtWRJkbhqVhM4042CPehFXF9khsEEQb4UmwP27qi5G4AHfYDLUEKcbFjuQ76YsmjYuDeUawePKQTky6zm6tF7kWIpTlKRYyfwoiEv0MzB8dEkkyAdxBIUl9oiYtUqKJPUlS3hiGQi8ZWUb8gRqbsJ0ycmOlf2FCBrcXa9BXK2ioOyjIUZ9kJ03zYXWGwcPQL4X1EgQ__',
+      image: 'assets/icons/testimonials_dummy_image.svg',
       text: 'Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. Lorem Ipsum Has Been The Industry\'s Standard Dummy Text Ever Since The 1500s...'
     },
     {
       name: 'Anil Kumar',
       location: 'Bangalore',
-      image: 'https://s3-alpha-sig.figma.com/img/a845/ffd0/453273b291cf22ee3a3b6fb91e97e833?Expires=1745193600&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=a9wY7S26nCnlQ3XSaOR0ROr3NCtKQUWs4s-~FUuE8y0pGEFtsamsz0fGf6K3YbyDNQjuKFpYLxQUGDjgVocU7qGOhryaWDgK~AcJPQfDAsCzMvD2A17ChufdAyPuNP7Oc7IHMdbem2ANu8bRAtWRJkbhqVhM4042CPehFXF9khsEEQb4UmwP27qi5G4AHfYDLUEKcbFjuQ76YsmjYuDeUawePKQTky6zm6tF7kWIpTlKRYyfwoiEv0MzB8dEkkyAdxBIUl9oiYtUqKJPUlS3hiGQi8ZWUb8gRqbsJ0ycmOlf2FCBrcXa9BXK2ioOyjIUZ9kJ03zYXWGwcPQL4X1EgQ__',
+      image: 'assets/icons/testimonials_dummy_image.svg',
       text: 'Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. It Has Survived Not Only Five Centuries, But Also The Leap Into Electronic Typesetting...'
     },
     {
       name: 'Sneha Reddy',
       location: 'Chennai',
-      image: 'https://s3-alpha-sig.figma.com/img/a845/ffd0/453273b291cf22ee3a3b6fb91e97e833?Expires=1745193600&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=a9wY7S26nCnlQ3XSaOR0ROr3NCtKQUWs4s-~FUuE8y0pGEFtsamsz0fGf6K3YbyDNQjuKFpYLxQUGDjgVocU7qGOhryaWDgK~AcJPQfDAsCzMvD2A17ChufdAyPuNP7Oc7IHMdbem2ANu8bRAtWRJkbhqVhM4042CPehFXF9khsEEQb4UmwP27qi5G4AHfYDLUEKcbFjuQ76YsmjYuDeUawePKQTky6zm6tF7kWIpTlKRYyfwoiEv0MzB8dEkkyAdxBIUl9oiYtUqKJPUlS3hiGQi8ZWUb8gRqbsJ0ycmOlf2FCBrcXa9BXK2ioOyjIUZ9kJ03zYXWGwcPQL4X1EgQ__',
+      image: 'assets/icons/testimonials_dummy_image.svg',
       text: 'Contrary To Popular Belief, Lorem Ipsum Is Not Simply Random Text. It Has Roots In A Piece Of Classical Latin Literature From 45 BC...'
     }
   ];
@@ -284,11 +284,12 @@ export class HomeComponent {
     });
     this.updateSlidesPerView();
     window.addEventListener('resize', this.updateSlidesPerView.bind(this));
-    register(); // Important for touch support in Web Components
+    register();
   }
 
   ngAfterViewInit() {
     this.observeCounters();
+    this.bannerImagesSlides();
     this.blogsSlide();
     this.news();
     this.owl();
@@ -522,6 +523,28 @@ export class HomeComponent {
     this.canSlideNext = !swiper.isEnd;
     this.cdr.detectChanges(); // ensure Angular updates the UI
   }
+
+bannerImagesSlides(){
+  $('.banner-slider').owlCarousel({
+    loop: true,
+    margin: 0,
+    nav: false,
+    dots: true,
+    autoplay: true,
+    autoplayTimeout: 3000,
+    autoplayHoverPause: true,
+    items: 1,
+    // navText: [
+    //   '<span class="bi bi-chevron-left"></span>',
+    //   '<span class="bi bi-chevron-right"></span>'
+    // ],
+    responsive: {
+      0: { items: 1 },
+      768: { items: 1 },
+      992: { items: 1 }
+    }
+  });
+}
 
 
   owl(): void {

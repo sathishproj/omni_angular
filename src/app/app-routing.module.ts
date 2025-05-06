@@ -42,7 +42,7 @@ const routes: Routes = [
   { path: 'blogs', component: BlogsComponent },
   { path: 'technologies-details', component: TechnologiesDetailsComponent },
   { path: 'our-branches', component: OurBranchesComponent },
-  { path: 'carres', component: CareersComponent },
+  { path: 'careers', component: CareersComponent },
   { path: 'feedback', component: FeedbackComponent },
   { path: 'blogs-details', component: BlogDetailsComponent },
   { path: 'news-media-details', component: NewsMediaDetailsComponent },

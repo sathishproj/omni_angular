@@ -9,6 +9,42 @@ import { Router } from '@angular/router';
 export class HeaderComponent {
   direction_icon: boolean = false;
   depertment_icon: boolean = false;
+  activeTab = 'home';
+
+  navItems = [
+    { key: 'home', label: '',  route: '/home' },
+    { key: 'about', label: 'About us', route: '/about-us' },
+    { key: 'doctor', label: 'Find a Doctor', route:'/our-doctors' },
+    { key: 'specialities', label: 'Our Specialities', route:'/our-specialities' },
+    { label: 'Our Branches', key: 'branches', modalTarget: '#branchesModal' },
+    { key: 'empanelments', label: 'Our Empanelments', route:'/our-empanelment' },
+    { key: 'blogs', label: 'Blogs', route:"/blogs" },
+    { key: 'careers', label: 'Careers', route:"/careers" },
+    { key: 'contact', label: 'Contact us', route:"/contact-us" },
+  ];
+
+  infoItems = [
+    {
+      icon: 'assets/icons/op_timings.svg',
+      title: 'OP Timings',
+      subtitle: '9am to 5pm',
+    },
+    {
+      icon: 'assets/icons/ambulance_bulb.svg',
+      title: '24/7 Emergency',
+    },
+    {
+      icon: 'assets/icons/book_an_appointment_nav.svg',
+      title: 'Book Appointment',
+      route:'/book-an-appointment'
+    },
+    {
+      icon: 'assets/icons/call_bttn_nav.svg',
+      title: '888 0101 000',
+    },
+  ];
+
+
   locations_details = [
     {
       id: 1, location_name: 'Kothapet', img: 'omni_kothapet.png'
@@ -52,5 +88,9 @@ export class HeaderComponent {
       }
     });
   }, 300); // optional delay for smoother transition
+  }
+
+  setActive(tab: string) {
+    this.activeTab = tab;
   }
 }

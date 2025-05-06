@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
   selector: 'app-our-branches',
@@ -123,7 +123,7 @@ export class OurBranchesComponent {
 
   getting_image:string='';
   getting_location:string='';
-  constructor(private activated_routes: ActivatedRoute){
+  constructor(private activated_routes: ActivatedRoute, private router: Router){
     this.activatedRoutesData();
   }
 
@@ -201,4 +201,25 @@ export class OurBranchesComponent {
     }
   }
   
+  goToDoctorDetails() {
+    this.router.navigate(['/doctor-details']).then(success => {
+      if (success) {
+        console.log('Navigation to Doctor Details successful');
+      } else {
+        console.log('Navigation failed');
+      }
+    }).catch(error => console.error('Navigation error:', error));
+  }
+
+
+  goToBookAppointment() {
+    this.router.navigate(['/book-an-appointment']).then(success => {
+      if (success) {
+        console.log('Navigation to Book An Appointment successful');
+      } else {
+        console.log('Navigation failed');
+      }
+    }).catch(error => console.error('Navigation error:', error));
+  }
+
 }
