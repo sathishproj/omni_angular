@@ -918,7 +918,7 @@ h6 {
 }
 
 /************ Side Fixed buttons *****************/
-.fixed_buttons {
+/* .fixed_buttons {
   position: fixed;
   top: 35%;
   right: 0;
@@ -961,7 +961,7 @@ h6 {
   color: #f1f1f1 !important;
   letter-spacing: 1px;
   padding: 15px 5px;
-}
+} */
 
 /******** Side fixed buttons css end *********************/
 
@@ -1337,3 +1337,8 @@ h6 {
     margin: 0px !important;
   }
 }
+.text_black{
+  color:#000000;
+}
+
+

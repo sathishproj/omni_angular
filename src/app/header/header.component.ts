@@ -93,4 +93,18 @@ export class HeaderComponent {
   setActive(tab: string) {
     this.activeTab = tab;
   }
+
+  isModalRouteActive(modalRoutePrefix: string): boolean {
+    return this.router.url.startsWith(modalRoutePrefix);
+  }
+
+  goToBookAnAppointment(){
+    this.router.navigate(['/book-an-appointment']).then(success => {
+      if (success) {
+        console.log('Navigation to Book An Appointment successful');
+      } else {
+        console.log('Navigation failed');
+      }
+    }).catch(error => console.error('Navigation error:', error));
+  }
 }

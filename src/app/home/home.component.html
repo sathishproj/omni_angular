@@ -2,7 +2,7 @@
 <header class="container-fluid p-0 position-relative bg-white">
   <div class="owl-carousel banner-slider owl-theme position-relative m-0" style="margin: 0px !important;">
     <div class="banner-item position-relative">
-      <img src="assets/our_specialities/our_specialities_banner_image.svg" class="w-100 img-fluid" alt="Banner 1">
+      <img src="assets/images/second_opinion_banner_image.svg" class="w-100 img-fluid" alt="Banner 1">
       <div class="banner-caption">
         <h2>Advanced Lung Care</h2>
         <p>Comprehensive diagnostics and treatment</p>
@@ -16,8 +16,7 @@
       </div>
     </div>
     <div class="banner-item position-relative">
-      <img src="assets/our_specialities/our_specialities_banner_image.svg" class="w-100 img-fluid" alt="Banner 3">
-      <div class="banner-caption">
+      <img _ngcontent-ng-c4238473394 src="assets/locations/careers_banner_image.svg" alt="Omni Banner" class="img-fluid w-100" style="height: 450px; object-fit: cover;">      <div class="banner-caption">
         <h2>24/7 Emergency Response</h2>
         <p>Round-the-clock support from expert teams</p>
       </div>
@@ -63,14 +62,15 @@
       </div>
     </div>
   </ng-container>
-  <div class="pt-5 d-flex justify-content-center gap-3 flex-wrap text-center">
-    <div class="d-flex justify-content-center gap-3 overflow-auto speciality-container">
-      <div *ngFor="let spe of specialities; index as i" (click)="ourSpecialities(i)" class="speciality-item px-2 py-2 "
-        [ngClass]="i === activeIndex?'active':'text_gray'">
-        <span>{{ spe.spe_name }}</span>
-      </div>
+  <div class="d-flex speciality-container px-2 justify-content-center mt-4" style="overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch;">
+    <div *ngFor="let spe of specialities; index as i"
+         (click)="ourSpecialities(i)"
+         class="speciality-item px-3 py-2 flex-shrink-0"
+         [ngClass]="i === activeIndex ? 'active' : 'text_gray'">
+      <span>{{ spe.spe_name }}</span>
     </div>
   </div>
+  
 </section>
 
 <section class="bg_lgt_blue">
@@ -303,10 +303,10 @@
       <div *ngFor="let news of newsMedia; let idx = index" class="news-item ">
         <div class="row g-0">
           <!-- Image Section (Full Width) -->
-          <div class="col-12 d-flex flex-column justify-content-center" >
+          <div class="col-12 d-flex flex-column justify-content-center" (click)="onNewsCLick()">
             <img [src]="news.image" class="rounded news-image" width="150px" height="80px" alt="News Image"
               style="object-fit: cover;">
-              <div class="d-flex flex-column px-4 py-2 bg-white" (click)="onNewsCLick()">
+              <div class="d-flex flex-column px-4 py-2 bg-white" >
                 <p class="pt-2 border_top fw-medium m-0" style="font-size:15px">{{news.title}}</p>
                 <address class="fw-medium m-0 py-2" style="font-size:10px">{{news.location}}</address>
                 <label class="fw-medium" style="font-size:13px;text-decoration:underline">{{news.posted_date}}</label>
@@ -356,7 +356,7 @@
               <div class="col-md-8  d-flex flex-column align-items-start ps-2 p-3 position-relative">
                 <img class="position-absolute" style="width:29px;height:26px;right:0px;top:2px" src="assets/images/quote.svg" alt="">
                 <div class="d-flex flex-column">
-                  <h5 class="p-0 m-0 ms-2" style="font-size: 15px;">{{ testimonial.name }}</h5>
+                  <h5 class="p-0 m-0 ms-2 text_black" style="font-size: 15px;">{{ testimonial.name }}</h5>
                   <p class="m-0 py-2 ms-2" style="font-size: 12px; color: #828282;">{{ testimonial.text }}</p>
                   <p class="m-0 ms-2" style="font-size: 12px; color: #000;">{{ testimonial.date }}</p>
                 </div>
@@ -373,7 +373,7 @@
               <img [src]="testimonial.image" class="me-2 cicle_image" alt="User Image" style="object-fit: cover;">
               <div class="d-flex justify-content-between w-100">
                 <div>
-                  <h6 class="mb-0" style="font-weight: 600;">{{ testimonial.name }}</h6>
+                  <h6 class="mb-0 text_black" style="font-weight: 600;">{{ testimonial.name }}</h6>
                   <small class="text-muted">{{ testimonial.location }}</small>
                 </div>
                 <img src="assets/images/quote.svg"  style="width:29px;height:26px">
@@ -532,7 +532,7 @@
 </section>
 
 <!---------- Side Fixed Buttons ------------>
-<div class="fixed_buttons">
+<!-- <div class="fixed_buttons">
   <div class="side_button bg_green">
     <img src="assets/images/book_an_appointment.png" alt="appointment icon" />
     <span class="fw-medium" style="font-size:10px">BOOK AN <br> APPOINTMENT</span>
@@ -541,7 +541,7 @@
     <img src="assets/images/call_icon.png" alt="call icon" />
     <span class="fw-medium" style="font-size:10px">CALL FOR <br> ENQUIRY</span>
   </div>
-</div>
+</div> -->
 
 
 

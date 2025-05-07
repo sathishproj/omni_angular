@@ -11,7 +11,6 @@ export class ContactUsComponent {
   userLat: number | null = null;
   userLng: number | null = null;
   mapUrl: SafeResourceUrl | null = null;
-  selectedBranchKey: string = 'kukatpally';
 nearestBranch: any = {}; // Set this as needed
 
 states: string[] = [];
@@ -96,18 +95,20 @@ ngOnInit() {
 
       // Find nearest branch directly
       let minDistance = Infinity;
-      let nearestBranch = this.BRANCH_LOCATIONS[0];
+      let nearest_Branch;
       for (let loc of this.BRANCH_LOCATIONS) {
         const distance = this.getDistance(this.userLat, this.userLng, loc.lat, loc.lng);
         if (distance < minDistance) {
           minDistance = distance;
-          nearestBranch = loc;
+          nearest_Branch = loc;
         }
       }
 
       // Set nearestBranch and update map
-      this.nearestBranch = nearestBranch;
-      const url = `https://maps.google.com/maps?q=${nearestBranch.lat},${nearestBranch.lng}&z=15&output=embed`;
+      this.nearestBranch = nearest_Branch;
+      console.log(this.nearestBranch,'this.nearestBranch...');
+      
+      const url = `https://maps.google.com/maps?q=${nearest_Branch.lat},${nearest_Branch.lng}&z=15&output=embed`;
       this.mapUrl = this.sanitizer.bypassSecurityTrustResourceUrl(url);
     });
   }

@@ -7,14 +7,14 @@ import { Component } from '@angular/core';
 })
 export class OurEmpanelmentComponent {
   logos = [
-    'health_insurence.svg', 'aditya_general.png', 'aditya_general.png', 'aditya_general.png',
-    'aditya_general.png', 'aditya_general.png', 'aditya_general.png', 'aditya_general.png',
-    'health_insurence.svg', 'aditya_general.png', 'aditya_general.png', 'aditya_general.png',
-    'aditya_general.png', 'aditya_general.png', 'aditya_general.png', 'aditya_general.png',
-    'health_insurence.svg', 'aditya_general.png', 'aditya_general.png', 'aditya_general.png',
-    'aditya_general.png', 'aditya_general.png', 'aditya_general.png', 'aditya_general.png',
-    'health_insurence.svg', 'aditya_general.png', 'aditya_general.png', 'aditya_general.png',
-    'aditya_general.png', 'aditya_general.png', 'aditya_general.png', 'aditya_general.png'
+    'medi_asist.svg', 'care.svg', 'chola_ms.svg', 'digit.svg',
+    'eriscon.svg', 'eva.svg', 'hdfc.svg', 'health_india.svg',
+    'health_tpa.svg', 'helth_welth.svg', 'heriatge_insurance.svg', 'md_india.svg',
+    'medsave.svg', 'national_insurance.svg', 'niva_health.svg', 'safe_way_insurance.svg',
+    'medi_asist.svg', 'sbi_general.svg', 'start_personal_caring.svg', 'tata_aig.svg',
+    'the_new_india.svg', 'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg',
+    'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg',
+    'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg'
   ];
   // directions = ['left', 'right', 'left', 'left'];
 

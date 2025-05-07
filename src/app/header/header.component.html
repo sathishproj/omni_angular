@@ -44,16 +44,14 @@
     <div class="mobile-info-grid">
       <div *ngFor="let item of infoItems" class="info-box">
         <img [src]="item.icon" alt="icon" class="icon" />
-
         <ng-container *ngIf="item.route; else mobileText">
           <a [routerLink]="item.route" routerLinkActive="active-info-link"
-            class="text-decoration-none text_dark small-text">
+            class="text-decoration-none text_dark small-text" style="white-space: nowrap;">
             {{ item.title }}
           </a>
         </ng-container>
-
         <ng-template #mobileText>
-          <div class="small-text">{{ item.title }}</div>
+          <div class="small-text" style="white-space: nowrap;">{{ item.title }}</div>
         </ng-template>
       </div>
     </div>
@@ -82,10 +80,16 @@
             {{ item.label }}
           </a>
           <!-- Modal item -->
-          <a *ngIf="item.modalTarget" class="nav-link" href="javascript:void(0)" [attr.data-bs-toggle]="'modal'"
-            [attr.data-bs-target]="item.modalTarget" (click)="setActive(item.key)">
-            {{ item.label }}
-          </a>
+          <a *ngIf="item.modalTarget"
+          class="nav-link"
+          href="javascript:void(0)"
+          [attr.data-bs-toggle]="'modal'"
+          [attr.data-bs-target]="item.modalTarget"
+          [ngClass]="{ 'active': isModalRouteActive('/our-branches') }"
+          (click)="setActive(item.key)">
+          {{ item.label }}
+       </a>
+            
         </li>
       </ul>
     </div>
@@ -192,3 +196,15 @@
     </div>
   </div>
 </ng-container>
+
+<!---------- Side Fixed Buttons ------------>
+<div class="fixed_buttons">
+  <div class="side_button bg_green" (click)="goToBookAnAppointment()">
+    <img src="assets/images/book_an_appointment.png" alt="appointment icon" />
+    <span class="fw-medium" style="font-size:10px">BOOK AN <br> APPOINTMENT</span>
+  </div>
+  <div class="side_button bg_blue">
+    <img src="assets/images/call_icon.png" alt="call icon" />
+    <span class="fw-medium" style="font-size:10px">CALL FOR <br> ENQUIRY</span>
+  </div>
+</div>
