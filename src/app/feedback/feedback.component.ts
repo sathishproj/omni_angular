@@ -10,8 +10,11 @@ export class FeedbackComponent {
   feedbackForm: FormGroup;
   submitted = false;
   otpSent = false;
-  otpDigits = ['', '', '', '', '', ''];
-  filteredDepartments: string[] = [];
+  stars = [1, 2, 3, 4, 5];
+  filteredDepartments: string[] = [
+    'Cardiology', 'Neurology', 'Oncology'
+  ];
+
   departmentMap: { [key: string]: string[] } = {
     'Kothapet': ['Cardiology', 'Neurology'],
     'Kukkatpally': ['Oncology'],
@@ -19,30 +22,39 @@ export class FeedbackComponent {
     'OMNI - Vizag': ['Neurology'],
     'Giggles Vizag': ['Cardiology', 'Neurology', 'Oncology']
   };
+
   constructor(private fb: FormBuilder) {
     this.feedbackForm = this.fb.group({
       name: ['', Validators.required],
-      email: ['', [Validators.required, Validators.email]],
-      department: [''],
+      isPatient: ['', Validators.required],
+      patientId: ['', Validators.required],
+      patientAddress: ['', Validators.required],
+      phone: ['', [Validators.required, Validators.pattern(/^[6-9][0-9]{9}$/)]],
+      email: ['', [Validators.email]],
       location: ['', Validators.required],
-      feedback: [''],
-      phone: ['', [
-        Validators.required,
-        Validators.pattern(/^[6-9][0-9]{9}$/)
-      ]],
-      otp: ['']
+      department: ['', Validators.required],
+      doctorName: [''],
+      rating: [0, Validators.min(1)],
+      feedback: ['']
+    });
+
+    this.feedbackForm.get('location')?.valueChanges.subscribe(loc => {
+      this.filteredDepartments = this.departmentMap[loc] || [];
+      this.feedbackForm.get('department')?.setValue('');
     });
   }
 
-  filterDepartments() {
-    const location = this.feedbackForm.controls['location'].value;
-    this.filteredDepartments = this.departmentMap[location] || [];
-    this.feedbackForm.controls['department'].setValue('');
+  get f() {
+    return this.feedbackForm.controls;
+  }
+
+  setRating(value: number) {
+    this.feedbackForm.controls['rating'].setValue(value);
   }
 
   getOtp() {
     this.submitted = true;
-    if (this.feedbackForm.controls['phone'].valid) {
+    if (this.f['phone'].valid) {
       this.otpSent = true;
       alert('OTP sent to your phone');
     }
@@ -52,7 +64,7 @@ export class FeedbackComponent {
     this.submitted = true;
     if (this.feedbackForm.valid) {
       alert('Form submitted successfully!');
-      console.log(this.feedbackForm.value);
+      console.log(this.feedbackForm.value, 'feedbackForm..');
     }
   }
 }
