@@ -11,10 +11,10 @@ export class OurEmpanelmentComponent {
     'eriscon.svg', 'eva.svg', 'hdfc.svg', 'health_india.svg',
     'health_tpa.svg', 'helth_welth.svg', 'heriatge_insurance.svg', 'md_india.svg',
     'medsave.svg', 'national_insurance.svg', 'niva_health.svg', 'safe_way_insurance.svg',
-    'medi_asist.svg', 'sbi_general.svg', 'start_personal_caring.svg', 'tata_aig.svg',
-    'the_new_india.svg', 'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg',
-    'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg',
-    'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg'
+     'sbi_general.svg', 'start_personal_caring.svg', 'tata_aig.svg',
+    'the_new_india.svg', 'vipul_medcorp_insurance.svg', 'icici_lombard_insurance.svg', 'iffco_tikko.svg',
+    'magma_hma.svg', 'manipal_cigna.svg', 'royal_sunsaram_insurance.svg', 'united_india_insurance.svg',
+    'All Insurance Logos For Website_Medvantage.svg', 'tata_aig.svg', 'tata_aig.svg', 'tata_aig.svg'
   ];
   // directions = ['left', 'right', 'left', 'left'];
 

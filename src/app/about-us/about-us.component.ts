@@ -19,19 +19,19 @@ export class AboutUsComponent {
   ];
 
   boardMembers = [
-    { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' },
-    { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' },
-    { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' },
+    { name: 'Dr M Goutham Reddy', image: 'assets/about_us/dr_goutham_reddy.jpg', label:'Medical Director' },
+    { name: 'Dr E Venkat Ramana Reddy', image: 'assets/about_us/dr_venkat_ramana_reddy.jpg', label:'Medical Director' },
+    { name: 'Dr M Goutham Reddy', image: 'assets/about_us/dr.y.sandeep_reddy.jpg', label:'Medical Director' },
     { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' },
     { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' },
     { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' }
   ];
 
   leadershipTeam = [
-    { name: 'DR DURGESH', title: 'CEO', image: 'assets/images/leadership.png' },
-    { name: 'MR ANKIT', title: 'CFO', image: 'assets/images/leadership.png' },
-    { name: 'DR DURGESH', title: 'CEO', image: 'assets/images/leadership.png' },
-    { name: 'MR ANKIT', title: 'CFO', image: 'assets/images/leadership.png' }
+    { name: 'Dr. Durgesh Shiva', title: 'Group Chief Executive Officer', image: 'assets/images/leadership.png' },
+    { name: 'Dr. Aloke Chandra Mullick', title: 'Group Chief Growth Officer', image: 'assets/about_us/dr.aloke_mullick.jpg' },
+    { name: 'Ankit Shah', title: 'Group Chief Financial Officer', image: 'assets/about_us/ankit_group_cfo.jpg' }
+    // { name: 'MR ANKIT', title: 'CFO', image: 'assets/images/leadership.png' }
   ];
   constructor(private router:Router) {
 

@@ -1,869 +1,1210 @@
 [
-    {
-      "location": "kothapet",
-      "doctors": [
-        {
-          "name": "Dr B Jaipal Reddy",
-          "qualification": "MBBS, MD - General Medicine, Diploma in Diabetes",
-          "speciality": "Consultant Physician (Diabetology)",
-          "experience": "19 years",
-          "expertise": [
-            "Management Of Pre – Diabetic Cases",
-            "Diabetic Complications",
-            "Thyroid Disorders",
-            "Hypertension",
-            "Body Pains",
-            "Infectious Diseases, Mainly Dengue Fevers",
-            "Vertigo",
-            "Chronic Kidney Condition",
-            "Adolescent And Geriatric Care",
-            "Dyslipidemia",
-            "Joint Pains (Including RA)",
-            "Poisoning",
-            "Regional Pain Syndrome",
-            "Fibromyalgia"
-          ]
-        },
-        {
-          "name": "Dr Pavan Kumar Reddy",
-          "qualification": "MBBS, MD (Internal Medicine)",
-          "speciality": "General Physician",
-          "experience": "18 years",
-          "expertise": [
-            "Management Of Pre – Diabetic Cases",
-            "Diabetic Complications",
-            "Thyroid Disorders",
-            "Hypertension",
-            "High Cholesterol Diseases (Dyslipidemia)",
-            "Sepsis And Infectious Diseases",
-            "Vertigo"
-          ]
-        },
-        {
-          "name": "Dr U P Sharma",
-          "qualification": "MD (General Medicine), DM (Neurology)",
-          "speciality": "Neurologist",
-          "experience": "",
-          "expertise": []
-        },
-        {
-          "name": "Dr Mastan Reddy",
-          "qualification": "M.S, MCh Neuro Surgery",
-          "speciality": "Neuro & Spine Surgeon",
-          "experience": "25 years",
-          "expertise": [
-            "Brain Tumors",
-            "Vascular Surgeries",
-            "Spine Surgery"
-          ]
-        },
-        {
-          "name": "Dr Raghudeep Palla",
-          "qualification": "MBBS, MD (Pulmonology), IDCCM",
-          "speciality": "Pulmonologist",
-          "experience": "10 years",
-          "expertise": [
-            "Critical Care",
-            "Interventional Pulmonology",
-            "Allergy",
-            "Asthma",
-            "COPD & Chest Infections"
-          ]
-        },
-        {
-          "name": "Dr K.V. Venugopal Reddy",
-          "qualification": "MD, DM (Gastroenterology)",
-          "speciality": "Consultant Gastroenterologist",
-          "experience": "15 years",
-          "expertise": [
-            "Acid Peptic Disease",
-            "Jaundice",
-            "Liver, Pancreatic, Bile Duct Diseases",
-            "Ulcerative Colitis and Crohn’s Disease",
-            "Endoscopic & Colonoscopic Procedures",
-            "ERCP/Biliary Stenting",
-            "Peptic Ulcer Disease",
-            "Banding – EVL"
-          ]
-        },
-        {
-          "name": "Dr Jayasimha Nagella",
-          "qualification": "MBBS, DNB - General Surgery",
-          "speciality": "Laparoscopic, General Surgeon",
-          "experience": "13 years",
-          "expertise": []
-        },
-        {
-          "name": "Dr K. Srikanth",
-          "qualification": "MBBS, DNB (ENT), DLO MNAMS",
-          "speciality": "ENT Surgeon",
-          "experience": "18 years",
-          "expertise": [
-            "Tonsil and Adenoid Surgery",
-            "Microscopic Laryngeal Surgery",
-            "Grommet Insertion",
-            "Endoscopic DCR",
-            "Optic Nerve Decompression",
-            "Ear Problem Treatment",
-            "Allergy Treatment",
-            "FESS",
-            "Ear Surgery",
-            "Tinnitus Management",
-            "Vertigo",
-            "Thyroid Surgery",
-            "Septorhinoplasty",
-            "Hearing Loss and Aid"
-          ]
-        },
-        {
-          "name": "Dr Vijay Bhaskar Mallela",
-          "qualification": "MD, FAAD",
-          "speciality": "Dermatologist (Cosmetology)",
-          "experience": "8 years",
-          "expertise": [
-            "Dermatology",
-            "Trichology",
-            "Laser Surgeries"
-          ]
-        },
-        {
-          "name": "Dr R. Padma Kumari",
-          "qualification": "MBBS, MD - Obstetrics & Gynaecology",
-          "speciality": "Gynaecologist",
-          "experience": "26 years",
-          "expertise": [
-            "High Risk Pregnancy",
-            "Pregnancy Induced Hypertension",
-            "Eclampsia And Pre-Eclampsia",
-            "Elective And Emergency LSCS",
-            "IVF",
-            "Gynic Surgery"
-          ]
-        },
-        {
-          "name": "Dr K. Naveen",
-          "qualification": "BDS, MDS, FICUI",
-          "speciality": "Maxillofacial Surgeon",
-          "experience": "12 years",
-          "expertise": [
-            "Maxillofacial Trauma",
-            "Facial Cosmetic Surgery",
-            "Rhinoplasty",
-            "Cleft Lip and Palate",
-            "Oral Tumors",
-            "Reconstructive Surgery"
-          ]
-        },
-        {
-          "name": "Dr Santhosh Bukya",
-          "qualification": "MBBS, MS, MCh - Urology",
-          "speciality": "Urologist, Andrologist",
-          "experience": "13 years",
-          "expertise": [
-            "Endourology",
-            "Laparoscopy",
-            "Renal Transplantation",
-            "Uro-oncology",
-            "Andrology",
-            "Microsurgical Andrology"
-          ]
-        },
-        {
-          "name": "Dr Sameera K",
-          "qualification": "MBBS, MS (General Surgery), FMAS, FISCP",
-          "speciality": "Laparoscopic Surgeon",
-          "experience": "7 years",
-          "expertise": []
-        },
-        {
-          "name": "Dr M Saradhi Gooud",
-          "qualification": "MBBS, MD (Psychiatry)",
-          "speciality": "Psychiatrist",
-          "experience": "18 years",
-          "expertise": [
-            "Emergency Psychiatry",
-            "Psychopharmacotherapy",
-            "Electroconvulsive Therapy",
-            "CBT",
-            "Counseling",
-            "OCD",
-            "De-Addiction"
-          ]
-        },
-        {
-          "name": "Dr J Janardhan Reddy",
-          "qualification": "MBBS, FRCS",
-          "speciality": "Laparoscopy & Proctology Surgeon",
-          "experience": "55 years",
-          "expertise": [
-            "Anorectal Surgery",
-            "Hernia",
-            "Appendisectomy",
-            "Gall Bladder Surgery",
-            "Piles Surgery",
-            "Thyroidectomy"
-          ]
-        },
-        {
-          "name": "Dr Vamshi Krishna Reddy C",
-          "qualification": "MS (Ortho), DNB (Ortho), AOA Fellowship",
-          "speciality": "Joint Replacement Surgeon",
-          "experience": "14 years",
-          "expertise": [
-            "Primary and Revision Joint Replacement Surgeries"
-          ]
-        },
-        {
-          "name": "Dr M A Suboor Shaherose",
-          "qualification": "MBBS, MD, DrNB (Medical Oncology)",
-          "speciality": "Medical Oncologist",
-          "experience": "3 years",
-          "expertise": [
-            "Breast Cancer",
-            "GI Cancers",
-            "Gynecological Cancers",
-            "Lung Cancer",
-            "Leukemias",
-            "Lymphomas",
-            "Targeted Therapy",
-            "Immunotherapy",
-            "Stem Cell Transplantation"
-          ]
-        },
-        {
-          "name": "Dr CH. Nagaraj",
-          "qualification": "MD, PDCC",
-          "speciality": "Anaesthesiologist",
-          "experience": "26 years",
-          "expertise": [
-            "Cardiac Anaesthesia",
-            "Neuro Anaesthesia",
-            "Renal Anaesthesia",
-            "Intensive Care"
-          ]
-        },
-        {
-          "name": "Dr B. Sreenivas Rao",
-          "qualification": "MBBS, DNB (Med), DNB (Nephro)",
-          "speciality": "Nephrologist",
-          "experience": "14 years",
-          "expertise": [
-            "Kidney Injury",
-            "Hypertension",
-            "Chronic Kidney Disease",
-            "Kidney Stones",
-            "Transplantation"
-          ]
-        },
-        {
-          "name": "Dr Shyam Sunder Reddy",
-          "qualification": "MBBS, DNB",
-          "speciality": "Orthopaedic Surgeon",
-          "experience": "13 years",
-          "expertise": [
-            "Polytrauma",
-            "Joint Replacement"
-          ]
-        },
-        {
-          "name": "Dr S Sangeetha Santosh",
-          "qualification": "MBBS, MD, DM (Endocrinology)",
-          "speciality": "Endocrinologist",
-          "experience": "12 years",
-          "expertise": []
-        },
-        {
-          "name": "Dr Surya Reddy",
-          "qualification": "DNB (Anaesthesia)",
-          "speciality": "Consultant Intensivist",
-          "experience": "25 years",
-          "expertise": [
-            "Critical Care for Respiratory, Cardiac, Neuro and Renal",
-            "Trauma Cases",
-            "ECMO Management"
-          ]
-        },
-        {
-          "name": "Dr K Girish Kumar",
-          "qualification": "MBBS, MS, MRCS, MCh (Surgical Oncology)",
-          "speciality": "Surgical Oncologist",
-          "experience": "14 years",
-          "expertise": [
-            "Head & Neck Oncology",
-            "Breast Oncology",
-            "Colorectal Cancer",
-            "Hepatobiliary & Pancreatic Cancer"
-          ]
-        },
-        {
-          "name": "Dr Ch Ranjit Kumar",
-          "qualification": "MD (Anaesthesia), FCCCM",
-          "speciality": "Anaesthesiologist & Pain Management",
-          "experience": "3 years",
-          "expertise": []
-        },
-        {
-          "name": "Dr S Ravinder",
-          "qualification": "MBBS, FCCCM",
-          "speciality": "Intensivist",
-          "experience": "4 years",
-          "expertise": [
-            "Ventilatory Management",
-            "Critical Care",
-            "ECMO",
-            "Sepsis",
-            "Burns"
-          ]
-        },
-        {
-          "name": "Dr N Srinivas",
-          "qualification": "MBBS, PGDCC (Cardiology)",
-          "speciality": "Cardiologist",
-          "experience": "12 years",
-          "expertise": [
-            "Cardiac Interventions",
-            "Pacemaker Installation",
-            "Valvular Interventions"
-          ]
-        },
-        {
-          "name": "Dr V.A. Vani",
-          "qualification": "MBBS, DA, FCCCM",
-          "speciality": "Anaesthesiologist",
-          "experience": "12 years",
-          "expertise": [
-            "Anaesthesia"
-          ]
-        },
-        {
-          "name": "Dr G Sudarsana",
-          "qualification": "MD, DNB (Cardiology)",
-          "speciality": "Anaesthesiologist & Pain Management",
-          "experience": "43 years",
-          "expertise": [
-            "Cardiac Interventions",
-            "Pacemaker",
-            "Valvular Interventions"
-          ]
-        },
-        {
-          "name": "Dr M Khallel",
-          "qualification": "M Sc (Dietetics & Food Service Mgmt)",
-          "speciality": "Physiotherapist",
-          "experience": "8 years",
-          "expertise": []
-        },
-        {
-          "name": "Dr Saritha T",
-          "qualification": "MSc (Dietetics), BSc (Food Science)",
-          "speciality": "Dietitian",
-          "experience": "18 years",
-          "expertise": []
-        }
-      ]
-    },
-    {
-      "location": "kukkatpally",
-      "doctors": [
-        {
-          "name": "Dr. Ranjith Nellore Mahesh",
-          "specialization": "Orthopaedic Surgeon",
-          "qualification": "MBBS, MS (Ortho), FIPO (Peadiatric Orthopaedics-IGICH), FIJR (Joint Replacement Surgery), FIRKR (Robotic Knee Replacement Surgery)",
-          "experience": "8 years"
-        },
-        {
-          "name": "Dr. R. Naga Sudha Ashok",
-          "specialization": "Surgical Gastroenterologist",
-          "qualification": "MBBS, MS - General Surgery, DNB - Surgical Gastroenterology, Consultant - GI, GI Oncology, HPB, Bariatric & Minimal Access Surgery",
-          "experience": "10 Years"
-        },
-        {
-          "name": "Dr. Sandeep Pemira",
-          "specialization": "Nephrologist",
-          "qualification": "MBBS, MD (Internal Medicine), DNB (Nephrology)",
-          "experience": "7yrs"
-        },
-        {
-          "name": "Dr Neelima.M",
-          "specialization": "Plastic & Reconstructive Surgery",
-          "qualification": "MBBS, MS (General Surgery), MCh Plastic Surgery",
-          "experience": "15 Years"
-        },
-        {
-          "name": "Dr Chinthakunta Raghavendra Reddy",
-          "specialization": "Medical Oncology and Hematologist",
-          "qualification": "MBBS, DNB General Medicine, DM Medical Oncology",
-          "experience": "5 Years"
-        },
-        {
-          "name": "Dr. Rajendar Byshetty",
-          "specialization": "Surgical Oncologist",
-          "qualification": "MBBS, MS, DNB, MCh (AIIMS), FMAS (Fellowship in Minimal Access Surgery)",
-          "experience": "5 Years"
-        },
-        {
-          "name": "Dr. Praneeth Reddy",
-          "specialization": "Orthopedic Surgeon",
-          "qualification": "MBBS, MS (Ortho), Fellow in Joint Replacement, Fellow in Shoulder & Elbow Surgery (Italy)",
-          "experience": "14 Years"
-        },
-        {
-          "name": "Dr Anudeep Davuluri",
-          "specialization": "Neurophysician",
-          "qualification": "MBBS, MD (Internal Medicine - NIMS), DM (Neurology) NIMHANS",
-          "experience": "3 years"
-        },
-        {
-          "name": "Dr. Varaprasad",
-          "specialization": "Neurosurgeon",
-          "qualification": "MBBS, MD (Anesthesiology & Critical Care), DNB - Neurosurgery",
-          "experience": "14 Years"
-        },
-        {
-          "name": "Dr. Tagore Mohan Grandhi",
-          "specialization": "Gastrointestinal Surgeon General, Bariatric & Minimal Access Surgeon",
-          "qualification": "MBBS, MS, FRCS (UK), DLS (France), Fellowship in Bariatric & Adv. Laparoscopic Surgery (USA), Robotic & Laparoscopic Colorectal Surgery (Korea)",
-          "experience": "28 Years"
-        },
-        {
-          "name": "DR. VINAY KUMAR",
-          "specialization": "General Physician & Diabetologist",
-          "qualification": "MBBS, DNB (General Medicine)",
-          "experience": "15 years"
-        },
-        {
-          "name": "Dr. Padmaja S",
-          "specialization": "Gynaecologist and Obstetrician",
-          "qualification": "MBBS, DGO (MRCOG) Obstetrics & Gynaecology",
-          "experience": "15 Years"
-        },
-        {
-          "name": "Dr Pramod Kumar Rao",
-          "specialization": "Sr. Consultant - Dept. of Cardiology",
-          "qualification": "MD, DNB (Medicine), DM Cardiology",
-          "experience": "18 Years"
-        },
-        {
-          "name": "Dr G B Varaprasad",
-          "specialization": "Consultant Neuro Surgeon",
-          "qualification": "MBBS, MD, DNB (Neurosurgery)",
-          "experience": "8 Years"
-        },
-        {
-          "name": "Dr M. Chandra Shekar",
-          "specialization": "HOD - Dept. of Paediatrics",
-          "qualification": "MD (Paediatrics) AIIMS (New Delhi), Fellow in Neonatology, Fellow in Paediatric Cardiology (MOH, Kuwait)",
-          "experience": "24 years"
-        },
-        {
-          "name": "Dr Vishwanatham Vemula",
-          "specialization": "HOD - Dept. of Internal Medicine",
-          "qualification": "MBBS, MD, ECFMG, CCDM",
-          "experience": "36 Years"
-        },
-        {
-          "name": "Dr Lokesh Kumar",
-          "specialization": "Psychiatrist",
-          "qualification": "MBBS, MD (Psychiatry)",
-          "experience": "13 Years"
-        },
-        {
-          "name": "Dr Payal Chitransi",
-          "specialization": "Consultant - Dept. of ENT",
-          "qualification": "MBBS, MS - ENT",
-          "experience": "17 Years"
-        },
-        {
-          "name": "Dr A Vishnu Sri",
-          "specialization": "Consultant Dentist",
-          "qualification": "Not Mentioned",
-          "experience": "Not Mentioned"
-        },
-        {
-          "name": "Dr Neehar Potluri",
-          "specialization": "Sr. Consultant Neurologist",
-          "qualification": "MBBS, MD - General Medicine, DM - Neurology",
-          "experience": "23 Years"
-        },
-        {
-          "name": "Dr Abhilash Sandhyala",
-          "specialization": "Interventional Radiologist & Endo Vascular Specialist",
-          "qualification": "MD, MBBS, FIVR (KEM)",
-          "experience": "9 Years"
-        },
-        {
-          "name": "Dr S.Kiran",
-          "specialization": "Consultant - Dermatology & Cosmetology",
-          "qualification": "MBBS, DDVL (Osm), DNB (Dermatology), MCSEPI, MIAS",
-          "experience": "23 years"
-        },
-        {
-          "name": "Dr G.V. Chanukya",
-          "specialization": "Consultant Endocrinology",
-          "qualification": "MD, DM, PGIMER (Chandigarh)",
-          "experience": "Not Mentioned"
-        },
-        {
-          "name": "Dr Ragi Prasad",
-          "specialization": "Sr. Consultant Orthopaedics",
-          "qualification": "MS (Ortho), FIHRS, FIJR (Germany)",
-          "experience": "21 Years"
-        },
-        {
-          "name": "Dr Ravinder Reddy",
-          "specialization": "Sr. Consultant - Dept. of Urology",
-          "qualification": "MBBS, MS, MCH",
-          "experience": "8 Years"
-        },
-        {
-          "name": "Dr Kiran Grandhi",
-          "specialization": "Consultant Pulmonology",
-          "qualification": "MBBS, MD - Pulmonary Medicine",
-          "experience": "16 Years"
-        },
-        {
-          "name": "Dr Potluri Neehar",
-          "specialization": "Consultant Neurology",
-          "qualification": "MD, DM",
-          "experience": "Not Mentioned"
-        },
-        {
-          "name": "Dr Potluri Neehar",
-          "specialization": "Consultant Neurology",
-          "qualification": "MD, DM",
-          "experience": "Not Mentioned"
-        },
-        {
-          "name": "Dr Sharan Basappa",
-          "specialization": "Sr. Consultant - Dept. of Neurosurgery",
-          "qualification": "MBBS, MS (Gen Surgery), DNB Neurosurgery",
-          "experience": "15 Years"
-        },
-        {
-          "name": "Dr Raju C H",
-          "specialization": "Pulmonologist",
-          "qualification": "MBBS, MD - Pulmonary Medicine",
-          "experience": "9 Years"
-        },
-        {
-          "name": "Dr S. Siva Kumar Reddy",
-          "specialization": "Consultant Cardiology",
-          "qualification": "MD, DM (NIMS)",
-          "experience": "Not Mentioned"
-        },
-        {
-          "name": "Dr Nagavender Rao M",
-          "specialization": "Senior Consultant Physician",
-          "qualification": "Not Mentioned",
-          "experience": "22 Years"
-        },
-        {
-          "name": "Dr Praveen K",
-          "specialization": "Consultant Pulmonologist",
-          "qualification": "MBBS, DTRD, FCCP (USA), FERS",
-          "experience": "13 years"
-        },
-        {
-          "name": "Dr Srinivas Reddy V",
-          "specialization": "Senior Consultant Oral & Maxillofacial Surgeon",
-          "qualification": "MDS, MFDS RCS (UK), FDSRCS (UK)",
-          "experience": "21 years"
-        },
-        {
-          "name": "Dr Sanjeeva Rao K",
-          "specialization": "Sr. Consultant Vascular & Endo Vascular Surgeon",
-          "qualification": "MBBS, DNB (General Surgery), MNAMS, FVES (Austria), FIVS (Chandigarh), CCEBDM",
-          "experience": "9 Years"
-        },
-        {
-          "name": "Dr Yugaveer Goud K",
-          "specialization": "Consultant Interventional Pulmonologist",
-          "qualification": "MBBS, MD, FCCP",
-          "experience": "11 years"
-        },
-        {
-          "name": "Dr Dudipala Raghuveer Reddy",
-          "specialization": "Consultant Plastic, Reconstructive and Microsurgeon",
-          "qualification": "MBBS, MS (General Surgery), MCh (Plastic and Reconstructive Surgery), FMAS, DMAS, FIHPBA",
-          "experience": "11 Years"
-        },
-        {
-          "name": "Dr Shilpa Ponnada",
-          "specialization": "Consultant Dermatologist & Hair Transplant Surgeon",
-          "qualification": "MBBS, MD",
-          "experience": "4 Years"
-        },
-        {
-          "name": "Dr. M. Rama Krishna Reddy",
-          "specialization": "Sr. Clinical & Interventional Pulmonologist",
-          "qualification": "MBBS, DTCD, DNB, FCCP (USA)",
-          "experience": "20 Years"
-        },
-        {
-          "name": "Dr. G. UMA SRI",
-          "specialization": "Fellowship in Sleep Medicine",
-          "qualification": "MBBS, DNB Pulmonology",
-          "experience": "4 Years"
-        }
-      ]
-    },    
-    {
-      "location": "kurnool",
-      "doctors": [
-        {
-          "id": 1,
-          "name": "Dr Ved Prakash",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "FRCS (Eng.)",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 2,
-          "name": "Dr M. Raghava Dutt",
-          "specialization": "Director and Chief of Spine Surgery",
-          "qualification": "MS (Ortho), FRCS (Edin), M.Ch.(Ortho) Liv. UK",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 3,
-          "name": "Dr Udai Prakash",
-          "specialization": "Director and Joint Replacement Surgeon",
-          "qualification": "FRCS(Eng.), FRCS(Edin.), FRCS (Tr & Ortho.)UK.",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 4,
-          "name": "Dr Vimal Rai",
-          "specialization": "Consultant General Physician",
-          "qualification": "M.D",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 5,
-          "name": "Dr STR Chari",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "MS",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 6,
-          "name": "Dr Pavan Kumar Goud",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "D.Ortho",
-          "experience": "Not Mentioned"
-        }
-      ]
-    },    
-    {
-      "location": "vizag",
-      "doctors": [
-        {
-          "id": 1,
-          "name": "Dr. Subramanyam S.S. Penneru",
-          "specialization": "Sr. Consultant Interventional Cardiologist & Endovascular Interventionist",
-          "qualification": "MBBS, MD, DM (NIMS) Gold Medalist (Nizams Institute of Medical Sciences)",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 2,
-          "name": "Dr. Siripurapu Govinda",
-          "specialization": "Consultant Neurologist",
-          "qualification": "MBBS, DNB - General Medicine, DM - Neurology - AIIMS Delhi",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 3,
-          "name": "Dr. B.V.R.N. Varma",
-          "specialization": "Consultant Orthopaedic Surgeon and Joint Replacement Surgeon, Institute of Bone & Joint Care",
-          "qualification": "MBBS, D.Ortho, MCh Ortho",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 4,
-          "name": "Dr. Vulli Venkatesh",
-          "specialization": "Consultant Pulmonologist",
-          "qualification": "MBBS MD, EDARM",
-          "experience": "8 Years"
-        },
-        {
-          "id": 5,
-          "name": "Dr. B Mohan Kalyan Phaniteja",
-          "specialization": "Consultant Orthopedics and Joint Replacement Surgeon with Robotic Experience",
-          "qualification": "MBBS, DNB Ortho, FIJR",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 6,
-          "name": "Dr. J. Uma Kanth Reddy",
-          "specialization": "Physiotherapist",
-          "qualification": "B.P.T, M.P.T (Neuro), MIAP",
-          "experience": "3 Years"
-        },
-        {
-          "id": 7,
-          "name": "Dr. J.N. Srinivasulu",
-          "specialization": "Consultant - Nephrologist",
-          "qualification": "MD, DM Nephrology",
-          "experience": "10 Years"
-        },
-        {
-          "id": 8,
-          "name": "Dr. L. Venkatesh",
-          "specialization": "Consultant - General Medicine",
-          "qualification": "M.D Gen. Med.",
-          "experience": "20 Years"
-        },
-        {
-          "id": 9,
-          "name": "Dr. Vidya Sagar Sammana",
-          "specialization": "General and Laparoscopic Surgeon",
-          "qualification": "MBBS, MS",
-          "experience": "5 Years"
-        },
-        {
-          "id": 10,
-          "name": "Dr. Pradeep Kumar Bachu",
-          "specialization": "Consultant - ER Physician",
-          "qualification": "MBBS, DEM, FIM, FICC",
-          "experience": "10 Years"
-        },
-        {
-          "id": 11,
-          "name": "Dr. Thalluri Prashanth",
-          "specialization": "Consultant Neurosurgeon",
-          "qualification": "MBBS, MS, M.Ch",
-          "experience": "8 Years"
-        },
-        {
-          "id": 12,
-          "name": "Surg L.t. Cdr. Dr. N. Deepali Prakesh (Retd)",
-          "specialization": "Consultant Physician",
-          "qualification": "Ex. Indian Navy, MBBS, DNB – Internal Medicine",
-          "experience": "19 Years"
-        },
-        {
-          "id": 13,
-          "name": "Dr. Annapurna Rao B",
-          "specialization": "Consultant ENT Surgeon & Otorhinolaryngologist",
-          "qualification": "MBBS, MS",
-          "experience": "29 Years"
-        },
-        {
-          "id": 14,
-          "name": "Dr. Vijay Kanth M",
-          "specialization": "Chief Anaesthesiologist",
-          "qualification": "MD Anaesthesiology",
-          "experience": "21 Years"
-        },
-        {
-          "id": 15,
-          "name": "Dr. Siddhartha T",
-          "specialization": "Consultant Plastic & Reconstruction Surgeon",
-          "qualification": "MBBS, MS (General Surgery), M Ch (Plastic Surgery) NIMS, Fellow in Microvascular surgery & Onco-reconstruction TMH, Mumbai",
-          "experience": "7 Years"
-        },
-        {
-          "id": 16,
-          "name": "Dr. Ravikiran Muddada",
-          "specialization": "Consultant Interventional Cardiologist",
-          "qualification": "MD, DM Cardiology",
-          "experience": "6 Years"
-        }
-      ]
-    },    
-    {
-      "location": "giggles-vizag",
-      "doctors": [
-        {
-          "id": 1,
-          "name": "Dr Ved Prakash",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "FRCS (Eng.)",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 2,
-          "name": "Dr M. Raghava Dutt",
-          "specialization": "Director and Chief of Spine Surgery",
-          "qualification": "MS (Ortho), FRCS (Edin), M.Ch.(Ortho) Liv. UK",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 3,
-          "name": "Dr Udai Prakash",
-          "specialization": "Director and Joint Replacement Surgeon",
-          "qualification": "FRCS(Eng.), FRCS(Edin.), FRCS (Tr & Ortho.)UK.",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 4,
-          "name": "Dr Vimal Rai",
-          "specialization": "Consultant General Physician",
-          "qualification": "M.D",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 5,
-          "name": "Dr STR Chari",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "MS",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 6,
-          "name": "Dr Pavan Kumar Goud",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "D.Ortho",
-          "experience": "Not Mentioned"
-        }
-      ]
-    },    
-    {
-      "location": "nampally",
-      "doctors": [
-        {
-          "id": 1,
-          "name": "Dr Ved Prakash",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "FRCS (Eng.)",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 2,
-          "name": "Dr M. Raghava Dutt",
-          "specialization": "Director and Chief of Spine Surgery",
-          "qualification": "MS (Ortho), FRCS (Edin), M.Ch.(Ortho) Liv. UK",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 3,
-          "name": "Dr Udai Prakash",
-          "specialization": "Director and Joint Replacement Surgeon",
-          "qualification": "FRCS(Eng.), FRCS(Edin.), FRCS (Tr & Ortho.)UK.",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 4,
-          "name": "Dr Vimal Rai",
-          "specialization": "Consultant General Physician",
-          "qualification": "M.D",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 5,
-          "name": "Dr STR Chari",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "MS",
-          "experience": "Not Mentioned"
-        },
-        {
-          "id": 6,
-          "name": "Dr Pavan Kumar Goud",
-          "specialization": "Consultant Orthopaedic Surgeon",
-          "qualification": "D.Ortho",
-          "experience": "Not Mentioned"
-        }
-      ]
-    }    
-  ]
-  
+  {
+    "location": "kothapet",
+    "doctors": [
+      {
+        "name": "Dr B Jaipal Reddy",
+        "qualification": "MBBS, MD - General Medicine, Diploma in Diabetes",
+        "speciality": "Consultant Physician (Diabetology)",
+        "experience": "19 years",
+        "expertise": [
+          "Management Of Pre – Diabetic Cases",
+          "Diabetic Complications",
+          "Thyroid Disorders",
+          "Hypertension",
+          "Body Pains",
+          "Infectious Diseases, Mainly Dengue Fevers",
+          "Vertigo",
+          "Chronic Kidney Condition",
+          "Adolescent And Geriatric Care",
+          "Dyslipidemia",
+          "Joint Pains (Including RA)",
+          "Poisoning",
+          "Regional Pain Syndrome",
+          "Fibromyalgia"
+        ]
+      },
+      {
+        "name": "Dr Pavan Kumar Reddy",
+        "qualification": "MBBS, MD (Internal Medicine)",
+        "speciality": "General Physician",
+        "experience": "18 years",
+        "expertise": [
+          "Management Of Pre – Diabetic Cases",
+          "Diabetic Complications",
+          "Thyroid Disorders",
+          "Hypertension",
+          "High Cholesterol Diseases (Dyslipidemia)",
+          "Sepsis And Infectious Diseases",
+          "Vertigo"
+        ]
+      },
+      {
+        "name": "Dr U P Sharma",
+        "qualification": "MD (General Medicine), DM (Neurology)",
+        "speciality": "Neurologist",
+        "experience": "",
+        "expertise": []
+      },
+      {
+        "name": "Dr Mastan Reddy",
+        "qualification": "M.S, MCh Neuro Surgery",
+        "speciality": "Neuro & Spine Surgeon",
+        "experience": "25 years",
+        "expertise": [
+          "Brain Tumors",
+          "Vascular Surgeries",
+          "Spine Surgery"
+        ]
+      },
+      {
+        "name": "Dr Raghudeep Palla",
+        "qualification": "MBBS, MD (Pulmonology), IDCCM",
+        "speciality": "Pulmonologist",
+        "experience": "10 years",
+        "expertise": [
+          "Critical Care",
+          "Interventional Pulmonology",
+          "Allergy",
+          "Asthma",
+          "COPD & Chest Infections"
+        ]
+      },
+      {
+        "name": "Dr K.V. Venugopal Reddy",
+        "qualification": "MD, DM (Gastroenterology)",
+        "speciality": "Consultant Gastroenterologist",
+        "experience": "15 years",
+        "expertise": [
+          "Acid Peptic Disease",
+          "Jaundice",
+          "Liver, Pancreatic, Bile Duct Diseases",
+          "Ulcerative Colitis and Crohn’s Disease",
+          "Endoscopic & Colonoscopic Procedures",
+          "ERCP/Biliary Stenting",
+          "Peptic Ulcer Disease",
+          "Banding – EVL"
+        ]
+      },
+      {
+        "name": "Dr Jayasimha Nagella",
+        "qualification": "MBBS, DNB - General Surgery",
+        "speciality": "Laparoscopic, General Surgeon",
+        "experience": "13 years",
+        "expertise": []
+      },
+      {
+        "name": "Dr K. Srikanth",
+        "qualification": "MBBS, DNB (ENT), DLO MNAMS",
+        "speciality": "ENT Surgeon",
+        "experience": "18 years",
+        "expertise": [
+          "Tonsil and Adenoid Surgery",
+          "Microscopic Laryngeal Surgery",
+          "Grommet Insertion",
+          "Endoscopic DCR",
+          "Optic Nerve Decompression",
+          "Ear Problem Treatment",
+          "Allergy Treatment",
+          "FESS",
+          "Ear Surgery",
+          "Tinnitus Management",
+          "Vertigo",
+          "Thyroid Surgery",
+          "Septorhinoplasty",
+          "Hearing Loss and Aid"
+        ]
+      },
+      {
+        "name": "Dr Vijay Bhaskar Mallela",
+        "qualification": "MD, FAAD",
+        "speciality": "Dermatologist (Cosmetology)",
+        "experience": "8 years",
+        "expertise": [
+          "Dermatology",
+          "Trichology",
+          "Laser Surgeries"
+        ]
+      },
+      {
+        "name": "Dr R. Padma Kumari",
+        "qualification": "MBBS, MD - Obstetrics & Gynaecology",
+        "speciality": "Gynaecologist",
+        "experience": "26 years",
+        "expertise": [
+          "High Risk Pregnancy",
+          "Pregnancy Induced Hypertension",
+          "Eclampsia And Pre-Eclampsia",
+          "Elective And Emergency LSCS",
+          "IVF",
+          "Gynic Surgery"
+        ]
+      },
+      {
+        "name": "Dr K. Naveen",
+        "qualification": "BDS, MDS, FICUI",
+        "speciality": "Maxillofacial Surgeon",
+        "experience": "12 years",
+        "expertise": [
+          "Maxillofacial Trauma",
+          "Facial Cosmetic Surgery",
+          "Rhinoplasty",
+          "Cleft Lip and Palate",
+          "Oral Tumors",
+          "Reconstructive Surgery"
+        ]
+      },
+      {
+        "name": "Dr Santhosh Bukya",
+        "qualification": "MBBS, MS, MCh - Urology",
+        "speciality": "Urologist, Andrologist",
+        "experience": "13 years",
+        "expertise": [
+          "Endourology",
+          "Laparoscopy",
+          "Renal Transplantation",
+          "Uro-oncology",
+          "Andrology",
+          "Microsurgical Andrology"
+        ]
+      },
+      {
+        "name": "Dr Sameera K",
+        "qualification": "MBBS, MS (General Surgery), FMAS, FISCP",
+        "speciality": "Laparoscopic Surgeon",
+        "experience": "7 years",
+        "expertise": []
+      },
+      {
+        "name": "Dr M Saradhi Gooud",
+        "qualification": "MBBS, MD (Psychiatry)",
+        "speciality": "Psychiatrist",
+        "experience": "18 years",
+        "expertise": [
+          "Emergency Psychiatry",
+          "Psychopharmacotherapy",
+          "Electroconvulsive Therapy",
+          "CBT",
+          "Counseling",
+          "OCD",
+          "De-Addiction"
+        ]
+      },
+      {
+        "name": "Dr J Janardhan Reddy",
+        "qualification": "MBBS, FRCS",
+        "speciality": "Laparoscopy & Proctology Surgeon",
+        "experience": "55 years",
+        "expertise": [
+          "Anorectal Surgery",
+          "Hernia",
+          "Appendisectomy",
+          "Gall Bladder Surgery",
+          "Piles Surgery",
+          "Thyroidectomy"
+        ]
+      },
+      {
+        "name": "Dr Vamshi Krishna Reddy C",
+        "qualification": "MS (Ortho), DNB (Ortho), AOA Fellowship",
+        "speciality": "Joint Replacement Surgeon",
+        "experience": "14 years",
+        "expertise": [
+          "Primary and Revision Joint Replacement Surgeries"
+        ]
+      },
+      {
+        "name": "Dr M A Suboor Shaherose",
+        "qualification": "MBBS, MD, DrNB (Medical Oncology)",
+        "speciality": "Medical Oncologist",
+        "experience": "3 years",
+        "expertise": [
+          "Breast Cancer",
+          "GI Cancers",
+          "Gynecological Cancers",
+          "Lung Cancer",
+          "Leukemias",
+          "Lymphomas",
+          "Targeted Therapy",
+          "Immunotherapy",
+          "Stem Cell Transplantation"
+        ]
+      },
+      {
+        "name": "Dr CH. Nagaraj",
+        "qualification": "MD, PDCC",
+        "speciality": "Anaesthesiologist",
+        "experience": "26 years",
+        "expertise": [
+          "Cardiac Anaesthesia",
+          "Neuro Anaesthesia",
+          "Renal Anaesthesia",
+          "Intensive Care"
+        ]
+      },
+      {
+        "name": "Dr B. Sreenivas Rao",
+        "qualification": "MBBS, DNB (Med), DNB (Nephro)",
+        "speciality": "Nephrologist",
+        "experience": "14 years",
+        "expertise": [
+          "Kidney Injury",
+          "Hypertension",
+          "Chronic Kidney Disease",
+          "Kidney Stones",
+          "Transplantation"
+        ]
+      },
+      {
+        "name": "Dr Shyam Sunder Reddy",
+        "qualification": "MBBS, DNB",
+        "speciality": "Orthopaedic Surgeon",
+        "experience": "13 years",
+        "expertise": [
+          "Polytrauma",
+          "Joint Replacement"
+        ]
+      },
+      {
+        "name": "Dr S Sangeetha Santosh",
+        "qualification": "MBBS, MD, DM (Endocrinology)",
+        "speciality": "Endocrinologist",
+        "experience": "12 years",
+        "expertise": []
+      },
+      {
+        "name": "Dr Surya Reddy",
+        "qualification": "DNB (Anaesthesia)",
+        "speciality": "Consultant Intensivist",
+        "experience": "25 years",
+        "expertise": [
+          "Critical Care for Respiratory, Cardiac, Neuro and Renal",
+          "Trauma Cases",
+          "ECMO Management"
+        ]
+      },
+      {
+        "name": "Dr K Girish Kumar",
+        "qualification": "MBBS, MS, MRCS, MCh (Surgical Oncology)",
+        "speciality": "Surgical Oncologist",
+        "experience": "14 years",
+        "expertise": [
+          "Head & Neck Oncology",
+          "Breast Oncology",
+          "Colorectal Cancer",
+          "Hepatobiliary & Pancreatic Cancer"
+        ]
+      },
+      {
+        "name": "Dr Ch Ranjit Kumar",
+        "qualification": "MD (Anaesthesia), FCCCM",
+        "speciality": "Anaesthesiologist & Pain Management",
+        "experience": "3 years",
+        "expertise": []
+      },
+      {
+        "name": "Dr S Ravinder",
+        "qualification": "MBBS, FCCCM",
+        "speciality": "Intensivist",
+        "experience": "4 years",
+        "expertise": [
+          "Ventilatory Management",
+          "Critical Care",
+          "ECMO",
+          "Sepsis",
+          "Burns"
+        ]
+      },
+      {
+        "name": "Dr N Srinivas",
+        "qualification": "MBBS, PGDCC (Cardiology)",
+        "speciality": "Cardiologist",
+        "experience": "12 years",
+        "expertise": [
+          "Cardiac Interventions",
+          "Pacemaker Installation",
+          "Valvular Interventions"
+        ]
+      },
+      {
+        "name": "Dr V.A. Vani",
+        "qualification": "MBBS, DA, FCCCM",
+        "speciality": "Anaesthesiologist",
+        "experience": "12 years",
+        "expertise": [
+          "Anaesthesia"
+        ]
+      },
+      {
+        "name": "Dr G Sudarsana",
+        "qualification": "MD, DNB (Cardiology)",
+        "speciality": "Anaesthesiologist & Pain Management",
+        "experience": "43 years",
+        "expertise": [
+          "Cardiac Interventions",
+          "Pacemaker",
+          "Valvular Interventions"
+        ]
+      },
+      {
+        "name": "Dr M Khallel",
+        "qualification": "M Sc (Dietetics & Food Service Mgmt)",
+        "speciality": "Physiotherapist",
+        "experience": "8 years",
+        "expertise": []
+      },
+      {
+        "name": "Dr Saritha T",
+        "qualification": "MSc (Dietetics), BSc (Food Science)",
+        "speciality": "Dietitian",
+        "experience": "18 years",
+        "expertise": []
+      }
+    ]
+  },
+  {
+    "location": "kukkatpally",
+    "doctors": [
+      {
+        "doctor_name": "Dr. Padmaja Subrahmanyam",
+        "doctor_qualification": [
+          "MBBS, DGO(MRCOG) OBSTETRICS & GYNAECOLOGY"
+        ],
+        "doctor_designation": "Gynecology And Obstetrics",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "25 yrs",
+        "doctor_bio": "Dr Padmaja Subramanium is the best Gynaecologist in Hyderabad with clinical experience in diagnosing and treating the patients with various diseases. She has over 5 years of experience in the Department of Gynaecology & Obstetrics. She is currently associated with Omni Hospitals and is quite well-known for her work. A renowned gynaecologist in Kukatpally, Hyderabad, Dr Padmaja Subramanium has been practising gynaecology successfully and is well known for treating women issues and menstruation problems, not only in Kukatpally but in entire Hyderabad too. Listen to Dr Padmaja Subramanium, working in the Department Of Gynaecology at Omni Hospitals Kukatpally, talk about various woman health issues, their causes and other lesser known facts about the gynaecological issues",
+        "doctor_awards_honers": "An active member of Fousi, Paper presentation at National Conference and Audit on Diabetes in Pregnancy in the UK.",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/padmaja_subramanium.png",
+        "expertise": [
+          "Caesarean Section",
+          "Cervical Cerclage for Incompetent Cervix",
+          "Gynecological Total Abdominal Hysterectomy",
+          "Vaginal Hysterectomy",
+          "Laparoscopic Assisted V.H"
+        ]
+      },
+      {
+        "doctor_name": "Dr. Ruthvik Reddy",
+        "doctor_qualification": [
+          "MBBS, DNB - Pediatrics"
+        ],
+        "doctor_designation": "Consultant Pediatrician",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "2 Years",
+        "doctor_bio": "Dr. Ruthvik Reddy is a dedicated pediatrician with expertise in newborn and infant care, offering compassionate medical support during the most critical stages of early development. He specializes in growth monitoring, nutritional guidance, and timely immunization to ensure healthy physical and cognitive development in children. Dr. Reddy is also experienced in managing childhood allergies and common infections, with a strong focus on preventive care. His proficiency in neonatal intensive care allows him to provide advanced support for newborns with complex medical needs. With a patient- and family-centered approach, Dr. Ruthvik Reddy is committed to delivering high-quality, personalized care that supports the long-term health and well-being of every child he treats.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Newborn and infant care",
+          "Growth monitoring",
+          "Nutrition and immunization",
+          "Childhood allergies and infections",
+          "Newborn intensive care unit"
+        ]
+      },
+      {
+        "doctor_name": "Dr. Srinivasulu Talacheru",
+        "doctor_qualification": [
+          "MBBS, MD - Internal Medicine"
+        ],
+        "doctor_designation": "General Physician, Diabetologist, Critical Care Specialist",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "23 Years",
+        "doctor_bio": "Dr. Srinivasulu Talacheru is a highly experienced physician with over 23 years of clinical expertise in Internal Medicine and Critical Care. He specializes in managing all types of fevers, multi-organ failure, infectious diseases, diabetes, hypertension, thyroid and endocrine disorders. He is also skilled in treating rheumatological and lung conditions like asthma, COPD, and TB. Known for his evidence-based approach and compassionate care, Dr. Talacheru delivers comprehensive treatment for both acute and chronic conditions, ensuring optimal outcomes in outpatient and critical care.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "All kinds of Fevers & Multi organ failures",
+          "Infectious Diseases",
+          "Diabetes mellitus & Hypertension",
+          "Thyroid",
+          "Rheumatology",
+          "Critical Care",
+          "Lung Diseases (Asthma, COPD & TB)",
+          "Endocrine disorders"
+        ]
+      },
+      {
+        "doctor_name": "Dr.Ch. Saidulu",
+        "doctor_qualification": [
+          "MBBS, MD - General Medicine",
+          "DrNB - Medical Gastroenterology",
+          "ERCP (Endoscopic Retrograde Cholangiopancreatography)",
+          "Endoscopic Ultrasound (EUS) Diagnostic & FNAC",
+          "Liver Diseases & Disorders (Hepatitis, Fatty Liver, Cirrhosis, Liver Cancer)",
+          "Gastrointestinal Endoscopy (Diagnostic & Therapeutic Procedures)",
+          "Foreign Body Removal",
+          "Stricture Dilatation",
+          "Percutaneous Endoscopic Gastrostomy (PEG)",
+          "Gastrointestinal Bleeding & Ulcers Treatment",
+          "Endoscopic Variceal Ligation (EVL Banding)",
+          "Management of Liver Transplant Patients",
+          "Management of acute and chronic pancreatitis & complications"
+        ],
+        "doctor_designation": "Medical Gastroenterologist",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "6 Years",
+        "doctor_bio": "Dr. Ch. Saidulu is an accomplished Medical Gastroenterologist with over 6 years of clinical experience. He specializes in advanced diagnostic and therapeutic procedures, including Endoscopic Ultrasound (EUS) with FNAC, Endoscopic Retrograde Cholangiopancreatography (ERCP), EVL banding, and Endoscopic Mucosal Resection (EMR). Dr. Saidulu has extensive expertise in managing gastrointestinal conditions such as acid reflux, irritable bowel syndrome (IBS), inflammatory bowel disease (IBD), liver diseases, and pancreatic disorders. He is also proficient in managing GI cancers and liver cirrhosis, offering comprehensive care for complex gastrointestinal conditions with a patient-centered approach.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": []
+      },
+      {
+        "doctor_name": "Dr. Ranjith Nellore Mahesh",
+        "doctor_qualification": [
+          "MBBS, MS (Ortho) FIPO (Paediatric Orthopaedics-IGICH)",
+          "FIJR (Joint Replacement Surgery)",
+          " FIRKR (Robotic Knee Replacement Surgery)"
+        ],
+        "doctor_designation": "Orthopaedic Surgeon",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "8 years",
+        "doctor_bio": "Specialist in Pediatric Orthopedics & Joint Replacement Surgery Dr. Ranjith Nellore Mahesh is a highly skilled orthopedic surgeon with extensive experience in treating complex pediatric orthopedic conditions and performing hip and knee replacement surgeries. His expertise includes managing cases of Developmental Dysplasia of the Hip (DDH), Cerebral Palsy, Slipped Capital Femoral Epiphysis (SCFE), Septic Arthritis, Osteomyelitis, Coxa Vara, Blount’s Disease, Congenital Talipes Equinovarus (CTEV), Congenital Vertical Talus (CVT), and various deformity corrections.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Trauma – Fracture management",
+          "Replacements – Knee and hip replacements and revisions",
+          "Robotic knee replacements",
+          "Paediatric ortho – CTEV (Club Foot)",
+          "Septic arthritis",
+          "Osteomyelitis",
+          "Developmental dysplasia of the hip",
+          "Deformity corrections of upper and Lower Limbs",
+          "Cerebral Palsy",
+          "SCFE",
+          "Flat foot corrections",
+          "Perthes disease"
+        ]
+      },
+      {
+        "doctor_name": "Dr. R. Naga Sudha Ashok",
+        "doctor_qualification": [
+          "MBBS, MS - General Surgery, DNB - Surgical Gastroenterology",
+          "Consultant - GI, GI Oncology, HPB, Bariatric & Minimal Access Surgery"
+        ],
+        "doctor_designation": "Surgical Gastroenterologist",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "10 Years",
+        "doctor_bio": "Dr. R. Naga Sudha Ashok is a highly experienced Surgical Gastroenterologist with over 10 years of expertise in the field. He completed his MBBS and MS in General Surgery from Dr. NTR University of Health Sciences, Andhra Pradesh, and further pursued a DNB in Surgical Gastroenterology. Dr. Ashok specializes in advanced laparoscopic surgery and has vast experience in surgeries of the pancreas, liver, and gallbladder. He is skilled in laparoscopic hernia surgeries, laser surgery for anal fissures, piles, and fistulas, as well as bariatric and metabolic surgery for weight loss. Additionally, his expertise extends to treating gastrointestinal cancers, including those of the esophagus, gallbladder, liver, pancreas, stomach, small intestine, large intestine, and rectum. Dr. Ashok is also adept in colorectal surgeries, GI trauma, rescue surgery, and liver transplantation, providing comprehensive care for patients with complex gastrointestinal conditions.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Advanced Laparoscopic Surgery",
+          "Surgery of the Pancreas, Liver, and Gall Bladder",
+          "Laparoscopic Hernia Surgeries",
+          "Laser Surgery for Anal Fissure, Pile,s and Fistula",
+          "Gl Cancers (Surgery for cancers related to the Esophagus, Gall Bladder, Liver, Pancreas, Stomach, Small Intestine, Large Intestine, and Rectum)",
+          "Bariatric & Metabolic Surgery for weight lossColo-rectal Surgeries",
+          "GI Trauma & Rescue Surgery",
+          "Liver Transplantation"
+        ]
+      },
+      {
+        "doctor_name": "Dr. Sandeep Pemira",
+        "doctor_qualification": [
+          "MBBS,MD(Internal Medicine)",
+          "DNB ( Nephrology)"
+        ],
+        "doctor_designation": "Nephrologist",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "7 Years",
+        "doctor_bio": "Dr. Sandeep Pemira is a highly experienced Nephrologist renowned for his expertise in kidney care. As an experienced doctor in the field of nephrology, Dr. Pemira has dedicated himself to providing exceptional patient care and advancing the understanding and treatment of kidney-related conditions. His commitment to excellence and patient well-being is evident in his approach to diagnosis, treatment, and ongoing management of kidney diseases.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Acute Kidney Injury",
+          "Glomerular Diseases",
+          "Chronic Kidney Diseases",
+          "Kidney Biopsy",
+          "Hemodialysis",
+          "CAPD/APD (Peritoneal dialysis)",
+          "Plasmapheresis",
+          "Critical Care Nephrology",
+          "Transplantation"
+        ]
+      },
+      {
+        "doctor_name": "Dr Neelima.M",
+        "doctor_qualification": [
+          "MBBS, MS (general surgery)",
+          "MCh plastic surgery"
+        ],
+        "doctor_designation": "Plastic & Reconstructive Surgery",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "15 Years",
+        "doctor_bio": "Dr. Neelima Mamidipally is a Board-Certified Plastic & Reconstructive Surgeon with over 13 years of experience in Hyderabad. She completed her MBBS from Prathima Medical College, her MS in General Surgery from SVS Medical College, Mahabubnagar, and her MCh in Plastic & Reconstructive Surgery from Gandhi Medical College & Hospital. She also served as a Former Assistant Professor in the Department of General Surgery at Vydehi Institute of Medical Sciences, Bangalore.  Dr. Neelima specializes in facial trauma, hand trauma, burns management, and cosmetic surgeries including breast augmentation, abdominoplasty, and facial aesthetics procedures (Botox, fillers). She is a proud member of the Indian Association of Aesthetic Plastic Surgeons (IAAPS), The Association of Plastic Surgeons of India (APSI), and APRAS (Association of Plastic, Reconstructive, and Aesthetic Surgeons of AP & Telangana). Her meticulous approach ensures minimal scarring and quick recovery, making her a trusted choice for patients seeking safe, natural-looking results with empathetic care.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Facial plastic and reconstructive surgeries",
+          "Acute burns management",
+          "Facial trauma &Hand trauma management",
+          "Breast surgeries (breast augmentation,  Breast lift, Breast reduction)",
+          "Abdominoplasty (Tummy Tuck), liposuction, and Hair transplantation.",
+          "Cosmetic plastic surgery-Implant, Botox, fillers"
+        ]
+      },
+      {
+        "doctor_name": "Dr Chinthakunta Raghavendra Reddy",
+        "doctor_qualification": [
+          "MBBS, DNB General Medicine",
+          "DM Medical Oncology"
+        ],
+        "doctor_designation": "Medical Oncology and Hematologist",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "5 Years",
+        "doctor_bio": "Dr. Chinthakunta Raghavendra Reddy, MBBS, DNB, DM, is a seasoned Medical Oncologist and Hematologist with 5 years of experience. Specializing in Breast, Lung, Ovarian, GI cancers, Sarcomas, and Leukemias, he is dedicated to providing personalized care and staying at the forefront of oncological advancements.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Breast Cancer",
+          "Lung Cancer",
+          "Ovarian Cancer",
+          "GI Cancer",
+          "Sarcomas",
+          "Leukemias"
+        ]
+      },
+      {
+        "doctor_name": "Dr. Rajendar Byshetty",
+        "doctor_qualification": [
+          "MBBS, MS,DNB, Mch(AIIMS)",
+          "Fellow in joint Replacement",
+          "Fellow in Shoulder & Elbow Surgery ( Italy)"
+        ],
+        "doctor_designation": "Orthopedic Surgeon",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "14 Years",
+        "doctor_bio": "Dr. Praneeth Reddy stands as an eminent orthopedic surgeon applauded for his expertise in trauma (including fracture management), sports medicine, Hip, knee, and joint replacement surgeries (both primary and revision), hip regrow therapy, etc. With a wealth of experience, he leads in diagnosing, treating fractures, and ensuring optimal recovery. His proficiency extends to sports-related injuries and advanced joint replacement procedures.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Trauma (Including Fracture Management)",
+          "Joint Replacements",
+          "Sports Medicine (Arthroscopic Surgeries)",
+          "Knee & Joint Replacement Surgeries (Primary & Revision)",
+          "Hip Regrow Therapy",
+          "Orthobiologics (PRP injection / BMAC)"
+        ]
+      },
+      {
+        "doctor_name": "Dr. Praneeth Reddy",
+        "doctor_qualification": [
+          "MBBS, MS(Ortho)",
+          "FMAS(Fellowship in Minimal access surgery)"
+        ],
+        "doctor_designation": "Surgical Oncologist",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "5 Years",
+        "doctor_bio": "Dr. Rajendar Byshetty is a skilled Surgical Oncologist with 5 years of experience. He completed his MS at JIPMER, followed by a DNB from NBE, a Fellowship in Minimal Access Surgery (FMAS) from AMASI, and an MCh from AIIMS, Jodhpur. Dr. Byshetty excels in advanced cancer surgeries, including oncoplastic breast cancer surgery, cytoreductive surgeries with HIPEC, and minimally invasive procedures for various cancers. His expertise also covers complex multiorgan resections and reconstructive surgeries for oral cancer. Dr. Byshetty is dedicated to providing comprehensive and innovative cancer care to his patients.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Oncoplastic Breast Cancer Surgery",
+          "Cytoreductive Surgeries + HIPEC for Ovarian Cancer",
+          "Esophageal Cancer",
+          "Gastric Cancer",
+          "Colon Cancer",
+          "Multiorgan Visceral Resection, Retro Peritoneal Resection",
+          "Oral Cancer Resection & Pedicled",
+          "Flap reconstruction"
+        ]
+      },
+      {
+        "doctor_name": "Dr Anudeep Davuluri",
+        "doctor_qualification": [
+          "MBBS, MD (Internal Medicine-NIMS)",
+          "DM (Neurology) NIMHANS",
+          "Consultant Neuro physician"
+        ],
+        "doctor_designation": "Neurophysician",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "3 Years",
+        "doctor_bio": "Dr Anudeep Davuluri is a Neurophysician from the prestigious NIMHANS-Bengaluru, a leading neuroscience center across Southeast Asia. He has completed his General medicine from NIMS-Hyderabad. He has expertise in stroke management(thrombolytic therapy), epilepsy, vertigo, and migraine /headaches management. His other areas of expertise are Parkinson’s disease, Alzheimer’s disease, neuromuscular disorders, Botox injections for dystonia & spasticity, electrophysiology(ENMG), multiple sclerosis, and sleep medicine.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Headache, Vertigo, Chronic Pain Syndromes, Epilepsy",
+          "Stroke, TIA (Thrombolysis Therapy)",
+          "CVT",
+          "Neuroimmunology – Multiple Sclerosis, NMOSD, Autoimmune Encephalitis",
+          "Parkinson’s Disease",
+          "Peripheral Neuropathy, Myasthenia Gravis, Myopathy",
+          "Rapidly Progressive Dementia, GBS, Neuroinfections",
+          "Botox Therapy for Dystonia and Spasticity"
+        ]
+      },
+      {
+        "doctor_name": "Dr. Varaprasad",
+        "doctor_qualification": [
+          "MBBS, MD (Anesthesiology & Critical Care)",
+          "DNB - Neurosurgery Senior Consultant Neurosurgeon"
+        ],
+        "doctor_designation": "Neurosurgeon",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "14 Years",
+        "doctor_bio": "Dr. Varaprasad has 14+ years of experience. he has expertise in Spine Surgeries like Minimal Invasive Surgery, Endoscopic Spine Surgeries & Advanced Spine Surgeries. (OLIF, LLIF, ALIF, PPLIF & Spinal Prosthetic Surgeries) Endoscopic, Stereotactic & Functional Neurosurgeries, & Epilepsy Surgeries (Prosthetic Surgeries – Vagus Nerve Stimulation Surgeries)",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Minimal Invasive Spine Surgery",
+          "Endoscopic – Neurosurgery",
+          "Pediatric Neurosurgery",
+          "Functional Neurosurgery"
+        ]
+      },
+      {
+        "doctor_name": "Dr. Tagore Mohan Grandhi",
+        "doctor_qualification": [
+          "MBBS, MS, FRCS (UK)",
+          " DLS (France) Fellowship in Bariatric & Adv. Laparoscopic Surgery (USA) Robotic & Laparoscopic Colorectal Surgery (Korea)"
+        ],
+        "doctor_designation": "Gastrointestinal Surgeon General, Bariatric & Minimal Access Surgeon",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "14 Years",
+        "doctor_bio": "Dr. Tagore Mohan Grandhi is a highly respected figure in the field of surgery, known for his surgical precision, compassionate patient care, and commitment to excellence. With nearly three decades of experience, he has positively impacted the lives of countless patients through his skillful surgical interventions. Dr.Tagore Mohan Grandhi dedication to advancing surgical techniques and his unwavering focus on patient outcomes make him a trusted healthcare provider in the realm of laparoscopic and general surgery.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Advanced Laparoscopic surgeries",
+          "Bariatric surgery (weight loss surgery)",
+          "Upper gastrointestinal surgery",
+          "Colorectal surgery",
+          "Biliary & Pancreatic surgery",
+          "Giant hernia surgery (ACST, TAR)",
+          "Anorectal surgery",
+          "Piles surgery (Stapler, Laser)",
+          "Anal fissure (Open, Laser)",
+          "Anal fistula (Open, Laser, endoscopic)",
+          "Pilonidal sinus (EPSiT, Laser, flaps)",
+          "Varicose vein surgery (Laser, Glue)"
+        ]
+      },
+      {
+        "doctor_name": "DR. VINAY KUMAR",
+        "doctor_qualification": [
+          "MBBS, DNB ( General Medicine)"
+        ],
+        "doctor_designation": "General Physician & Diabetologist",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "15 years",
+        "doctor_bio": "Dr. Vinay Kumar, MBBS, DNB, brings over 15 years of expertise as a General Physician and Diabetologist. Proficient in managing diverse medical conditions, he specializes in diabetes and endocrine disorders. With a focus on personalized care, Dr. Vinay Kumar adeptly handles outpatient and critical care scenarios. His areas of proficiency include hypertension, thyroid disorders, autoimmune diseases, and more. Renowned for his precision and compassionate approach, he remains committed to delivering excellence in patient care.",
+        "doctor_awards_honers": "",
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Expertise in the management of Diabetes and other Endocrinological disorders",
+          "Can perform all the medical interventions individually",
+          "Expertise in PUO and in cases with Diagnostic Dilemma",
+          "In diagnosing and treating",
+          "– Hypertension",
+          "– Diabetes",
+          "– Thyroid Disorders",
+          "– Obesity",
+          "– Unexplained Weight Loss",
+          "– High Cholesterol Disorders",
+          "– Autoimmune Diseases",
+          "– Chronic Kidney Disease",
+          "– Infectious Disease",
+          "– Cardiovascular Diseases",
+          "– Neurological Diseases",
+          "– Critical Illness",
+          "– Gastrointestinal Disorders",
+          "– Human Immunodeficiency Virus (HIV)",
+          "– Metabolic syndromes",
+          "– Polycystic ovary syndrome",
+          "– Hypogonadism",
+          "– Hormonal imbalances",
+          "– Respiratory Infections",
+          "– Allergies"
+        ]
+      },
+      {
+        "doctor_name": "Dr Pramod Kumar Rao",
+        "doctor_qualification": [
+          "MD, DNB (medicine)",
+          "DM Cardiology"
+        ],
+        "doctor_designation": "Sr. consultant - Dept. of Cardiology",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "18 Years",
+        "doctor_bio": "Dr. Pramod Kumar Rao is a Cardiologist and Interventional Cardiologist in Hyderabad and has an experience of 10 years in these fields. He completed MBBS from K.M.C in 2001, MD – General Medicine from Gandhi Medical College, Hyderabad in 2005 and DM – Cardiology from Sri Venkateswara Institute of Medical Sciences (SVIMS), Tirupati in 2008.",
+        "doctor_awards_honers": [
+          "Gold Medal in Pharmacology -KMC",
+          "Gold Medal in Medicine – NTR UHS",
+          "Shanthi Ayyangar Gold Medal- NTR UHS",
+          "AV Gandhi Award in Cardiology"
+        ],
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Sr. Interventional Cardiologist",
+          "Specialist in Transradial",
+          "Interventions",
+          "Primary Angioplasty",
+          "Devices",
+          "ICDS & CRTD",
+          "Peripheral Interventional Carotid",
+          "Renal Angioplasty",
+          "Baloon Angioplasty Procedures"
+        ]
+      },
+      {
+        "doctor_name": "Dr Lokesh Kumar",
+        "doctor_qualification": [
+          "MBBS, MD (PSYCHIATRY)"
+        ],
+        "doctor_designation": "Psychiatraist",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "13 Years",
+        "doctor_bio": "Dr. Lokesh Kumar is a Psychiatrist in Miyapur, Hyderabad and has an experience of 4 years in this field. Dr. Lokesh Kumar practices at OMNI Hospitals in Kukatpally, Hyderabad. He completed MBBS from Mamata Medical College, Khammam in 2009 and MD – Psychiatry from Kamineni Institute of Medical Sciences, Narketpally in 2013. Some of the services provided by the doctor are: Psychosocial rehabilitation, Mental health, Insanity, Therapy for Austim and Psychotherapy for Couples etc.",
+        "doctor_awards_honers": [],
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Dementia",
+          "Alcohol, nicotine deaddiction",
+          "Anger management",
+          "Schizophrenia",
+          "Depression, Mania, other mood disorders",
+          "Phobias",
+          "OCD",
+          "Anxiety disorders",
+          "Stress related disorders",
+          "Sleep & Sexual health issues"
+        ]
+      },
+      {
+        "doctor_name": "Dr Payal Chitransi",
+        "doctor_qualification": [
+          "MBBS, MS-ENT"
+        ],
+        "doctor_designation": "Consultant - Dept. of ENT",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "17 Years",
+        "doctor_bio": "Dr. Payal Chitranshi is an ENT/ Otorhinolaryngologist in Kukatpally, Hyderabad and has an experience of 11 years in this field. Dr. Payal Chitranshi practices at OMNI Hospitals in Kukatpally, Hyderabad. She completed MBBS from LTMMC Sion Mumbai in 2000 and MS – ENT from LTMMC Sion Mumbai in 2006. Some of the services provided by the doctor are: Head and Neck Tumor / Cancer Surgery, Surgery for Snoring, Thyroid Disorder Treatment, Microsurgery of the Larynx and Ear Micro Surgery etc. Listen to Dr. Payal Chitransi, ENT Doctor at Omni Hospitals Kukatpally, talk about various ENT issues, their causes and other lesser known facts about the issues regarding ENT.",
+        "doctor_awards_honers": [],
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Microsurgery of the Larynx",
+          "Surgery for Snoring",
+          "Functional Endoscopic",
+          "Sinus Surgery – FESS",
+          "Ear Micro Surgery",
+          "Throat and Voice problems",
+          "Head and Neck Tumor",
+          "Thyroid Disorder Treatment"
+        ]
+      },
+      {
+        "doctor_name": "Dr S.Kiran",
+        "doctor_qualification": [
+          "MBBS, DDVL(Osm)",
+          "DNB (Dermotology)",
+          "MCSEPI, MIAS"
+        ],
+        "doctor_designation": "Consultant - Dermatology & Cosmetology",
+        "doctor_location": "kukkatpally",
+        "doctor_experience": "23 Years",
+        "doctor_bio": "Dr. Lokesh Kumar is a Psychiatrist in Miyapur, Hyderabad and has an experience of 4 years in this field. Dr. Lokesh Kumar practices at OMNI Hospitals in Kukatpally, Hyderabad. He completed MBBS from Mamata Medical College, Khammam in 2009 and MD – Psychiatry from Kamineni Institute of Medical Sciences, Narketpally in 2013. Some of the services provided by the doctor are: Psychosocial rehabilitation, Mental health, Insanity, Therapy for Austim and Psychotherapy for Couples etc.",
+        "doctor_awards_honers": [],
+        "doctor_profile": "assets/kukatpally_doctors_profiles/",
+        "expertise": [
+          "Dementia",
+          "Alcohol, nicotine deaddiction",
+          "Anger management",
+          "Schizophrenia",
+          "Depression, Mania, other mood disorders",
+          "Phobias",
+          "OCD",
+          "Anxiety disorders",
+          "Stress related disorders",
+          "Sleep & Sexual health issues"
+        ]
+      },
+      {
+        "name": "Dr Neehar Potluri",
+        "specialization": "Sr. Consultant Neurologist",
+        "qualification": "MBBS, MD - General Medicine, DM - Neurology",
+        "experience": "23 Years"
+      },
+      {
+        "name": "Dr Abhilash Sandhyala",
+        "specialization": "Interventional Radiologist & Endo Vascular Specialist",
+        "qualification": "MD, MBBS, FIVR (KEM)",
+        "experience": "9 Years"
+      },
+      {
+        "name": "Dr S.Kiran",
+        "specialization": "Consultant - Dermatology & Cosmetology",
+        "qualification": "MBBS, DDVL (Osm), DNB (Dermatology), MCSEPI, MIAS",
+        "experience": "23 years"
+      },
+      {
+        "name": "Dr G.V. Chanukya",
+        "specialization": "Consultant Endocrinology",
+        "qualification": "MD, DM, PGIMER (Chandigarh)",
+        "experience": "Not Mentioned"
+      },
+      {
+        "name": "Dr Ragi Prasad",
+        "specialization": "Sr. Consultant Orthopaedics",
+        "qualification": "MS (Ortho), FIHRS, FIJR (Germany)",
+        "experience": "21 Years"
+      },
+      {
+        "name": "Dr Ravinder Reddy",
+        "specialization": "Sr. Consultant - Dept. of Urology",
+        "qualification": "MBBS, MS, MCH",
+        "experience": "8 Years"
+      },
+      {
+        "name": "Dr Kiran Grandhi",
+        "specialization": "Consultant Pulmonology",
+        "qualification": "MBBS, MD - Pulmonary Medicine",
+        "experience": "16 Years"
+      },
+      {
+        "name": "Dr Potluri Neehar",
+        "specialization": "Consultant Neurology",
+        "qualification": "MD, DM",
+        "experience": "Not Mentioned"
+      },
+      {
+        "name": "Dr Potluri Neehar",
+        "specialization": "Consultant Neurology",
+        "qualification": "MD, DM",
+        "experience": "Not Mentioned"
+      },
+      {
+        "name": "Dr Sharan Basappa",
+        "specialization": "Sr. Consultant - Dept. of Neurosurgery",
+        "qualification": "MBBS, MS (Gen Surgery), DNB Neurosurgery",
+        "experience": "15 Years"
+      },
+      {
+        "name": "Dr Raju C H",
+        "specialization": "Pulmonologist",
+        "qualification": "MBBS, MD - Pulmonary Medicine",
+        "experience": "9 Years"
+      },
+      {
+        "name": "Dr S. Siva Kumar Reddy",
+        "specialization": "Consultant Cardiology",
+        "qualification": "MD, DM (NIMS)",
+        "experience": "Not Mentioned"
+      },
+      {
+        "name": "Dr Nagavender Rao M",
+        "specialization": "Senior Consultant Physician",
+        "qualification": "Not Mentioned",
+        "experience": "22 Years"
+      },
+      {
+        "name": "Dr Praveen K",
+        "specialization": "Consultant Pulmonologist",
+        "qualification": "MBBS, DTRD, FCCP (USA), FERS",
+        "experience": "13 years"
+      },
+      {
+        "name": "Dr Srinivas Reddy V",
+        "specialization": "Senior Consultant Oral & Maxillofacial Surgeon",
+        "qualification": "MDS, MFDS RCS (UK), FDSRCS (UK)",
+        "experience": "21 years"
+      },
+      {
+        "name": "Dr Sanjeeva Rao K",
+        "specialization": "Sr. Consultant Vascular & Endo Vascular Surgeon",
+        "qualification": "MBBS, DNB (General Surgery), MNAMS, FVES (Austria), FIVS (Chandigarh), CCEBDM",
+        "experience": "9 Years"
+      },
+      {
+        "name": "Dr Yugaveer Goud K",
+        "specialization": "Consultant Interventional Pulmonologist",
+        "qualification": "MBBS, MD, FCCP",
+        "experience": "11 years"
+      },
+      {
+        "name": "Dr Dudipala Raghuveer Reddy",
+        "specialization": "Consultant Plastic, Reconstructive and Microsurgeon",
+        "qualification": "MBBS, MS (General Surgery), MCh (Plastic and Reconstructive Surgery), FMAS, DMAS, FIHPBA",
+        "experience": "11 Years"
+      },
+      {
+        "name": "Dr Shilpa Ponnada",
+        "specialization": "Consultant Dermatologist & Hair Transplant Surgeon",
+        "qualification": "MBBS, MD",
+        "experience": "4 Years"
+      },
+      {
+        "name": "Dr. M. Rama Krishna Reddy",
+        "specialization": "Sr. Clinical & Interventional Pulmonologist",
+        "qualification": "MBBS, DTCD, DNB, FCCP (USA)",
+        "experience": "20 Years"
+      },
+      {
+        "name": "Dr. G. UMA SRI",
+        "specialization": "Fellowship in Sleep Medicine",
+        "qualification": "MBBS, DNB Pulmonology",
+        "experience": "4 Years"
+      }
+    ]
+  },
+  {
+    "location": "kurnool",
+    "doctors": [
+      {
+        "id": 1,
+        "name": "Dr Ved Prakash",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "FRCS (Eng.)",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 2,
+        "name": "Dr M. Raghava Dutt",
+        "specialization": "Director and Chief of Spine Surgery",
+        "qualification": "MS (Ortho), FRCS (Edin), M.Ch.(Ortho) Liv. UK",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 3,
+        "name": "Dr Udai Prakash",
+        "specialization": "Director and Joint Replacement Surgeon",
+        "qualification": "FRCS(Eng.), FRCS(Edin.), FRCS (Tr & Ortho.)UK.",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 4,
+        "name": "Dr Vimal Rai",
+        "specialization": "Consultant General Physician",
+        "qualification": "M.D",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 5,
+        "name": "Dr STR Chari",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "MS",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 6,
+        "name": "Dr Pavan Kumar Goud",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "D.Ortho",
+        "experience": "Not Mentioned"
+      }
+    ]
+  },
+  {
+    "location": "vizag",
+    "doctors": [
+      {
+        "id": 1,
+        "name": "Dr. Subramanyam S.S. Penneru",
+        "specialization": "Sr. Consultant Interventional Cardiologist & Endovascular Interventionist",
+        "qualification": "MBBS, MD, DM (NIMS) Gold Medalist (Nizams Institute of Medical Sciences)",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 2,
+        "name": "Dr. Siripurapu Govinda",
+        "specialization": "Consultant Neurologist",
+        "qualification": "MBBS, DNB - General Medicine, DM - Neurology - AIIMS Delhi",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 3,
+        "name": "Dr. B.V.R.N. Varma",
+        "specialization": "Consultant Orthopaedic Surgeon and Joint Replacement Surgeon, Institute of Bone & Joint Care",
+        "qualification": "MBBS, D.Ortho, MCh Ortho",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 4,
+        "name": "Dr. Vulli Venkatesh",
+        "specialization": "Consultant Pulmonologist",
+        "qualification": "MBBS MD, EDARM",
+        "experience": "8 Years"
+      },
+      {
+        "id": 5,
+        "name": "Dr. B Mohan Kalyan Phaniteja",
+        "specialization": "Consultant Orthopedics and Joint Replacement Surgeon with Robotic Experience",
+        "qualification": "MBBS, DNB Ortho, FIJR",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 6,
+        "name": "Dr. J. Uma Kanth Reddy",
+        "specialization": "Physiotherapist",
+        "qualification": "B.P.T, M.P.T (Neuro), MIAP",
+        "experience": "3 Years"
+      },
+      {
+        "id": 7,
+        "name": "Dr. J.N. Srinivasulu",
+        "specialization": "Consultant - Nephrologist",
+        "qualification": "MD, DM Nephrology",
+        "experience": "10 Years"
+      },
+      {
+        "id": 8,
+        "name": "Dr. L. Venkatesh",
+        "specialization": "Consultant - General Medicine",
+        "qualification": "M.D Gen. Med.",
+        "experience": "20 Years"
+      },
+      {
+        "id": 9,
+        "name": "Dr. Vidya Sagar Sammana",
+        "specialization": "General and Laparoscopic Surgeon",
+        "qualification": "MBBS, MS",
+        "experience": "5 Years"
+      },
+      {
+        "id": 10,
+        "name": "Dr. Pradeep Kumar Bachu",
+        "specialization": "Consultant - ER Physician",
+        "qualification": "MBBS, DEM, FIM, FICC",
+        "experience": "10 Years"
+      },
+      {
+        "id": 11,
+        "name": "Dr. Thalluri Prashanth",
+        "specialization": "Consultant Neurosurgeon",
+        "qualification": "MBBS, MS, M.Ch",
+        "experience": "8 Years"
+      },
+      {
+        "id": 12,
+        "name": "Surg L.t. Cdr. Dr. N. Deepali Prakesh (Retd)",
+        "specialization": "Consultant Physician",
+        "qualification": "Ex. Indian Navy, MBBS, DNB – Internal Medicine",
+        "experience": "19 Years"
+      },
+      {
+        "id": 13,
+        "name": "Dr. Annapurna Rao B",
+        "specialization": "Consultant ENT Surgeon & Otorhinolaryngologist",
+        "qualification": "MBBS, MS",
+        "experience": "29 Years"
+      },
+      {
+        "id": 14,
+        "name": "Dr. Vijay Kanth M",
+        "specialization": "Chief Anaesthesiologist",
+        "qualification": "MD Anaesthesiology",
+        "experience": "21 Years"
+      },
+      {
+        "id": 15,
+        "name": "Dr. Siddhartha T",
+        "specialization": "Consultant Plastic & Reconstruction Surgeon",
+        "qualification": "MBBS, MS (General Surgery), M Ch (Plastic Surgery) NIMS, Fellow in Microvascular surgery & Onco-reconstruction TMH, Mumbai",
+        "experience": "7 Years"
+      },
+      {
+        "id": 16,
+        "name": "Dr. Ravikiran Muddada",
+        "specialization": "Consultant Interventional Cardiologist",
+        "qualification": "MD, DM Cardiology",
+        "experience": "6 Years"
+      }
+    ]
+  },
+  {
+    "location": "giggles-vizag",
+    "doctors": [
+      {
+        "id": 1,
+        "name": "Dr Ved Prakash",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "FRCS (Eng.)",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 2,
+        "name": "Dr M. Raghava Dutt",
+        "specialization": "Director and Chief of Spine Surgery",
+        "qualification": "MS (Ortho), FRCS (Edin), M.Ch.(Ortho) Liv. UK",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 3,
+        "name": "Dr Udai Prakash",
+        "specialization": "Director and Joint Replacement Surgeon",
+        "qualification": "FRCS(Eng.), FRCS(Edin.), FRCS (Tr & Ortho.)UK.",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 4,
+        "name": "Dr Vimal Rai",
+        "specialization": "Consultant General Physician",
+        "qualification": "M.D",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 5,
+        "name": "Dr STR Chari",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "MS",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 6,
+        "name": "Dr Pavan Kumar Goud",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "D.Ortho",
+        "experience": "Not Mentioned"
+      }
+    ]
+  },
+  {
+    "location": "nampally",
+    "doctors": [
+      {
+        "id": 1,
+        "name": "Dr Ved Prakash",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "FRCS (Eng.)",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 2,
+        "name": "Dr M. Raghava Dutt",
+        "specialization": "Director and Chief of Spine Surgery",
+        "qualification": "MS (Ortho), FRCS (Edin), M.Ch.(Ortho) Liv. UK",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 3,
+        "name": "Dr Udai Prakash",
+        "specialization": "Director and Joint Replacement Surgeon",
+        "qualification": "FRCS(Eng.), FRCS(Edin.), FRCS (Tr & Ortho.)UK.",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 4,
+        "name": "Dr Vimal Rai",
+        "specialization": "Consultant General Physician",
+        "qualification": "M.D",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 5,
+        "name": "Dr STR Chari",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "MS",
+        "experience": "Not Mentioned"
+      },
+      {
+        "id": 6,
+        "name": "Dr Pavan Kumar Goud",
+        "specialization": "Consultant Orthopaedic Surgeon",
+        "qualification": "D.Ortho",
+        "experience": "Not Mentioned"
+      }
+    ]
+  }
+]
