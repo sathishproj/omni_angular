@@ -21,14 +21,15 @@ export class AboutUsComponent {
   boardMembers = [
     { name: 'Dr M Goutham Reddy', image: 'assets/about_us/dr_goutham_reddy.jpg', label:'Medical Director' },
     { name: 'Dr E Venkat Ramana Reddy', image: 'assets/about_us/dr_venkat_ramana_reddy.jpg', label:'Medical Director' },
-    { name: 'Dr M Goutham Reddy', image: 'assets/about_us/dr.y.sandeep_reddy.jpg', label:'Medical Director' },
-    { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' },
-    { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' },
-    { name: 'Dr M Goutham Reddy', image: 'assets/images/passport-size-photo-sample.png', label:'Medical Director' }
+    { name: 'Dr y Sandeep Reddy', image: 'assets/about_us/dr.y.sandeep_reddy.jpg', label:'Medical Director' },
+    { name: 'Dr Radha Krishna', image: 'assets/about_us/dr_radha_krishna.jpg', label:'Medical Director' },
+    { name: 'Dr Ved Prakash', image: 'assets/about_us/dr_ved_prakash.jpg', label:'Medical Director' },
+    { name: 'Dr Raghava Dutt M', image: 'assets/about_us/dr_raghava_dutt_mulukutla.jpg', label:'Medical Director' },
+    { name: 'Dr Udai Prakash', image: 'assets/about_us/dr_udai_prakash.jpg', label:'Medical Director' }
   ];
 
   leadershipTeam = [
-    { name: 'Dr. Durgesh Shiva', title: 'Group Chief Executive Officer', image: 'assets/images/leadership.png' },
+    { name: 'Dr. Durgesh Shiva', title: 'Group Chief Executive Officer', image: 'assets/about_us/our_ceo_message.svg' },
     { name: 'Dr. Aloke Chandra Mullick', title: 'Group Chief Growth Officer', image: 'assets/about_us/dr.aloke_mullick.jpg' },
     { name: 'Ankit Shah', title: 'Group Chief Financial Officer', image: 'assets/about_us/ankit_group_cfo.jpg' }
     // { name: 'MR ANKIT', title: 'CFO', image: 'assets/images/leadership.png' }
