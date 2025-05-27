@@ -25,11 +25,6 @@ export class HeaderComponent {
 
   infoItems = [
     {
-      icon: 'assets/icons/op_timings.svg',
-      title: 'OP Timings',
-      subtitle: '9am to 5pm',
-    },
-    {
       icon: 'assets/icons/ambulance_bulb.svg',
       title: '24/7 Emergency',
     },
