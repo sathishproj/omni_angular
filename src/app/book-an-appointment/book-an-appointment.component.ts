@@ -1,3 +1,4 @@
+import { HttpClient } from '@angular/common/http';
 import { Component } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
 
@@ -38,8 +39,16 @@ export class BookAnAppointmentComponent {
       id: 6, location_name: 'Kurnool', img: 'kurnool_location.png'
     }
   ]
+formData = {
+  fullName: '',
+  phoneNumber: '',
+  emailId: '',
+  location: '',
+  department: '',
+  message: ''
+};
 
-  constructor(private router: Router){
+  constructor(private router: Router, private http: HttpClient){
   this.router.events.subscribe((event) => {
     if (event instanceof NavigationEnd) {
       window.scrollTo({ top: 0, behavior: 'smooth' }); // or just: window.scrollTo(0, 0);
@@ -51,15 +60,34 @@ export class BookAnAppointmentComponent {
     this.showEmergencyModal = !this.showEmergencyModal;
   }
   
-  submitForm() {
-    this.router.navigate(['/thank-you']).then(success => {
-      if (success) {
-        console.log('Navigation to Thank you page successful');
-      } else {
-        console.log('Navigation failed');
-      }
-    }).catch(error => console.error('Navigation error:', error));
-  }
+  // submitForm() {
+  //   // this.router.navigate(['/thank-you']).then(success => {
+  //   //   if (success) {
+  //   //     console.log('Navigation to Thank you page successful');
+  //   //   } else {
+  //   //     console.log('Navigation failed');
+  //   //   }
+  //   // }).catch(error => console.error('Navigation error:', error));
+  // }
+
+submitForm() {
+  const payload = {
+    fullName: this.formData.fullName,
+    phoneNumber: this.formData.phoneNumber,
+    emailId: this.formData.emailId,
+    location: this.formData.location,
+    department: this.formData.department,
+    message: this.formData.message
+  };
+
+  this.http.post('http://localhost:3000/signup', payload, {
+    withCredentials: true
+  }).subscribe({
+    next: (res) => console.log('Success:', res),
+    error: (err) => console.error('Error:', err)
+  });
+}
+
   goToHealthPackages(){
     this.router.navigate(['/health-checkup']).then(success => {
       if (success) {

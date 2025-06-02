@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
+import { DoctordetailsService } from '../doctordetails.service';
 
 @Component({
   selector: 'app-our-doctors',
@@ -7,46 +8,66 @@ import { Router } from '@angular/router';
   styleUrls: ['./our-doctors.component.css']
 })
 export class OurDoctorsComponent {
+  allDoctorData: any[] = [];
+  doctors: any[] = [];
+  selectedLocation = '';
+  selectedSpeciality = '';
+  searchTerm = ''; // ✅ NEW for doctor name input
+  specialities: string[] = [];
+  locations: string[] = [];
 
-  doctor_details = [
-    {
-      id: 1, doctor_name: 'Naga Sudha Ashok', experience: '10+', specialist: 'Surgical Gastroenterologist', doctor_profile: 'doctor_naga_sudha_ashok.png', timing: '9am to 4pm', location: 'kukkatpally', doctor_details: 'M.S. (Gen. Surgery), DNB (Surgical Gastro), FMAS, Advanced Laparoscopic & Bariatric Surgeon, GI Oncology & Liver Transplant Surgeon'
-    },
-    {
-      id: 2, doctor_name: 'Naga Sudha Ashok', experience: '8+', specialist: 'Surgical Gastroenterologist', doctor_profile: 'doctor_naga_sudha_ashok.png', timing: '9am to 4pm', location: 'kukkatpally', doctor_details: 'M.S. (Gen. Surgery), DNB (Surgical Gastro), FMAS, Advanced Laparoscopic & Bariatric Surgeon, GI Oncology & Liver Transplant Surgeon'
-    },
-    {
-      id: 3, doctor_name: 'Naga Sudha Ashok', experience: '14+', specialist: 'Surgical Gastroenterologist', doctor_profile: 'doctor_naga_sudha_ashok.png', timing: '9am to 4pm', location: 'kukkatpally', doctor_details: 'M.S. (Gen. Surgery), DNB (Surgical Gastro), FMAS, Advanced Laparoscopic & Bariatric Surgeon, GI Oncology & Liver Transplant Surgeon'
-    },
-    {
-      id: 4, doctor_name: 'Naga Sudha Ashok', experience: '16+', specialist: 'Surgical Gastroenterologist', doctor_profile: 'doctor_naga_sudha_ashok.png', timing: '9am to 4pm', location: 'kukkatpally', doctor_details: 'M.S. (Gen. Surgery), DNB (Surgical Gastro), FMAS, Advanced Laparoscopic & Bariatric Surgeon, GI Oncology & Liver Transplant Surgeon'
-    },
-    {
-      id: 5, doctor_name: 'Naga Sudha Ashok', experience: '12+', specialist: 'Surgical Gastroenterologist', doctor_profile: 'doctor_naga_sudha_ashok.png', timing: '9am to 4pm', location: 'kukkatpally', doctor_details: 'M.S. (Gen. Surgery), DNB (Surgical Gastro), FMAS, Advanced Laparoscopic & Bariatric Surgeon, GI Oncology & Liver Transplant Surgeon'
-    },
-  ]
+  constructor(private router: Router, private doctorservice: DoctordetailsService) { }
 
-  constructor(private router: Router) {
-
+  ngOnInit() {
+    this.getDoctorDetails();
   }
 
+getDoctorDetails() {
+  this.doctorservice.getDoctors().subscribe((data: any) => {
+    this.allDoctorData = data.data || [];
+
+    // Flatten all doctors
+    this.doctors = this.allDoctorData.flatMap(loc => loc.doctors);
+
+    // Extract unique doctor_location values
+    const allLocations = this.doctors
+      .map(doc => doc.doctor_location?.trim())
+      .filter(Boolean);
+    this.locations = Array.from(new Set(allLocations));
+
+    // Extract unique doctor_designation values
+    const allSpecialties = this.doctors
+      .map(doc => doc.doctor_designation?.trim())
+      .filter(Boolean);
+    this.specialities = Array.from(new Set(allSpecialties));
+  });
+}
+
+applyFilters() {
+  const name = this.searchTerm?.toLowerCase().trim() || '';
+  const location = this.selectedLocation?.toLowerCase().trim() || '';
+  const speciality = this.selectedSpeciality?.toLowerCase().trim() || '';
+
+  // Get all doctors from all locations
+  const allDoctors = this.allDoctorData.flatMap(loc => loc.doctors);
+
+  // Filter by all 3 conditions
+  this.doctors = allDoctors.filter(doc => {
+    const matchesName = !name || doc.doctor_name?.toLowerCase().includes(name);
+    const matchesLocation = !location || doc.doctor_location?.toLowerCase().trim() === location;
+    const matchesSpeciality = !speciality || doc.doctor_designation?.toLowerCase().includes(speciality);
+    return matchesName && matchesLocation && matchesSpeciality;
+  });
+}
+
+
+
+
   goToDoctorDetails() {
-    this.router.navigate(['/doctor-details']).then(success => {
-      if (success) {
-        console.log('Navigation to Doctor Details successful');
-      } else {
-        console.log('Navigation failed');
-      }
-    }).catch(error => console.error('Navigation error:', error));
+    this.router.navigate(['/doctor-details']);
   }
 
   goToBookAppointment() {
-    this.router.navigate(['/book-an-appointment']).then(success => {
-      if (success) {
-        console.log('Navigation to Book An Appointment successful');
-      } else {
-        console.log('Navigation failed');
-      }
-    }).catch(error => console.error('Navigation error:', error));
+    this.router.navigate(['/book-an-appointment']);
   }
 }

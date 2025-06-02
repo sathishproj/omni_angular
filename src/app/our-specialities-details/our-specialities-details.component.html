@@ -1,12 +1,13 @@
 <app-header></app-header>
-<section class="bg-white">
+<ng-container *ngIf="filteredDepartments.length">
+<section class="bg-white" *ngFor="let dep of filteredDepartments">
   <div class="container">
-    <ng-container *ngIf="filteredDepartments.length">
-      <div class="row pt-5" *ngFor="let dep of filteredDepartments">
+    <ng-container >
+      <div class="row pt-5" >
         <!-- Left Card Section -->
         <div class="col-lg-7 col-md-12 mb-4">
           <div class="card">
-            <img src="{{dep.img}}" class="border_rad" alt="Medical Image" height="" width="">
+            <img src="https://img.freepik.com/free-photo/team-young-specialist-doctors-standing-corridor-hospital_1303-21202.jpg?ga=GA1.1.900482830.1739181171&semt=ais_hybrid" class="border_rad" alt="Medical Image" height="" width="">
             <div class="card-body">
               <h4 class="titile_txt">{{ dep.name }}</h4>
               <p class="description_font">{{ dep.description }}</p>
@@ -58,7 +59,9 @@
       </div>
     </ng-container>
   </div>
-  <div class="container"><div class="border_gray col-12"></div></div>
+  <div class="container">
+    <div class="border_gray col-12"></div>
+  </div>
   <div class="container pt-3 pb-3 device">
     <div class="row">
       <!-- Doctor Cards (Scrollable Section) -->
@@ -73,17 +76,21 @@
               <h5 class="mb-3">Showing Doctors in "{{ selectedLocation }}"</h5>
             </div> -->
         <div class="row d-flex align-items-center justify-content-center gap-3 padding_none">
-          <div class="col-lg-4 col-md-6 col-sm-6 col-12 board_container mt-3 mt-lg-0 mt-md-0" style="border:none !important"
+          <div class="col-lg-4 col-md-6 col-sm-6 col-12 board_container mt-3 mt-lg-0 mt-md-0"
             *ngFor="let doctor of filteredDoctors">
-            <div class="card card-animate text-center shadow">
-              <img [src]="doctor.image" class="card-img-top" alt="{{ doctor.name }}" />
-              <div class="card-body doctor_card_body">
-                <h5 class="card-title text-white">{{ doctor.name }}</h5>
-                <p class="text-white card-text">{{ doctor.designation }}</p>
+            <div class="card doctor-card text-center">
+              <img [src]="doctor.image" class="card-img-top doctor-img" alt="{{ doctor.name }}" />
+              <div class="doctor_card_body text-white">
+                <h5 class="card-title">{{ doctor.name }}</h5>
+                <p class="card-text">{{ doctor.designation }}</p>
+              </div>
+              <div class="doctor_location">
+                <span>{{ doctor.location }}</span>
               </div>
             </div>
           </div>
         </div>
+
       </div>
 
       <!-- Search and Info Panel (Fixed Panel) -->
@@ -99,32 +106,31 @@
           </div>
         </div>
         <div class="card mt-4 p-4 border border-dark rounded-4 shadow-sm">
-          <h5 class="text-primary fw-bold">Cardiology Package</h5>
-          <p class="text-muted small">
-            What is Lorem Ipsum?
-            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's
-            standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a
-            type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting,
-            remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing
-            Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of
-            Lorem Ipsum.
-          </p>
-          <p class="text-muted small">
+          <h5 class="text-primary fw-bold">{{dep['name']}}</h5>
+          <p class="text-muted small">{{dep['package_info']}}</p>
+          <!-- <p class="text-muted small">
             Why do we use it?
-            It is a long established fact that a reader will be distracted by the readable content of a page when looking at its
-            layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to
-            using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web
-            page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web
-            sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on
+            It is a long established fact that a reader will be distracted by the readable content of a page when
+            looking at its
+            layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as
+            opposed to
+            using 'Content here, content here', making it look like readable English. Many desktop publishing packages
+            and web
+            page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover
+            many web
+            sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes
+            on
             purpose (injected humour and the like).
           </p>
           <p class="text-muted small">
             Why do we use it?
-            It is a long established fact that a reader will be distracted by the readable content of a page when looking at its
-            layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to
+            It is a long established fact that a reader will be distracted by the readable content of a page when
+            looking at its
+            layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as
+            opposed to
             using 'Content here, content here', making it look like readable English. Many desktop publishing packages
-          </p>
-          
+          </p> -->
+
         </div>
       </div>
     </div>
@@ -132,4 +138,6 @@
 
 
 </section>
+</ng-container>
+
 <app-footer></app-footer>

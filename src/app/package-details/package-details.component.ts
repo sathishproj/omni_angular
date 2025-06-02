@@ -182,18 +182,28 @@ export class PackageDetailsComponent {
   }
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
-      console.log(params, 'params....');
-      
       const loc = (params['selected_loc'] || '').toLowerCase();
       this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
-  
       this.selectedPackageId = Number(params['selected_Id']);
       if (this.selectedPackageId) {
         this.selectedPackage = this.packages.find(pkg => pkg.id === this.selectedPackageId);
+        console.log(this.selectedPackage,'selectedPackage...//');
+        
+      }
+
+      // Parse selected_obj if available
+      if (params['selected_obj']) {
+        try {
+          const selectedObj = JSON.parse(params['selected_obj']);
+          console.log(selectedObj, 'Parsed selected_obj');
+          this.selectedPackage = selectedObj;  // or handle however you need
+        } catch (e) {
+          console.error('Failed to parse selected_obj', e);
+        }
       }
     });
   }
-  
+
 
 
   ngAfterViewInit(): void {

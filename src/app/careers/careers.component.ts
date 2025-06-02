@@ -1,3 +1,4 @@
+import { HttpClient } from '@angular/common/http';
 import { Component } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 
@@ -31,7 +32,7 @@ emil:string= 'doctors@omnihospitals.in';
     { title: 'Housekeeping Staff', location: 'Vizag', department: 'Housekeeping', postedDate: '2025-03-20', lastDate: '2025-06-01' },
   ];
 
-  constructor(private fb: FormBuilder) {
+  constructor(private fb: FormBuilder,private http:HttpClient) {
     this.applyForm = this.fb.group({
       firstName: ['', Validators.required],
       lastName: [''],
@@ -63,8 +64,11 @@ emil:string= 'doctors@omnihospitals.in';
   }
 
   onFileChange(event: any) {
+    console.log(event,'event file uploading..');
     if (event.target.files.length > 0) {
       this.selectedFile = event.target.files[0];
+      console.log(this.selectedFile,'file uploaded..');
+      
     }
   }
 
@@ -79,6 +83,10 @@ emil:string= 'doctors@omnihospitals.in';
         formData.append('resume', this.selectedFile);
       }
 
+      this.http.post('http://localhost:3000/send-email', formData).subscribe(
+    res => alert('Email sent successfully!'),
+    err => alert('Failed to send email.')
+  );
       // Add submission logic here (e.g., HTTP POST to backend)
       alert('Form submitted successfully!');
       this.applyForm.reset();

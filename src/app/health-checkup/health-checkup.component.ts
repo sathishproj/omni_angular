@@ -22,38 +22,46 @@ export class HealthCheckupComponent {
   }
   ngOnInit() {
     this.getHealthPackageDetails();
-    this.getDoctorsDetails();
+    // this.getDoctorsDetails();
     this.renderer.setStyle(document.body, 'background-color', 'white');
   }
 
-getHealthPackageDetails(){
-  this.http.get<any>('assets/json_data_files/health_checkup.json').subscribe(data => {
-    console.log(data,'data....');
-    
-    this.allPackages = data;
-    this.locations = ['All Packages', ...Object.keys(data).filter(loc => loc !== 'All Packages')];
-    this.displayAllPackages();
-  });
-}
+  getHealthPackageDetails() {
+    this.http.get<any[]>('assets/json_data_files/health_checkup.json').subscribe(data => {
+      const grouped = data.reduce((acc: any, pkg: any) => {
+        const loc = pkg.location || 'Others';
+        if (!acc[loc]) {
+          acc[loc] = [];
+        }
+        acc[loc].push(pkg);
+        return acc;
+      }, {});
+
+      this.allPackages = grouped;
+      this.locations = ['All Packages', ...Object.keys(grouped)];
+      this.displayAllPackages();
+    });
+  }
 
 
-getDoctorsDetails(){
-  this.http.get<any>('assets/json_data_files/depertment_details.json').subscribe(res => {
-  })
-}
+  // getDoctorsDetails(){
+  //   this.http.get<any>('assets/json_data_files/depertment_details.json').subscribe(res => {
+  //   })
+  // }
   ngOnDestroy() {
     this.renderer.setStyle(document.body, 'background-color', 'rgb(234, 232, 232)');
   }
+
   getDiscount(oldPrice: number, newPrice: number): string {
     return ((1 - newPrice / oldPrice) * 100).toFixed(0) + '% Off';
   }
-  viewPackageDetails(selected_index: number) {
-    console.log(selected_index,'selected_index');
-    
+
+
+  viewPackageDetails(selected_obj: any) {
     this.router.navigate(['/package-details'], {
       queryParams: {
-        selected_Id: selected_index,
-        selected_loc:this.selected
+        selected_obj: JSON.stringify(selected_obj),
+        selected_loc: this.selected
       }
     });
   }
@@ -80,7 +88,7 @@ getDoctorsDetails(){
       }, 100);
     }
   }
-  
+
   submitForm() {
     if (this.appointmentForm.valid) {
       alert('Appointment Booked Successfully!');
@@ -94,17 +102,17 @@ getDoctorsDetails(){
   }
 
   selectLocation(location: string) {
-    console.log(location,'location..');
-    
     this.selected = location;
     if (location === 'All Packages') {
       this.displayAllPackages();
     } else {
       this.displayedPackages = this.allPackages[location] || [];
-      console.log(this.displayedPackages,'displayedPackages...');
-      
+      if (this.displayedPackages.length === 0) {
+        console.warn(`No packages found for location: ${location}`);
+      }
     }
   }
+
   displayAllPackages() {
     this.displayedPackages = Object.entries(this.allPackages)
       .filter(([key]) => key !== 'All Packages')

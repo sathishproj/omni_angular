@@ -2,11 +2,14 @@ import { Component, ViewChild, ElementRef, Renderer2, HostListener, ChangeDetect
 import { NavigationEnd, Router } from '@angular/router';
 import { register } from 'swiper/element/bundle';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { HttpClient } from '@angular/common/http';
 register();
 declare var $: any;
 // declare var Swiper: any;
 
 import 'owl.carousel';
+import { firstValueFrom, Observable } from 'rxjs';
+import { UsersService } from '../users.service';
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
@@ -22,7 +25,7 @@ export class HomeComponent {
 
   videoPlayed: boolean = false;
   sanitizedVideoUrl!: SafeResourceUrl;
-  
+
   private swiperInitialized = false;
   activeCard = 0;
   title = 'Omni_project';
@@ -46,7 +49,7 @@ export class HomeComponent {
     768: { slidesPerView: 2 },     // tablets
     1024: { slidesPerView: 3 }     // desktop
   });
-  
+
   canSlidePrev = false;
   canSlideNext = true;
   swiperInstance: any;
@@ -79,12 +82,12 @@ export class HomeComponent {
     { id: 4, img: 'pharmacy.svg', label: 'Pharmacy', target: 10, value: 0 }
   ];
   newsMedia = [
-    {image:'assets/images/news_media/news.png',title:"Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony",location:'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',posted_date:'January 20, 2025'},
-    {image:'assets/images/news_media/news.png',title:"Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony",location:'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',posted_date:'January 20, 2025'},
-    {image:'assets/images/news_media/news.png',title:"Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony",location:'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',posted_date:'January 20, 2025'},
-    {image:'assets/images/news_media/news.png',title:"Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony",location:'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',posted_date:'January 20, 2025'},
-    {image:'assets/images/news_media/news.png',title:"Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony",location:'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',posted_date:'January 20, 2025'},
-     ];
+    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+  ];
   technologies = [
     { id: 1, img: 'assets/images/technologies.svg', label: 'Hospitals' },
     { id: 2, img: 'assets/images/technologies.svg', label: 'Beds' },
@@ -116,7 +119,7 @@ export class HomeComponent {
       text: 'Contrary To Popular Belief, Lorem Ipsum Is Not Simply Random Text. It Has Roots In A Piece Of Classical Latin Literature From 45 BC...'
     }
   ];
-  
+
 
   totalNewsSlides = this.newsMedia.length;
   hoveredCard = '';
@@ -128,8 +131,8 @@ export class HomeComponent {
       text: "Hyderabad, 7/01/2025 – Omni Hospitals, A Leading Multi-Specialty Healthcare Provider, Proudly Inaugurated The Station Naming Rights...",
       date: "January 20, 2025",
       videoPlayed: false,
-      thumbnailUrl:'F6PTu29AhUE',
-      videoUrl:"https://youtu.be/F6PTu29AhUE?si=3zt7ke9vCpQbV-BB"
+      thumbnailUrl: 'F6PTu29AhUE',
+      videoUrl: "https://youtu.be/F6PTu29AhUE?si=3zt7ke9vCpQbV-BB"
     },
     {
       name: "Anand Doe",
@@ -137,8 +140,8 @@ export class HomeComponent {
       text: "This platform helped me a lot in my career growth. The services provided are top-notch...",
       date: "March 10, 2025",
       videoPlayed: false,
-      thumbnailUrl:'5mGb2WtElQc',
-      videoUrl:"https://youtu.be/5mGb2WtElQc?si=MTgUM8LR5sX31bfn"
+      thumbnailUrl: '5mGb2WtElQc',
+      videoUrl: "https://youtu.be/5mGb2WtElQc?si=MTgUM8LR5sX31bfn"
     },
     {
       name: "Murali Doe",
@@ -146,8 +149,8 @@ export class HomeComponent {
       text: "This platform helped me a lot in my career growth. The services provided are top-notch...",
       date: "March 10, 2025",
       videoPlayed: false,
-      thumbnailUrl:'UjQpbG_qnnw',
-      videoUrl:"https://www.youtube.com/embed/UjQpbG_qnnw?autoplay=1&mute=1&modestbranding=1&rel=0&showinfo=0&si=T9ethVDyz4_WxnYL"
+      thumbnailUrl: 'UjQpbG_qnnw',
+      videoUrl: "https://www.youtube.com/embed/UjQpbG_qnnw?autoplay=1&mute=1&modestbranding=1&rel=0&showinfo=0&si=T9ethVDyz4_WxnYL"
     },
     {
       name: "Anil Doe",
@@ -155,8 +158,8 @@ export class HomeComponent {
       text: "This platform helped me a lot in my career growth. The services provided are top-notch...",
       date: "March 10, 2025",
       videoPlayed: false,
-      thumbnailUrl:'w6uX9jamcwQ',
-      videoUrl:"https://www.youtube.com/embed/w6uX9jamcwQ?autoplay=1&mute=1&modestbranding=1&rel=0&showinfo=0&si=h-9ae17vDrjSGg5f"
+      thumbnailUrl: 'w6uX9jamcwQ',
+      videoUrl: "https://www.youtube.com/embed/w6uX9jamcwQ?autoplay=1&mute=1&modestbranding=1&rel=0&showinfo=0&si=h-9ae17vDrjSGg5f"
     }
   ];
 
@@ -268,11 +271,16 @@ export class HomeComponent {
     },
   ];
   index = 0;
-  constructor(private sanitizer: DomSanitizer,private router: Router, private renderer: Renderer2, private cdr: ChangeDetectorRef) {
+  constructor(private http: HttpClient, private sanitizer: DomSanitizer, private router: Router, private renderer: Renderer2, private cdr: ChangeDetectorRef, private UsersService: UsersService) {
 
   }
 
   ngOnInit(): void {
+    this.onBackendIntigration()
+    this.onUserDetails()
+    this.getUsers();
+
+
     this.router.events.subscribe(event => {
       if (event instanceof NavigationEnd) {
         if (event.url === '/home') {
@@ -285,6 +293,41 @@ export class HomeComponent {
     this.updateSlidesPerView();
     window.addEventListener('resize', this.updateSlidesPerView.bind(this));
     register();
+  }
+
+  async onBackendIntigration() {
+    const data = {
+      firstName: 'gp',
+      lastName: 'chat',
+      emailId: 'chat@gmail.com',
+      password: 'bpoil@123',
+      age: 25,
+      phoneNumber: '123456789',
+      gender: 'male',
+    };
+    try {
+      const result1 = await firstValueFrom(
+        this.http.post('http://localhost:3000/signup', data, {
+          withCredentials: true
+        })
+      );
+      console.log('API Success:', result1);
+    } catch (error) {
+      console.error('API Error:', error);
+    }
+  }
+
+  async onUserDetails() {
+    try {
+      const result2 = await firstValueFrom(
+        this.http.get('http://localhost:3000/getusers', {
+          withCredentials: true
+        })
+      );
+      console.log('All users Success:', result2);
+    } catch (error) {
+
+    }
   }
 
   ngAfterViewInit() {
@@ -311,6 +354,7 @@ export class HomeComponent {
       }
     }
   }
+
   ngAfterViewChecked() {
     if (this.activeIndex === 2 && this.swiperContainer?.nativeElement?.swiper) {
       const swiper = this.swiperContainer.nativeElement.swiper;
@@ -524,27 +568,27 @@ export class HomeComponent {
     this.cdr.detectChanges(); // ensure Angular updates the UI
   }
 
-bannerImagesSlides(){
-  $('.banner-slider').owlCarousel({
-    loop: true,
-    margin: 0,
-    nav: false,
-    dots: true,
-    autoplay: true,
-    autoplayTimeout: 3000,
-    autoplayHoverPause: true,
-    items: 1,
-    // navText: [
-    //   '<span class="bi bi-chevron-left"></span>',
-    //   '<span class="bi bi-chevron-right"></span>'
-    // ],
-    responsive: {
-      0: { items: 1 },
-      768: { items: 1 },
-      992: { items: 1 }
-    }
-  });
-}
+  bannerImagesSlides() {
+    $('.banner-slider').owlCarousel({
+      loop: true,
+      margin: 0,
+      nav: false,
+      dots: true,
+      autoplay: true,
+      autoplayTimeout: 3000,
+      autoplayHoverPause: true,
+      items: 1,
+      // navText: [
+      //   '<span class="bi bi-chevron-left"></span>',
+      //   '<span class="bi bi-chevron-right"></span>'
+      // ],
+      responsive: {
+        0: { items: 1 },
+        768: { items: 1 },
+        992: { items: 1 }
+      }
+    });
+  }
 
 
   owl(): void {
@@ -564,25 +608,25 @@ bannerImagesSlides(){
       }
     });
   }
-  
 
-testowl(){
-  const owl = $(this.patientowlCarousel.nativeElement); // ✅ Fix: Use `const`
-  $(this.patientowlCarousel.nativeElement).owlCarousel({
-    loop: true,
-    margin: 20,
-    nav: false,
-    dots: false, // Disable Owl default dots
-    autoplay: true,
-    autoplayTimeout: 3000,
-    autoplayHoverPause: true,
-    responsive: {
-      0: { items: 1 },
-      768: { items: 3 },
-      992: { items: 3 }
-    }
-  });
-}
+
+  testowl() {
+    const owl = $(this.patientowlCarousel.nativeElement); // ✅ Fix: Use `const`
+    $(this.patientowlCarousel.nativeElement).owlCarousel({
+      loop: true,
+      margin: 20,
+      nav: false,
+      dots: false, // Disable Owl default dots
+      autoplay: true,
+      autoplayTimeout: 3000,
+      autoplayHoverPause: true,
+      responsive: {
+        0: { items: 1 },
+        768: { items: 3 },
+        992: { items: 3 }
+      }
+    });
+  }
 
   blogsSlide() {
     const blogs = $(this.blogCarousel.nativeElement);
@@ -639,25 +683,25 @@ testowl(){
   onVideoPauseOrEnd(index: number): void {
     this.owlInstance.trigger('play.owl.autoplay', [3000]);
   }
-  
 
-  routeToLocation(location:string, selected_image:string){
+
+  routeToLocation(location: string, selected_image: string) {
     const modalElement = document.getElementById('locationModal');
-  const modalInstance = bootstrap.Modal.getInstance(modalElement);
-  if (modalInstance) {
-    modalInstance.hide();
-  }
+    const modalInstance = bootstrap.Modal.getInstance(modalElement);
+    if (modalInstance) {
+      modalInstance.hide();
+    }
 
-  setTimeout(() => {
-    this.router.navigate(['/our-branches'], {
-      queryParams: {
-        selected_location: location,
-        selected_image:selected_image
-      }
-    });
-  }, 300);
+    setTimeout(() => {
+      this.router.navigate(['/our-branches'], {
+        queryParams: {
+          selected_location: location,
+          selected_image: selected_image
+        }
+      });
+    }, 300);
   }
-  goToFixedSurgical(){
+  goToFixedSurgical() {
     this.router.navigate(['/fixed-surgical-packages']).then(success => {
       if (success) {
         console.log('Navigation to technologies successful');
@@ -665,5 +709,16 @@ testowl(){
         console.log('Navigation failed');
       }
     }).catch(error => console.error('Navigation error:', error));
+  }
+
+  getUsers() {
+    this.UsersService.getAllUsers().subscribe(
+      res => {
+        console.log('All Users:', res);
+      },
+      err => {
+        console.error('Error:', err);
+      }
+    );
   }
 }
