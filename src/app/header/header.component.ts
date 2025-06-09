@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { Router } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
   selector: 'app-header',
@@ -7,16 +7,48 @@ import { Router } from '@angular/router';
   styleUrls: ['./header.component.css']
 })
 export class HeaderComponent {
+  activeSection = 'aboutOmni'; // Default
+  hoveredItem: string | null = null;
+
   direction_icon: boolean = false;
   depertment_icon: boolean = false;
   activeTab = 'home';
 
   navItems = [
     { key: 'home', label: '',  route: '/home' },
-    { key: 'about', label: 'About us', route: '/about-us' },
-    { key: 'doctor', label: 'Find a Doctor', route:'/our-doctors' },
+    { key: 'about', label: 'About us', route: '/about-us',
+      children : [
+    { id: 'aboutOmni', label: 'About OMNI Hospitals',img:'',route:'/about-us' },
+    { id: 'ourChairman', label: 'Our Chairman',img:'',route:'/about-us' },
+    { id: 'boardMembers', label: 'Board Members',img:'',route:'/about-us' },
+    { id: 'leadershipTeam', label: 'Leadership Team',img:'',route:'/about-us' },
+  ],
+     },
+    { key: 'doctor', label: 'Find a Doctor',img:'', route:'/our-doctors'},
     { key: 'specialities', label: 'Our Specialities', route:'/our-specialities' },
-    { label: 'Our Branches', key: 'branches', modalTarget: '#branchesModal' },
+    { label: 'Our Branches', key: 'branches', modalTarget: '#branchesModal',
+      children: [
+    {
+      id: 'Kothapet', label: 'Kothapet',img: 'omni_kothapet.png', route: ''
+    },
+    {
+      id: 'Kukatpally', label: 'Kukatpally',img: 'omni_kukatpally.png', route: ''
+    },
+    {
+      id: 'UDAI OMNI - Nampally', label: 'UDAI OMNI - Nampally',img: 'udai_omni.png', route: ''
+    },
+    {
+      id: 'Vizag', label: 'Vizag',img: 'omni_vizag.png',
+       route: ''
+    },
+    {
+      id: 'Giggles Vizag', label: 'Giggles Vizag',img: 'giggles_vizag_building.png', route: ''
+    },
+    {
+      id: 'Kurnool', label: 'Kurnool',img: 'kurnool_location.png', route: ''
+    }
+  ]
+     },
     { key: 'empanelments', label: 'Our Empanelments', route:'/our-empanelment' },
     { key: 'blogs', label: 'Blogs', route:"/blogs" },
     { key: 'careers', label: 'Careers', route:"/careers" },
@@ -64,10 +96,13 @@ export class HeaderComponent {
 
   }
 
-  constructor(private router: Router){
+  constructor(private router: Router, private activated_routes:ActivatedRoute){
 
   }
 
+  ngOnInit(){
+   this.activeTab = 'home';
+  }
   routeToLocation(location:string, selected_image:string){
     const modalElement = document.getElementById('branchesModal');
   const modalInstance = bootstrap.Modal.getInstance(modalElement);
@@ -87,6 +122,8 @@ export class HeaderComponent {
 
   setActive(tab: string) {
     this.activeTab = tab;
+    console.log(this.activeTab,'this.activeTab');
+    
   }
 
   isModalRouteActive(modalRoutePrefix: string): boolean {
@@ -102,4 +139,28 @@ export class HeaderComponent {
       }
     }).catch(error => console.error('Navigation error:', error));
   }
+
+  onChildClick(key: string, id: string,img:string) {
+  if (key === 'about') {
+      this.router.navigate(['/about-us'], { queryParams: {id: id} });
+    this.setActiveSection(id);
+  } else if(key == 'branches'){
+    this.router.navigate(['/our-branches'], {
+      queryParams: {
+        selected_location: id,
+        selected_image:img,
+      }
+    });
+  }
+  this.hoveredItem = null; // Always close the submenu after click
+}
+  setActiveSection(sectionId: string) {
+    console.log(sectionId);
+    this.activeSection = sectionId;
+  }
+
+  navigateToAboutSection(sectionId: string) {
+  this.hoveredItem = null;
+  // this.router.navigate(['/about-us'], { queryParams: {sectionId: id} });
+}
 }

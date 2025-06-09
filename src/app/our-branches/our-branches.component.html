@@ -20,14 +20,15 @@
               <p class="small text-muted">
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis molestias deleniti!
               </p>
-              <div class="col-md-3 p-0 m-0" (click)="openDirections(getting_location)" *ngIf="(getting_location != 'Vizag' || '')">
+              <div class="col-md-3 p-0 m-0" (click)="openDirections(getting_location)"
+                *ngIf="(getting_location != 'Vizag' || '')">
                 <button class="direction_btn"><img class="" src="assets/locations/location_icon.svg" alt="">Get
                   Direction</button>
               </div>
               <div class="row mt-3  mx-1" *ngIf="(getting_location == 'Vizag' || '')">
                 <div class="sub_branches">
                   <div class="row justify-content-start text-start align-items-end">
-                    <div class="col-md-3 p-0 m-0" (click)="openDirections(getting_location)">
+                    <div class="col-md-3 p-0 m-0 pb-4" (click)="openDirections(getting_location)">
                       <button class="direction_btn"><img class="" src="assets/locations/location_icon.svg" alt="">Get
                         Direction</button>
                     </div>
@@ -35,19 +36,19 @@
                       <div class="p-4 border_sub rounded-4 d-flex justify-content-center">
                         <div>
                           <img class="img_card" src="assets/locations/omni_vishakapatnam_circle_image.svg"
-                            alt="OMNI Hospitals Visakhapatnam"/>
+                            alt="OMNI Hospitals Visakhapatnam" />
                         </div>
-                        <div class="line mt-2 ms-3 me-2"></div>
+                        <div class="line mt-2 ms-2 me-2"></div>
                         <div class="">
                           <a href="https://giggles.co.in/vizag/" target="_blank">
-                          <img class="img_card" src="assets/locations/women_child_circle_image.svg"
-                            alt="Giggles Women & Children’s Hospital" />
+                            <img class="img_card" src="assets/locations/women_child_circle_image.svg"
+                              alt="Giggles Women & Children’s Hospital" />
                           </a>
                         </div>
-                        <div class="line mt-2 ms-3 me-2"></div>
+                        <div class="line mt-2 ms-2 me-2"></div>
                         <div>
-                          <img class="img_card" src="assets/locations/fertility_circle_image.svg" alt="Giggles Fertility Center"
-                            />
+                          <img class="img_card" src="assets/locations/fertility_circle_image.svg"
+                            alt="Giggles Fertility Center" />
                         </div>
                       </div>
                     </div>

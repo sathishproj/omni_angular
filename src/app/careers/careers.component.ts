@@ -12,7 +12,7 @@ export class CareersComponent {
   today = new Date();
   applyForm: FormGroup;
   selectedFile: File | null = null;
-emil:string= 'doctors@omnihospitals.in';
+  emil: string = 'doctors@omnihospitals.in';
   careers = [
     { title: 'Compassionate Culture', image: 'careers_motivational.svg', description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s," },
     { title: 'Career Growth', image: 'careers_motivational.svg', description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s," },
@@ -32,7 +32,7 @@ emil:string= 'doctors@omnihospitals.in';
     { title: 'Housekeeping Staff', location: 'Vizag', department: 'Housekeeping', postedDate: '2025-03-20', lastDate: '2025-06-01' },
   ];
 
-  constructor(private fb: FormBuilder,private http:HttpClient) {
+  constructor(private fb: FormBuilder, private http: HttpClient) {
     this.applyForm = this.fb.group({
       firstName: ['', Validators.required],
       lastName: [''],
@@ -64,11 +64,8 @@ emil:string= 'doctors@omnihospitals.in';
   }
 
   onFileChange(event: any) {
-    console.log(event,'event file uploading..');
     if (event.target.files.length > 0) {
       this.selectedFile = event.target.files[0];
-      console.log(this.selectedFile,'file uploaded..');
-      
     }
   }
 
@@ -79,14 +76,15 @@ emil:string= 'doctors@omnihospitals.in';
       formData.append('lastName', this.applyForm.get('lastName')?.value);
       formData.append('phone', this.applyForm.get('phone')?.value);
       formData.append('email', this.applyForm.get('email')?.value);
+      formData.append('position', this.applyForm.get('position')?.value);
       if (this.selectedFile) {
-        formData.append('resume', this.selectedFile);
+        formData.append('resume', this.selectedFile, this.selectedFile.name);
       }
 
       this.http.post('http://localhost:3000/send-email', formData).subscribe(
-    res => alert('Email sent successfully!'),
-    err => alert('Failed to send email.')
-  );
+        res => alert('Email sent successfully!'),
+        err => alert('Failed to send email.')
+      );
       // Add submission logic here (e.g., HTTP POST to backend)
       alert('Form submitted successfully!');
       this.applyForm.reset();

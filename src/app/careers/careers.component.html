@@ -123,73 +123,77 @@
   </section>
 
   <!-- Apply Form -->
-  <div class="pb-4 mx-2" *ngIf="currentTab === 'apply'">
-    <form [formGroup]="applyForm" (ngSubmit)="onSubmit()"
-      class="apply-form-container mx-auto p-4 border rounded-4 shadow-sm form_border bg-white">
+<!-- careers.component.html -->
+<div class="pb-4 mx-2" *ngIf="currentTab === 'apply'">
+  <form [formGroup]="applyForm" (ngSubmit)="onSubmit()"
+    class="apply-form-container mx-auto p-4 border rounded-4 shadow-sm form_border bg-white">
 
-      <!-- First Name -->
-      <div class="mb-3">
-        <label class="form-label text-secondary">First Name*</label>
-        <input type="text" class="form-control"
-          [ngClass]="{'is-invalid': applyForm.get('firstName')?.invalid && applyForm.get('firstName')?.touched}"
-          formControlName="firstName">
-        <div *ngIf="applyForm.get('firstName')?.invalid && applyForm.get('firstName')?.touched" class="text-danger">
-          Required
-        </div>
+    <!-- First Name -->
+    <div class="mb-3">
+      <label class="form-label text-secondary">First Name*</label>
+      <input type="text" class="form-control"
+        [ngClass]="{'is-invalid': applyForm.get('firstName')?.invalid && applyForm.get('firstName')?.touched}"
+        formControlName="firstName">
+      <div *ngIf="applyForm.get('firstName')?.invalid && applyForm.get('firstName')?.touched" class="text-danger">
+        Required
       </div>
+    </div>
 
-      <!-- Last Name -->
-      <div class="mb-3">
-        <label class="form-label text-secondary">Last Name</label>
-        <input type="text" class="form-control" formControlName="lastName">
-      </div>
+    <!-- Last Name -->
+    <div class="mb-3">
+      <label class="form-label text-secondary">Last Name</label>
+      <input type="text" class="form-control" formControlName="lastName">
+    </div>
 
-      <!-- Phone -->
-      <div class="mb-3">
-        <label class="form-label text-secondary">Phone Number*</label>
-        <input type="tel" class="form-control"
-          [ngClass]="{'is-invalid': applyForm.get('phone')?.invalid && applyForm.get('phone')?.touched}"
-          formControlName="phone">
-        <div *ngIf="applyForm.get('phone')?.invalid && applyForm.get('phone')?.touched" class="text-danger">
-          Required
-        </div>
+    <!-- Phone -->
+    <div class="mb-3">
+      <label class="form-label text-secondary">Phone Number*</label>
+      <input type="tel" class="form-control"
+        [ngClass]="{'is-invalid': applyForm.get('phone')?.invalid && applyForm.get('phone')?.touched}"
+        formControlName="phone">
+      <div *ngIf="applyForm.get('phone')?.invalid && applyForm.get('phone')?.touched" class="text-danger">
+        Required
       </div>
+    </div>
 
-      <!-- Email -->
-      <div class="mb-3">
-        <label class="form-label text-secondary">Email ID*</label>
-        <input type="email" class="form-control"
-          [ngClass]="{'is-invalid': applyForm.get('email')?.invalid && applyForm.get('email')?.touched}"
-          formControlName="email">
-        <div *ngIf="applyForm.get('email')?.invalid && applyForm.get('email')?.touched" class="text-danger">
-          Valid Email Required
-        </div>
+    <!-- Email -->
+    <div class="mb-3">
+      <label class="form-label text-secondary">Email ID*</label>
+      <input type="email" class="form-control"
+        [ngClass]="{'is-invalid': applyForm.get('email')?.invalid && applyForm.get('email')?.touched}"
+        formControlName="email">
+      <div *ngIf="applyForm.get('email')?.invalid && applyForm.get('email')?.touched" class="text-danger">
+        Valid Email Required
       </div>
-      <div class="mb-3">
-        <label class="form-label text-secondary">Position Applying For*</label>
-        <input type="text" class="form-control"
-          [ngClass]="{'is-invalid': applyForm.get('position')?.invalid && applyForm.get('position')?.touched}"
-          formControlName="position">
-        <div *ngIf="applyForm.get('position')?.invalid && applyForm.get('position')?.touched" class="text-danger">
-          Required
-        </div>
-      </div>
-      <!-- File Upload -->
-      <div class="mb-4 d-flex">
-        <label class="form-label text-secondary d-block me-2 pt-1">Attachment file*</label>
-        <input type="file" class="form-control visually-hidden" id="customFile" (change)="onFileChange($event)">
-        <label for="customFile" class="btn btn-outline-secondary choose_file_btn text-black py-1 w-50">
-          Choose File
-        </label>
-      </div>
+    </div>
 
-      <!-- Submit Button -->
-      <div class="text-center">
-        <button type="submit" class="btn btn-outline-secondary choose_file_btn text-black py-1" style="width: 30%;"
-          [disabled]="applyForm.invalid">Apply</button>
+    <!-- Position -->
+    <div class="mb-3">
+      <label class="form-label text-secondary">Position Applying For*</label>
+      <input type="text" class="form-control"
+        [ngClass]="{'is-invalid': applyForm.get('position')?.invalid && applyForm.get('position')?.touched}"
+        formControlName="position">
+      <div *ngIf="applyForm.get('position')?.invalid && applyForm.get('position')?.touched" class="text-danger">
+        Required
       </div>
-    </form>
-  </div>
+    </div>
+
+    <!-- File Upload -->
+    <div class="mb-4 d-flex">
+      <label class="form-label text-secondary d-block me-2 pt-1">Attachment file*</label>
+      <input type="file" class="form-control visually-hidden" id="customFile" (change)="onFileChange($event)">
+      <label for="customFile" class="btn btn-outline-secondary choose_file_btn text-black py-1 w-50">
+        Choose File
+      </label>
+    </div>
+
+    <!-- Submit Button -->
+    <div class="text-center">
+      <button type="submit" class="btn btn-outline-secondary choose_file_btn text-black py-1" style="width: 30%;"
+        [disabled]="applyForm.invalid">Apply</button>
+    </div>
+  </form>
+</div>
 </section>
 
 <app-footer></app-footer>

@@ -16,7 +16,9 @@
       </div>
     </div>
     <div class="banner-item position-relative">
-      <img _ngcontent-ng-c4238473394 src="assets/locations/careers_banner_image.svg" alt="Omni Banner" class="img-fluid w-100" style="height: 450px; object-fit: cover;">      <div class="banner-caption">
+      <img _ngcontent-ng-c4238473394 src="assets/locations/careers_banner_image.svg" alt="Omni Banner"
+        class="img-fluid w-100" style="height: 450px; object-fit: cover;">
+      <div class="banner-caption">
         <h2>24/7 Emergency Response</h2>
         <p>Round-the-clock support from expert teams</p>
       </div>
@@ -32,45 +34,48 @@
     <div class="row g-3 location_section d-flex justify-content-center gap-5 img_div_hover">
       <div class="col-md-2 col-12 col-sm-12 rounded width_height image_hover" data-bs-toggle="modal"
         data-bs-target="#locationModal">
-        <img class="gray-icon" src="assets/images/location_gray.svg" alt="">
+        <!-- <img class="gray-icon" src="assets/images/location_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/location_blue.svg" alt="">
-        <h6 class="mt-3">Our Locations</h6>
+        <h6 class="mt-3">Our Locations</h6> -->
+        <img src="assets/icons/Images_Our_Locations.svg" alt="">
       </div>
 
-  
-      <div class="col-md-2 col-12 col-sm-12 rounded width_height image_hover" data-bs-toggle="modal"
-        data-bs-target="#appointmentModal">
-        <img class="gray-icon" src="assets/images/calender_gray.svg" alt="">
+
+      <div class="col-md-2 col-12 col-sm-12 width_height " data-bs-toggle="modal" data-bs-target="#appointmentModal">
+        <!-- <img class="gray-icon" src="assets/images/calender_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/calender_blue.svg" alt="">
-        <h6 class="mt-3">Book an Appointment</h6>
+        <h6 class="mt-3">Book an Appointment</h6> -->
+        <img class="image_hover" src="assets/icons/book_an_appointment_new_home_logo.svg" alt="">
       </div>
-      <div class="col-md-2 col-12 col-sm-12 rounded width_height image_hover" (click)="openSecondOpinion()">
-        <img class="gray-icon" src="assets/images/second_opeanion_gray.svg" alt="">
+      <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="openSecondOpinion()">
+        <!-- <img class="gray-icon" src="assets/images/second_opeanion_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/second opeanion_blue.svg" alt="">
         <h6 class="mt-3">Free Second
-          Opinion </h6>
+          Opinion </h6> -->
+        <img class="image_hover" src="assets/icons/Images_Second_Opinion.svg" alt="">
       </div>
-      <div class="col-md-2 col-12 col-sm-12 rounded width_height image_hover" (click)="healthCheckup()">
-        <img class="gray-icon" src="assets/images/health_checkup_gray.svg" alt="">
+      <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="healthCheckup()">
+        <!-- <img class="gray-icon" src="assets/images/health_checkup_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/health_checkup_blue.svg" alt="">
-        <h6 class="mt-3">Health Checkup</h6>
+        <h6 class="mt-3">Health Checkup</h6> -->
+        <img class="image_hover" src="assets/icons/Images_Health_Checkup.svg" alt="">
       </div>
-      <div class="col-md-2 col-12 col-sm-12 border rounded width_height image_hover" (click)="goToFixedSurgical()">
-        <img class="gray-icon" src="assets/images/doctor_gray.svg" alt="">
+      <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="goToFixedSurgical()">
+        <!-- <img class="gray-icon" src="assets/images/doctor_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/doctor_blue.svg" alt="">
-        <h6 class="mt-3">Fixed Surgical Packages</h6>
+        <h6 class="mt-3">Fixed Surgical Packages</h6> -->
+        <img class="image_hover" src="assets/icons/Images_Fixed_Surgical_Packges.svg" alt="">
       </div>
     </div>
   </ng-container>
-  <div class="d-flex speciality-container px-2 justify-content-center mt-4" style="overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch;">
-    <div *ngFor="let spe of specialities; index as i"
-         (click)="ourSpecialities(i)"
-         class="speciality-item px-3 py-2 flex-shrink-0"
-         [ngClass]="i === activeIndex ? 'active' : 'text_gray'">
+  <div class="d-flex speciality-container px-2 justify-content-center mt-4"
+    style="overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch;">
+    <div *ngFor="let spe of specialities; index as i" (click)="ourSpecialities(i)"
+      class="speciality-item px-3 py-2 flex-shrink-0" [ngClass]="i === activeIndex ? 'active' : 'text_gray'">
       <span>{{ spe.spe_name }}</span>
     </div>
   </div>
-  
+
 </section>
 
 <section class="bg_lgt_blue">
@@ -80,7 +85,7 @@
     <div class="text-center specialities-container container-fluid">
       <div class="title-container mb-4 py-3">
         <div class="line line-left"></div>
-        <span class="title_text section_title">OUR SPECIALITIES</span>
+        <span class="title_text section_title">Center of Excellence</span>
         <div class="line line-right"></div>
       </div>
 
@@ -118,7 +123,7 @@
               <div class="col-md-3 ms-md-4 col-12 d-flex justify-content-center mb-3 mb-md-0">
                 <img class="border_radius" width="310" height="310" [src]="dep['img']" alt="surgery-image">
               </div>
-            
+
               <!-- TEXT SECTION -->
               <div class="col-md-8 col-12 ps-md-3 spac_mobile">
                 <h1 class="head_text text-start mt-md-0 mt-2">{{ dep['d_name'] }}</h1>
@@ -128,12 +133,11 @@
                     It aims to provide high-quality treatment with cutting-edge technology and experienced doctors.
                   </span>
                   <button (click)="ReadMore()" class="btn btn-link text_lgt_primary fw-bold p-0">
-                    {{ showmoreactive_one ? 'Read Less <<' : 'Read More >>' }}
-                  </button>
+                    {{ showmoreactive_one ? 'Read Less <<' : 'Read More >>' }} </button>
                 </p>
               </div>
             </div>
-            
+
           </div>
         </div>
         <!-- <div class="d-flex justify-content-end align-items-center">
@@ -143,7 +147,8 @@
       <div class="carousel-buttons px-3">
         <img class="me-1" src="assets/images/{{index!=0?'back_black.svg':'back_gray.svg'}}" alt=""
           (click)="index!=0?updateCarousel('prev'):''">
-        <img class="ms-1" src="assets/images/{{index === depertments.length - 1?'farward_gray.svg':'farward_black.svg'}}" alt=""
+        <img class="ms-1"
+          src="assets/images/{{index === depertments.length - 1?'farward_gray.svg':'farward_black.svg'}}" alt=""
           (click)="index==depertments.length-1?'':updateCarousel('next')">
       </div>
     </div>
@@ -184,37 +189,24 @@
       <div class="line line-right"></div>
     </div>
     <div class="swiper-wrapper-container position-relative pb-4">
-      <img
-        src="assets/images/back_black.svg"
-        class="custom-arrow left-arrow ms-5"
-        [class.disabled]="!canSlidePrev"
-        (click)="swiperPrev()"/>
-  
-      <img
-        src="assets/images/farward_black.svg"
-        class="custom-arrow right-arrow me-5"
-        [class.disabled]="!canSlideNext"
-        (click)="swiperNext()"/>
-  
-      <swiper-container
-      #swiperContainer
-      class="custom-swiper"
-      [attr.slides-per-view]="slidesPerView"
-      space-between="20"
-      navigation="false"
-      allow-touch-move="true"
-      [attr.breakpoints]="breakpointsJson"
-    >
-      <swiper-slide *ngFor="let tech of technologies" class="tech-slide" (click)="onClickTechno()">
-        <img [src]="tech.img" [alt]="tech.label" class="img-fluid img_rad" />
-        <h3 class="ps-2 pt-2 tech-title">{{ tech.label }}</h3>
-        <p class="ps-2 tech-desc">
-          Lorem ipsum is simply dummy text of the printing industry.
-        </p>
-        <a class="text-black ps-2 pb-3 read_btn">Read More >></a>
-      </swiper-slide>
-    </swiper-container>
-    
+      <img src="assets/images/back_black.svg" class="custom-arrow left-arrow ms-5" [class.disabled]="!canSlidePrev"
+        (click)="swiperPrev()" />
+
+      <img src="assets/images/farward_black.svg" class="custom-arrow right-arrow me-5" [class.disabled]="!canSlideNext"
+        (click)="swiperNext()" />
+
+      <swiper-container #swiperContainer class="custom-swiper" [attr.slides-per-view]="slidesPerView" space-between="20"
+        navigation="false" allow-touch-move="true" [attr.breakpoints]="breakpointsJson">
+        <swiper-slide *ngFor="let tech of technologies" class="tech-slide" (click)="onClickTechno()">
+          <img [src]="tech.img" [alt]="tech.label" class="img-fluid img_rad" />
+          <h3 class="ps-2 pt-2 tech-title">{{ tech.label }}</h3>
+          <p class="ps-2 tech-desc">
+            Lorem ipsum is simply dummy text of the printing industry.
+          </p>
+          <a class="text-black ps-2 pb-3 read_btn">Read More >></a>
+        </swiper-slide>
+      </swiper-container>
+
     </div>
   </ng-container>
 
@@ -232,8 +224,8 @@
         <img src="assets/images/why_choose_us_femail.svg" alt="Doctors Team" class="img-fluid doctor-img-custom" />
       </div> -->
       <div class="col-md-4 mb-4 mb-md-0 position-relative">
-        <img src="assets/images/indian-female-doctor-with-stethoscope-her-neck 2.png"
-          alt="Doctors Team" class="img-fluid doctor-img-custom" />
+        <img src="assets/images/indian-female-doctor-with-stethoscope-her-neck 2.png" alt="Doctors Team"
+          class="img-fluid doctor-img-custom" />
       </div>
 
       <!-- Text and Counters -->
@@ -241,44 +233,34 @@
         <h4 class="choose_txt fw-bold mt-5">WHY CHOOSE OMNI HOSPITALS?</h4>
         <p class="text-justify">
           OMNI hospitals was established with an intention of being a comprehensive & cost-effective chain of hospitals
-          that provides super-specialty services with warmth and care. Omni hospitals is owned by the healthcare division of Incor
+          that provides super-specialty services with warmth and care. Omni hospitals is owned by the healthcare
+          division of Incor
           group.
           <span *ngIf="showMore">
             It aims to provide high-quality treatment with cutting-edge technology and experienced doctors.
           </span>
           <button (click)="toggleReadMore()" class="btn btn-link choose_txt fw-bold p-0">
-            {{ showMore ? 'Read Less <<' : 'Read More >>' }}
-          </button>
+            {{ showMore ? 'Read Less <<' : 'Read More >>' }} </button>
         </p>
 
         <!-- COUNTER GRID -->
         <div class="row text-center mt-4">
-          <div
-            class="col-6 col-md-6 mb-4 d-flex align-items-center justify-content-center"
-            *ngFor="let counter of counters"
-          >
-            <div
-              class="d-flex align-items-center justify-content-start w-100"
-              style="min-height: 100px;"
-            >
+          <div class="col-6 col-md-6 mb-4 d-flex align-items-center justify-content-center"
+            *ngFor="let counter of counters">
+            <div class="d-flex align-items-center justify-content-start w-100" style="min-height: 100px;">
               <div class="icon-circle flex-shrink-0">
-                <img class="why_choose_img"
-                  src="assets/images/{{ counter.img }}"
-                  alt="{{ counter.label }}"/>
+                <img class="why_choose_img" src="assets/images/{{ counter.img }}" alt="{{ counter.label }}" />
               </div>
-              <div
-                class="text-start ms-3 d-flex flex-column justify-content-center"
-                style="min-height: 80px;"
-              >
+              <div class="text-start ms-3 d-flex flex-column justify-content-center" style="min-height: 80px;">
                 <h5 class="counter mb-0 why_choose_value" style="font-weight:900" [attr.data-target]="counter.target">
                   {{ counter.value }}+
                 </h5>
-                <span class="counter-label why_choose_label" style="font-weight:400" >{{ counter.label }}</span>
+                <span class="counter-label why_choose_label" style="font-weight:400">{{ counter.label }}</span>
               </div>
             </div>
           </div>
         </div>
-        
+
       </div>
     </div>
   </div>
@@ -306,12 +288,12 @@
           <div class="col-12 d-flex flex-column justify-content-center" (click)="onNewsCLick()">
             <img [src]="news.image" class="rounded news-image" width="150px" height="80px" alt="News Image"
               style="object-fit: cover;">
-              <div class="d-flex flex-column px-4 py-2 bg-white" >
-                <p class="pt-2 border_top fw-medium m-0" style="font-size:15px">{{news.title}}</p>
-                <address class="fw-medium m-0 py-2" style="font-size:10px">{{news.location}}</address>
-                <label class="fw-medium" style="font-size:13px;text-decoration:underline">{{news.posted_date}}</label>
-                <label class="fw-medium" style="font-size:13px;text-decoration:underline">Read More</label>
-              </div>
+            <div class="d-flex flex-column px-4 py-2 bg-white">
+              <p class="pt-2 border_top fw-medium m-0" style="font-size:15px">{{news.title}}</p>
+              <address class="fw-medium m-0 py-2" style="font-size:10px">{{news.location}}</address>
+              <label class="fw-medium" style="font-size:13px;text-decoration:underline">{{news.posted_date}}</label>
+              <label class="fw-medium" style="font-size:13px;text-decoration:underline">Read More</label>
+            </div>
           </div>
         </div>
       </div>
@@ -343,18 +325,16 @@
             <div class="row g-0">
               <!-- Video on left -->
               <div class="col-md-4 d-flex align-items-center justify-content-center">
-                <app-video-player
-                  [videoUrl]="testimonial.videoUrl"
-                  [thumbnailUrlId]="testimonial.thumbnailUrl"
-                  [(videoPlayed)]="testimonial.videoPlayed"
-                  (videoStarted)="onVideoPlay(idx)"
+                <app-video-player [videoUrl]="testimonial.videoUrl" [thumbnailUrlId]="testimonial.thumbnailUrl"
+                  [(videoPlayed)]="testimonial.videoPlayed" (videoStarted)="onVideoPlay(idx)"
                   (videoStopped)="onVideoPauseOrEnd(idx)">
                 </app-video-player>
               </div>
-        
+
               <!-- Text on right -->
               <div class="col-md-8  d-flex flex-column align-items-start ps-2 p-3 position-relative">
-                <img class="position-absolute" style="width:29px;height:26px;right:0px;top:2px" src="assets/images/quote.svg" alt="">
+                <img class="position-absolute" style="width:29px;height:26px;right:0px;top:2px"
+                  src="assets/images/quote.svg" alt="">
                 <div class="d-flex flex-column">
                   <h5 class="p-0 m-0 ms-2 text_black" style="font-size: 15px;">{{ testimonial.name }}</h5>
                   <p class="m-0 py-2 ms-2" style="font-size: 12px; color: #828282;">{{ testimonial.text }}</p>
@@ -364,7 +344,7 @@
             </div>
           </div>
         </div>
-        
+
       </div>
       <div class="col-md-7 col-sm-12 col-xs-12">
         <div class="owl-carousel" #patientowlCarousel>
@@ -376,7 +356,7 @@
                   <h6 class="mb-0 text_black" style="font-weight: 600;">{{ testimonial.name }}</h6>
                   <small class="text-muted">{{ testimonial.location }}</small>
                 </div>
-                <img src="assets/images/quote.svg"  style="width:29px;height:26px">
+                <img src="assets/images/quote.svg" style="width:29px;height:26px">
               </div>
             </div>
             <p class="mb-0 pb-0" style="font-size: 13px; color: #333;">{{ testimonial.text }}</p>
@@ -384,7 +364,7 @@
         </div>
       </div>
     </div>
- 
+
     <!-- Pagination Dots -->
     <!-- <div class="d-flex justify-content-center mt-3">
       <span *ngFor="let testimonial of testimonials; let idx = index" (click)="goToSlide(idx)" class="dot"
@@ -565,7 +545,8 @@
       <div class="modal-body">
         <div class="container">
           <div class="row g-3">
-            <div class="col-6 col-md-4" *ngFor="let details of locations_details; index as l" (click)="routeToLocation(details['location_name'], details['img'])">
+            <div class="col-6 col-md-4" *ngFor="let details of locations_details; index as l"
+              (click)="routeToLocation(details['location_name'], details['img'])">
               <div class="text-center">
                 <img src="assets/locations/{{details['img']}}" alt="Kothapet">
                 <p class="border_prop py-2" style="background-color: #008FD5 !important;">{{details['location_name']}}
@@ -586,7 +567,8 @@
       <div class="modal-header">
         <div class="modal-title-container">
           <div class="line line-left"></div>
-          <span class="px-2 book_text" style="color: #008FD5; font-family: 'roboto'; font-weight: 500;">BOOK AN APPOINTMENT</span>
+          <span class="px-2 book_text" style="color: #008FD5; font-family: 'roboto'; font-weight: 500;">BOOK AN
+            APPOINTMENT</span>
           <div class="line line-right"></div>
         </div>
         <button type="button" class="btn-close btn_close" data-bs-dismiss="modal"></button>

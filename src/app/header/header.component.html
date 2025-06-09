@@ -70,26 +70,39 @@
 
     <div class="collapse navbar-collapse" id="mainNavbar">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item" *ngFor="let item of navItems">
+        <li class="nav-item" *ngFor="let item of navItems" [class.dropdown]="item.children"
+          [class.show]="hoveredItem === item.key" (mouseenter)="hoveredItem = item.key"
+          (mouseleave)="hoveredItem = null">
           <!-- Routing item -->
           <a *ngIf="item.route" class="nav-link" [routerLink]="item.route" routerLinkActive="active"
-            [routerLinkActiveOptions]="{ exact: true }" (click)="setActive(item.key)">
+            [routerLinkActiveOptions]="{ exact: true }"  (click)="setActive(item.key)">
             <ng-container *ngIf="item.key === 'home'">
               <img src="assets/icons/home_page_btn.svg" class="me-1" alt="" />
             </ng-container>
             {{ item.label }}
           </a>
+          <a *ngIf="!item.route && item.modalTarget" class="nav-link" [attr.data-bs-toggle]="'modal'"
+            [attr.data-bs-target]="item.modalTarget" [ngClass]="{ 'active': activeTab === item.key }"
+            (click)="setActive(item.key)">
+            {{ item.label }}
+          </a>
+
           <!-- Modal item -->
-          <a *ngIf="item.modalTarget"
-          class="nav-link"
-          href="javascript:void(0)"
-          [attr.data-bs-toggle]="'modal'"
-          [attr.data-bs-target]="item.modalTarget"
-          [ngClass]="{ 'active': isModalRouteActive('/our-branches') }"
-          (click)="setActive(item.key)">
-          {{ item.label }}
-       </a>
-            
+          <!-- <a *ngIf="item.modalTarget" class="nav-link" href="javascript:void(0)" [attr.data-bs-toggle]="'modal'"
+            [attr.data-bs-target]="item.modalTarget" [ngClass]="{ 'active': isModalRouteActive('/our-branches') }"
+            (click)="setActive(item.key)">
+            {{ item.label }}
+          </a> -->
+          <!-- Submenu -->
+          <ul class="dropdown-menu show" *ngIf="item.children && hoveredItem === item.key">
+            <li *ngFor="let child of item.children">
+              <a class="dropdown-item"
+                (click)="onChildClick(item.key, child.id,child.img)">
+                {{ child.label }}
+              </a>
+            </li>
+          </ul>
+
         </li>
       </ul>
     </div>
