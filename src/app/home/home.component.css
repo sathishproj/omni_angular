@@ -1070,8 +1070,8 @@ h6 {
 
 .img_rad {
   width: 100%;
-  height: 180px;
-  object-fit: cover;
+  height: 285px;
+  /* object-fit: cover; */
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
 }
@@ -1366,3 +1366,107 @@ h6 {
 .text_black {
   color: #000000;
 }
+
+/* .banner-caption span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: fadeInLeft 0.6s forwards;
+  animation-delay: calc(0.02s * var(--i));
+} */
+.banner-caption span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: fadeInLeft 0.6s forwards;
+  animation-delay: calc(0.02s * var(--i));
+}
+
+@keyframes fadeInLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 2nd Animation */
+
+.fade-up-container {
+  overflow: hidden;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  animation: fadeUpScale 0.8s ease-out forwards;
+}
+
+.delay-0 {
+  animation-delay: 0.2s;
+}
+.delay-1 {
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeUpScale {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* animations */
+/* Common setup */
+.banner-caption span {
+  display: inline-block;
+}
+
+/* Slide 1: Per-character fade-in */
+.active-animation-1 .banner-caption span {
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: fadeInLeft 0.6s forwards;
+  animation-delay: calc(0.02s * var(--i));
+}
+
+@keyframes fadeInLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Slide 2: Fade-up with scale */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  animation: fadeUp 0.6s ease-out forwards;
+}
+.delay-0 { animation-delay: 0.3s; }
+.delay-1 { animation-delay: 0.6s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Slide 3: Zoom-in */
+.zoom-in {
+  opacity: 0;
+  transform: scale(0.8);
+  animation: zoomIn 0.6s ease-out forwards;
+}
+.zoom-in.delay-1 {
+  animation-delay: 0.4s;
+}
+
+@keyframes zoomIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+

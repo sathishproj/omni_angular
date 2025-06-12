@@ -16,12 +16,18 @@ import { UsersService } from '../users.service';
   styleUrls: ['./home.component.css']
 })
 export class HomeComponent {
+  
   @ViewChild('owlCarousel', { static: false }) owlCarousel!: ElementRef;
   @ViewChild('patientowlCarousel', { static: false }) patientowlCarousel!: ElementRef;
   @ViewChild('newsMediaCarousel', { static: false }) newsMediaCarousel!: ElementRef;
   @ViewChild('blogCarousel', { static: false }) blogCarousel!: ElementRef;
   @ViewChild('swiperContainer', { static: false }) swiperContainer!: ElementRef;
 
+  textHeading = 'Advanced Lung Care';
+textParagraph = 'Comprehensive diagnostics and treatment';
+
+spanizedHeading: string[] = [];
+spanizedParagraph: string[] = [];
 
   videoPlayed: boolean = false;
   sanitizedVideoUrl!: SafeResourceUrl;
@@ -89,33 +95,30 @@ export class HomeComponent {
     { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
   ];
   technologies = [
-    { id: 1, img: 'assets/images/technologies.svg', label: 'Hospitals' },
-    { id: 2, img: 'assets/images/technologies.svg', label: 'Beds' },
-    { id: 3, img: 'assets/images/technologies.svg', label: 'Doctors' },
-    { id: 4, img: 'assets/images/technologies.svg', label: 'Pharmacy' },
-    { id: 5, img: 'assets/images/technologies.svg', label: 'Pharmacy' },
-    { id: 6, img: 'assets/images/technologies.svg', label: 'Pharmacy' },
-    { id: 7, img: 'assets/images/technologies.svg', label: 'Pharmacy' },
-    { id: 8, img: 'assets/images/technologies.svg', label: 'Pharmacy' },
+    { id: 1, img: 'assets/technologies/ct_scan_tech.jpg', label: 'CT Scan' },
+    { id: 2, img: 'assets/technologies/Technologies_Ultrasound.jpg', label: 'Ultra Sound' },
+    { id: 3, img: 'assets/technologies/technologies_Cathlab.jpg', label: 'Cathlab' },
+    { id: 4, img: 'assets/technologies/Technologies_Dialysis.jpg', label: 'Dialysis' },
+    { id: 5, img: 'assets/technologies/Technologies_Incubater.jpg', label: 'Incubater' }
   ];
 
   userTestimonials = [
     {
       name: 'Vikshitha V',
       location: 'Hyderabad',
-      image: 'assets/icons/testimonials_dummy_image.svg',
+      image: 'assets/technologies/women_dummy_profile.svg',
       text: 'Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. Lorem Ipsum Has Been The Industry\'s Standard Dummy Text Ever Since The 1500s...'
     },
     {
       name: 'Anil Kumar',
       location: 'Bangalore',
-      image: 'assets/icons/testimonials_dummy_image.svg',
+      image: 'assets/technologies/men_dummy_profile.svg',
       text: 'Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. It Has Survived Not Only Five Centuries, But Also The Leap Into Electronic Typesetting...'
     },
     {
       name: 'Sneha Reddy',
       location: 'Chennai',
-      image: 'assets/icons/testimonials_dummy_image.svg',
+      image: 'assets/technologies/women_dummy_profile.svg',
       text: 'Contrary To Popular Belief, Lorem Ipsum Is Not Simply Random Text. It Has Roots In A Piece Of Classical Latin Literature From 45 BC...'
     }
   ];
@@ -276,6 +279,8 @@ export class HomeComponent {
   }
 
   ngOnInit(): void {
+     this.spanizedHeading = this.textHeading.split('');
+  this.spanizedParagraph = this.textParagraph.split('');
     this.onBackendIntigration()
     this.onUserDetails()
     this.getUsers();
