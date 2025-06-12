@@ -2,6 +2,8 @@ import { HttpClient } from '@angular/common/http';
 import { Component, Renderer2 } from '@angular/core';
 import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
+import { HealthPackageService } from '../health-package.service';
+import { take } from 'rxjs/operators';
 
 @Component({
   selector: 'app-health-checkup',
@@ -17,7 +19,7 @@ export class HealthCheckupComponent {
   allPackages: any = {};
   displayedPackages: any[] = [];
 
-  constructor(private router: Router, private renderer: Renderer2, private fb: FormBuilder, private http: HttpClient) {
+  constructor(private router: Router, private renderer: Renderer2, private fb: FormBuilder, private http: HttpClient, private healthpackagesdetails: HealthPackageService) {
     this.valiDations()
   }
   ngOnInit() {
@@ -27,21 +29,26 @@ export class HealthCheckupComponent {
   }
 
   getHealthPackageDetails() {
-    this.http.get<any[]>('assets/json_data_files/health_checkup.json').subscribe(data => {
-      const grouped = data.reduce((acc: any, pkg: any) => {
-        const loc = pkg.location || 'Others';
-        if (!acc[loc]) {
-          acc[loc] = [];
-        }
-        acc[loc].push(pkg);
-        return acc;
-      }, {});
-
-      this.allPackages = grouped;
-      this.locations = ['All Packages', ...Object.keys(grouped)];
-      this.displayAllPackages();
+    this.healthpackagesdetails.getAllHealthPackagesDetails().pipe(take(1)).subscribe((response: any) => {
+      if (Array.isArray(response.data)) {
+        const packageArray = response.data;
+        const grouped = packageArray.reduce((acc: any, pkg: any) => {
+          const loc = pkg.location || 'Others';
+          if (!acc[loc]) {
+            acc[loc] = [];
+          }
+          acc[loc].push(pkg);
+          return acc;
+        }, {});
+        this.allPackages = grouped;
+        this.locations = ['All Packages', ...Object.keys(grouped)];
+        this.displayAllPackages();
+      } else {
+        console.error('Expected array but got:', response);
+      }
     });
   }
+
 
 
   // getDoctorsDetails(){
@@ -58,6 +65,7 @@ export class HealthCheckupComponent {
 
 
   viewPackageDetails(selected_obj: any) {
+    console.log(selected_obj, 'selected_obj... nani');
     this.router.navigate(['/package-details'], {
       queryParams: {
         selected_obj: JSON.stringify(selected_obj),
@@ -107,6 +115,8 @@ export class HealthCheckupComponent {
       this.displayAllPackages();
     } else {
       this.displayedPackages = this.allPackages[location] || [];
+      console.log(this.displayedPackages, 'displayedPackages locations..');
+
       if (this.displayedPackages.length === 0) {
         console.warn(`No packages found for location: ${location}`);
       }
@@ -114,6 +124,7 @@ export class HealthCheckupComponent {
   }
 
   displayAllPackages() {
+    console.log(this.displayedPackages, 'location wise data displaying...');
     this.displayedPackages = Object.entries(this.allPackages)
       .filter(([key]) => key !== 'All Packages')
       .flatMap(([_, value]) => value);

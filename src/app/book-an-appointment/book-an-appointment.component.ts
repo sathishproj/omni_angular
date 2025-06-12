@@ -8,6 +8,7 @@ import { NavigationEnd, Router } from '@angular/router';
   styleUrls: ['./book-an-appointment.component.css']
 })
 export class BookAnAppointmentComponent {
+
   showEmergencyModal = false;
 
   emergencyNumbers = [

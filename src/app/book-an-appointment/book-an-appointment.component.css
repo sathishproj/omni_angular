@@ -71,6 +71,15 @@ select{
   .custom-appointment-image {
     max-width: 300px;
   }
+  .contact_txt{
+    font-size: 18px !important;
+  }
+  .center_align{
+    margin-top: -15px !important;
+  }
+  .overlap-img{
+    left: -55px !important;
+  }
 }
 
 .appointment-banner {
@@ -188,3 +197,5 @@ select{
 .bg_danger{
   background-color: #E10000;
 }
+
+

@@ -8,7 +8,17 @@ export class HealthPackageService {
 
   private dataUrl = 'assets/json_data_files/data.json';
 
-  constructor(private http: HttpClient) {}
+    private BASE_URL = 'http://localhost:3000';
+
+  constructor(private http: HttpClient) { }
+  updateHealthpackages(data: any) {
+    return this.http.post(`${this.BASE_URL}/updatehealthpackages`, data);
+  }
+
+  getAllHealthPackagesDetails() {
+    return this.http.get(`${this.BASE_URL}/gethealthpackages`);
+  }
+
 
   getPackages(): Observable<any> {
     return this.http.get<any>(this.dataUrl);

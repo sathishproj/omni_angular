@@ -20,30 +20,30 @@ export class PackageDetailsComponent {
   selectedPackage: any;
   mapUrl: SafeResourceUrl | null = null;
 
-  packageDetails = [
-    { id: 1, name: "Complete blood picture with ESR" },
-    { id: 2, name: "Blood grouping & RH typing" },
-    { id: 3, name: "Fasting blood sugar (FBS)" },
-    { id: 4, name: "Post lunch blood sugar (PLBS)" },
-    { id: 5, name: "Serum urea, Serum creatinine" },
-    { id: 6, name: "Serum calcium, Serum uric acid" },
-    { id: 7, name: "Lipid profile, Liver function test (LFT)" },
-    { id: 8, name: "Thyroid Stimulating hormone (TSH)" },
-    { id: 9, name: "Prostate specific antigen (PSA) for male" },
-    { id: 10, name: "HBSAG, HIV, HCV, Pap smear (for female)" },
-    { id: 11, name: "X-ray chest" },
-    { id: 12, name: "Ultrasound scan whole abdomen" },
-    { id: 13, name: "CT scan brain (plain)" },
-    { id: 14, name: "Complete urine examination (CUE)" },
-    { id: 15, name: "Stool routine analysis" },
-    { id: 16, name: "ECG" },
-    { id: 17, name: "2D ECHO" },
-    { id: 18, name: "Treadmill test (Stress test)" },
-    { id: 19, name: "Pulmonary function test (PFT)" },
-    { id: 20, name: "Clinical examination" },
-    { id: 21, name: "Consultation by Gen.Physician" },
-    { id: 22, name: "Dietician consultation" }
-  ];
+  // packageDetails = [
+  //   { id: 1, name: "Complete blood picture with ESR" },
+  //   { id: 2, name: "Blood grouping & RH typing" },
+  //   { id: 3, name: "Fasting blood sugar (FBS)" },
+  //   { id: 4, name: "Post lunch blood sugar (PLBS)" },
+  //   { id: 5, name: "Serum urea, Serum creatinine" },
+  //   { id: 6, name: "Serum calcium, Serum uric acid" },
+  //   { id: 7, name: "Lipid profile, Liver function test (LFT)" },
+  //   { id: 8, name: "Thyroid Stimulating hormone (TSH)" },
+  //   { id: 9, name: "Prostate specific antigen (PSA) for male" },
+  //   { id: 10, name: "HBSAG, HIV, HCV, Pap smear (for female)" },
+  //   { id: 11, name: "X-ray chest" },
+  //   { id: 12, name: "Ultrasound scan whole abdomen" },
+  //   { id: 13, name: "CT scan brain (plain)" },
+  //   { id: 14, name: "Complete urine examination (CUE)" },
+  //   { id: 15, name: "Stool routine analysis" },
+  //   { id: 16, name: "ECG" },
+  //   { id: 17, name: "2D ECHO" },
+  //   { id: 18, name: "Treadmill test (Stress test)" },
+  //   { id: 19, name: "Pulmonary function test (PFT)" },
+  //   { id: 20, name: "Clinical examination" },
+  //   { id: 21, name: "Consultation by Gen.Physician" },
+  //   { id: 22, name: "Dietician consultation" }
+  // ];
   BRANCH_LOCATIONS: any = [
     {
       key: 'kukatpally',
@@ -182,25 +182,33 @@ export class PackageDetailsComponent {
   }
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
-      const loc = (params['selected_loc'] || '').toLowerCase();
-      this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
-      this.selectedPackageId = Number(params['selected_Id']);
-      if (this.selectedPackageId) {
-        this.selectedPackage = this.packages.find(pkg => pkg.id === this.selectedPackageId);
-        console.log(this.selectedPackage,'selectedPackage...//');
-        
+      const raw = params['selected_obj'];
+      try {
+        const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
+        this.packages = Array.isArray(parsed) ? parsed : [parsed];
+      } catch (e) {
+        console.error('Failed to parse selected_obj', e);
+        this.packages = [];
       }
 
-      // Parse selected_obj if available
-      if (params['selected_obj']) {
-        try {
-          const selectedObj = JSON.parse(params['selected_obj']);
-          console.log(selectedObj, 'Parsed selected_obj');
-          this.selectedPackage = selectedObj;  // or handle however you need
-        } catch (e) {
-          console.error('Failed to parse selected_obj', e);
-        }
-      }
+      // const loc = (params['selected_loc'] || '').toLowerCase();
+      // this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
+      // this.selectedPackageId = Number(params['selected_Id']);
+      // if (this.selectedPackageId) {
+      //   this.selectedPackage = this.packages.find(pkg => pkg.id === this.selectedPackageId);
+      //   console.log(this.selectedPackage,'selectedPackage...//');
+      // }
+
+      // // Parse selected_obj if available
+      // if (params['selected_obj']) {
+      //   try {
+      //     const selectedObj = JSON.parse(params['selected_obj']);
+      //     console.log(selectedObj, 'Parsed selected_obj');
+      //     this.selectedPackage = selectedObj;  // or handle however you need
+      //   } catch (e) {
+      //     console.error('Failed to parse selected_obj', e);
+      //   }
+      // }
     });
   }
 
@@ -233,15 +241,17 @@ export class PackageDetailsComponent {
 
 
   getPackageDetails() {
-    this.health_packages.getPackages().subscribe(data => {
+    this.health_packages.getAllHealthPackagesDetails().subscribe((data: any) => {
       console.log(data, 'data...');
       this.packages = data;
+      console.log(this.packages, 'packagesyyy');
     });
   }
+
   selectPackage(): any {
     return this.packages.find(pkg => pkg.id === this.selectedPackageId);
-
   }
+
   valiDations() {
     this.appointmentForm = this.fb.group({
       name: ['', Validators.required],

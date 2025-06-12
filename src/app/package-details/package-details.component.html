@@ -2,7 +2,7 @@
 <div class="container-fluid my-4" *ngIf="selectPackage() as package">
 
   <ng-container>
-    <section class="" style="border: 1px solid rgba(130, 130, 130, 1); border-radius: 30px;">
+    <section class="" style="border: 1px solid rgba(130, 130, 130, 1); border-radius: 30px;" *ngFor="let getting of packages; index as p">
 
     <div class="py-4 pe-lg-5 mb-lg-5">
       <div class="row align-items-start">
@@ -14,8 +14,8 @@
 
         <!-- Form Section -->
         <div class="col-lg-6">
-          <h1 class="package_title">Whole Body Check-up</h1>
-          <h5 class="package_price">1,49,000/-</h5>
+          <h1 class="package_title">{{getting['package_title']}}</h1>
+          <h5 class="package_price">{{getting['newPrice']}}</h5>
           <form>
             <div class="row">
               <div class="col-md-6 mb-3">
@@ -50,16 +50,8 @@
           <div class="ms-lg-3 package-label px-4 py-2 position-absolute top-0 start-1 translate-middle-y">
             Package Includes
           </div>
-          <ul class=" mb-0 ps-3 pt-3">
-            <li>lorem ipsum is simply</li>
-            <li>dummy text of the printing</li>
-            <li>typesetting industry. lorem</li>
-            <li>ipsum has been the industry's</li>
-            <li>standard dummy text</li>
-            <li>ever since the 1500s,</li>
-            <li>when an unknown printer</li>
-            <li>took a galley of type and</li>
-            <li>scrambled it to make a</li>
+          <ul class=" mb-0 ps-3 pt-3" >
+            <li *ngFor="let details of getting['package_details']">{{details}}</li>
           </ul>
         </div>
       </div>
@@ -94,7 +86,7 @@
       <h4 class="more_package_txt pb-2 pt-3 ms-lg-3">For More Packages</h4>
       <hr class="hr_line">
       <div class="owl-carousel owl-theme mt-4 px-3">
-        <div class="item" *ngFor="let package of dummy_packages">
+        <div class="item" *ngFor="let package of packages">
           <div class="card border_lg_blue rounded-4 shadow-sm h-100">
             <img [src]="package.image" alt="Package Image" class="card-img-top rounded-top-4">
             <div class="card-body text-start">

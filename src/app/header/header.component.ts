@@ -57,7 +57,7 @@ export class HeaderComponent {
 
   infoItems = [
     {
-      icon: 'assets/icons/ambulance_bulb.svg',
+      icon: 'assets/icons/siron_icon.gif',
       title: '24/7 Emergency',
     },
     {

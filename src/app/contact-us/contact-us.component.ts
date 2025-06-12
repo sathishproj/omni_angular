@@ -16,6 +16,7 @@ nearestBranch: any = {}; // Set this as needed
 states: string[] = [];
 locations: any[] = [];
 selectedState: string = '';
+filteredBranches:any[] = [];
 // selectedLocation: any = null;
 
   kothapet = false;
@@ -86,9 +87,17 @@ selectedState: string = '';
 constructor(private sanitizer: DomSanitizer) {}
 
 ngOnInit() {
+ this.filteredBranches = [...this.BRANCH_LOCATIONS]; // show all by default
+  this.locations = [];
   this.states = [...new Set(this.BRANCH_LOCATIONS.map((branch: any) => this.getStateFromAddress(branch.address)))] as string[];
+this.onNearestBranch()
+  
+}
 
-  if (navigator.geolocation) {
+onNearestBranch(){
+  console.log('nerast');
+  
+if (navigator.geolocation) {
     navigator.geolocation.getCurrentPosition(position => {
       this.userLat = position.coords.latitude;
       this.userLng = position.coords.longitude;
@@ -170,23 +179,63 @@ getStateFromAddress(address: string): string {
   return stateName;
 }
 
+// onStateChange(event: Event) {
+//   const selectElement = event.target as HTMLSelectElement;
+//   this.selectedState = selectElement.value;
+//   console.log(this.selectedState,'this.selectedState');
+  
+//   this.locations = this.BRANCH_LOCATIONS.filter(
+//     (branch:any) => this.getStateFromAddress(branch.address) === this.selectedState
+//   );
+// }
+
+// onLocationChange(event: Event) {
+//   const selectElement = event.target as HTMLSelectElement;
+//   const locationKey = selectElement.value;
+//   this.nearestBranch = this.BRANCH_LOCATIONS.find((loc:any) => loc.key === locationKey);
+//   const index = this.BRANCH_LOCATIONS.findIndex((b: any) => b.key === this.nearestBranch.key);
+//   if (index > -1) {
+//     const selected = this.BRANCH_LOCATIONS[index];
+//     const rest = this.BRANCH_LOCATIONS.filter((b: any) => b.key !== this.nearestBranch.key);
+//     this.BRANCH_LOCATIONS = [selected, ...rest]; 
+//   }
+// }
+
 onStateChange(event: Event) {
   const selectElement = event.target as HTMLSelectElement;
   this.selectedState = selectElement.value;
+  if (this.selectedState === '') {
+    this.filteredBranches = [...this.BRANCH_LOCATIONS];
+    this.onNearestBranch()
+    return;
+  }
+
+  // Filter locations based on selected state
   this.locations = this.BRANCH_LOCATIONS.filter(
-    (branch:any) => this.getStateFromAddress(branch.address) === this.selectedState
+    (branch: any) => this.getStateFromAddress(branch.address) === this.selectedState
   );
+
+  
 }
 
 onLocationChange(event: Event) {
   const selectElement = event.target as HTMLSelectElement;
   const locationKey = selectElement.value;
-  this.nearestBranch = this.BRANCH_LOCATIONS.find((loc:any) => loc.key === locationKey);
-  const index = this.BRANCH_LOCATIONS.findIndex((b: any) => b.key === this.nearestBranch.key);
-  if (index > -1) {
-    const selected = this.BRANCH_LOCATIONS[index];
-    const rest = this.BRANCH_LOCATIONS.filter((b: any) => b.key !== this.nearestBranch.key);
-    this.BRANCH_LOCATIONS = [selected, ...rest]; 
+
+  if (locationKey === '') {
+    this.filteredBranches = [...this.BRANCH_LOCATIONS];
+    this.onNearestBranch()
+    return;
+  } else{
+    this.nearestBranch = this.BRANCH_LOCATIONS.find((loc: any) => loc.key === locationKey);
+    if (this.nearestBranch) {
+      const index = this.BRANCH_LOCATIONS.findIndex((b: any) => b.key === this.nearestBranch.key);
+      const selected = this.BRANCH_LOCATIONS[index];
+      const rest = this.BRANCH_LOCATIONS.filter((b: any) => b.key !== this.nearestBranch.key);
+      this.filteredBranches = [selected];
+    }
   }
+
 }
+
 }
