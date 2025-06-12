@@ -13,11 +13,11 @@ export class FixedpackagesService {
 
   constructor(private http: HttpClient) { }
   updateHealthpackages(data: any) {
-    return this.http.post(`${this.BASE_URL}/updatehealthpackages`, data);
+    return this.http.post(`${this.BASE_URL}/updatefixedsuricalpackages`, data);
   }
 
   getAllHealthPackagesDetails() {
-    return this.http.get(`${this.BASE_URL}/gethealthpackages`);
+    return this.http.get(`${this.BASE_URL}/getfixedsurgicalpackages`);
   }
 
 
