@@ -2,6 +2,7 @@ import { ChangeDetectorRef, Component, Renderer2, AfterViewInit } from '@angular
 import { FormBuilder, FormGroup } from '@angular/forms';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { ActivatedRoute } from '@angular/router';
+import { FixedpackagesService } from '../fixedpackages.service';
 declare var $: any;
 
 @Component({
@@ -11,11 +12,22 @@ declare var $: any;
 })
 export class FixedSurgeryDetailsComponent implements AfterViewInit {
   selected_map_location = "";
+  carouselVisible: boolean = true;
+  surgeryPackages: any[] = [];
   mapUrl: SafeResourceUrl | null = null;
   appointmentForm!: FormGroup;
   modalInstance: any;
-  surgeryPackages = Array(6).fill(0); // Replace with actual data if needed
   carouselInitialized = false;
+  surgicalPackages: { [key: string]: any[] } = {};
+  selectedPackage: any;
+  packageIncludesCol1: string[] = [];
+  packageIncludesCol2: string[] = [];
+
+  items = [
+  { id: 1, name: 'Item 1' },
+  { id: 2, name: 'Item 2' },
+  { id: 3, name: 'Item 3' }
+];
 
 
   BRANCH_LOCATIONS: any = [
@@ -131,7 +143,8 @@ export class FixedSurgeryDetailsComponent implements AfterViewInit {
     private activated_routes: ActivatedRoute,
     private fb: FormBuilder,
     private sanitizer: DomSanitizer,
-    private cdr: ChangeDetectorRef
+    private cdr: ChangeDetectorRef,
+    private fixedPackagesService: FixedpackagesService
   ) {
   }
 
@@ -144,6 +157,7 @@ export class FixedSurgeryDetailsComponent implements AfterViewInit {
         this.mapUrl = this.sanitizer.bypassSecurityTrustResourceUrl(url);
       });
     }
+  setTimeout(() => this.getSurgicalData(), 100);
   }
 
   ngAfterViewInit(): void {
@@ -162,6 +176,11 @@ export class FixedSurgeryDetailsComponent implements AfterViewInit {
   }
 
 
+swapItems(index1: number, index2: number) {
+  const temp = this.items[index1];
+  this.items[index1] = this.items[index2];
+  this.items[index2] = temp;
+}
 
   surgicalSlide() {
     if ($('.owl-carousel').length) {
@@ -186,17 +205,86 @@ export class FixedSurgeryDetailsComponent implements AfterViewInit {
   }
 
 
-  activatedRoutesData() {
-    this.activated_routes.queryParams.subscribe(params => {
-      const loc = (params['location'] || '').toLowerCase();
-      this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
+activatedRoutesData() {
+  this.activated_routes.queryParams.subscribe(params => {
+    const loc = (params['location'] || '').toLowerCase();
+    this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
+    console.log(this.selected_map_location,'selected_map_location...');
+    
+    const selectedPackageStr = params['selected_package'];
+    if (selectedPackageStr) {
+      try {
+        this.selectedPackage = JSON.parse(selectedPackageStr);
+        this.splitPackageIncludes(this.selectedPackage);
+      } catch (err) {
+        console.error('Invalid JSON in selected_package', err);
+      }
+    }
+  });
+}
+splitPackageIncludes(pkg: any) {
+  const includes = pkg?.package_includes || [];
+  const mid = Math.ceil(includes.length / 2);
+  this.packageIncludesCol1 = includes.slice(0, mid);
+  this.packageIncludesCol2 = includes.slice(mid);
+}
 
-      // this.selectedPackageId = Number(params['selected_Id']);
-      // if (this.selectedPackageId) {
-      //   this.selectedPackage = this.packages.find(pkg => pkg.id === this.selectedPackageId);
-      // }
-    });
+getSurgicalData() {
+  this.fixedPackagesService.getAllHealthPackagesDetails().subscribe(
+    (res: any) => {
+      if (res?.data?.length) {
+        const loc = this.selected_map_location;
+        const allData = res.data[0];
+
+        let allPackages: any[] = [];
+
+        if (loc && allData[loc.charAt(0).toUpperCase() + loc.slice(1)]) {
+          // ✅ Use data for specific location
+          allPackages = allData[loc.charAt(0).toUpperCase() + loc.slice(1)];
+        } else {
+          // ✅ Merge all locations if no valid location is given
+          Object.keys(allData).forEach(branch => {
+            if (Array.isArray(allData[branch])) {
+              allPackages = allPackages.concat(allData[branch]);
+            }
+          });
+        }
+
+        // ✅ Filter out selectedPackage from slides
+        this.surgeryPackages = allPackages.filter((pkg: { package_name: any }) =>
+          !this.selectedPackage || pkg.package_name !== this.selectedPackage.package_name
+        );
+
+        // 🧼 Refresh carousel after DOM update
+        this.carouselVisible = false;
+        this.cdr.detectChanges();
+
+        setTimeout(() => {
+          this.carouselVisible = true;
+          this.cdr.detectChanges();
+
+          setTimeout(() => {
+            this.destroyOwlCarousel();
+            this.surgicalSlide();
+          }, 100);
+        }, 50);
+      }
+    },
+    error => {
+      console.error('Failed to fetch packages:', error);
+    }
+  );
+}
+
+  
+  destroyOwlCarousel() {
+    const $carousel = $('.owl-carousel');
+    if ($carousel && $carousel.data('owl.carousel')) {
+      $carousel.trigger('destroy.owl.carousel');
+      $carousel.html($carousel.find('.owl-stage-outer').html());
+    }
   }
+
   submitForm() {
     if (this.appointmentForm.valid) {
       alert('Appointment Booked Successfully!');
@@ -229,4 +317,39 @@ export class FixedSurgeryDetailsComponent implements AfterViewInit {
       }, 100);
     }
   }
+
+onPackageCardClick(pkg: any) {
+  const prevSelected = this.selectedPackage;
+
+  // Update selected package
+  this.selectedPackage = pkg;
+  this.splitPackageIncludes(pkg);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  // Swap carousel packages
+  this.surgeryPackages = this.surgeryPackages.filter(p => p.package_name !== pkg.package_name);
+  if (prevSelected) {
+    this.surgeryPackages.push(prevSelected);
+  }
+
+  // Hide carousel to force complete rebuild
+  this.carouselVisible = false;
+
+  // Allow Angular to unmount the DOM
+  setTimeout(() => {
+    this.cdr.detectChanges(); // force unmount
+
+    // Show carousel again
+    this.carouselVisible = true;
+
+    // Wait for DOM to rebuild
+    this.cdr.detectChanges();
+    setTimeout(() => {
+      this.destroyOwlCarousel();
+      this.surgicalSlide();
+    }, 100); // enough delay for DOM
+  }, 50);
+}
+
+
+
 }

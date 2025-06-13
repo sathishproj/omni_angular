@@ -2,6 +2,7 @@ import { HttpClient } from '@angular/common/http';
 import { ChangeDetectorRef, Component, Renderer2 } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
 import { Router } from '@angular/router';
+import { FixedpackagesService } from '../fixedpackages.service';
 
 @Component({
   selector: 'app-fixed-surgical-packages',
@@ -14,41 +15,64 @@ export class FixedSurgicalPackagesComponent {
   surgicalPackages: { [key: string]: any[] } = {};
   packages: any[] = [];
 
-  constructor(private http: HttpClient, private sanitizer: DomSanitizer,private router: Router, private renderer: Renderer2, private cdr: ChangeDetectorRef) {
+  constructor(
+    private http: HttpClient,
+    private sanitizer: DomSanitizer,
+    private router: Router,
+    private renderer: Renderer2,
+    private cdr: ChangeDetectorRef,
+    private fixedPackagesService: FixedpackagesService
+  ) { }
 
+  ngOnInit(): void {
+    this.getFixedSurgicalJsonData();
   }
 
-ngOnInit(): void {
-  this.getFixedSurgicalJsonData();
-}
-
-getFixedSurgicalJsonData(){
-  this.http.get('assets/json_data_files/fixed_surgical_packages.json').subscribe((res: any) => {
-    console.log(res,'res...');
-    this.surgicalPackages = res;
-    this.updatePackages();
-  });
-}
-updatePackages(): void {
-  if (this.selected === 'All Packages') {
-    this.packages = Object.values(this.surgicalPackages).flat();
-    console.log(this.packages,'packages..');
-    
-  } else {
-    this.packages = this.surgicalPackages[this.selected] || [];
+  getFixedSurgicalJsonData() {
+    this.fixedPackagesService.getAllHealthPackagesDetails().subscribe(
+      (res: any) => {
+        console.log(res, 'API response...');
+        // ✅ Extract the first object inside `data` array
+        if (res && res.data && Array.isArray(res.data) && res.data.length > 0) {
+          this.surgicalPackages = res.data[0];
+          this.updatePackages(); // show all packages on load
+        } else {
+          console.error('Unexpected API structure:', res);
+        }
+      },
+      (error) => {
+        console.error('Failed to fetch packages:', error);
+      }
+    );
   }
-}
+
+
+  updatePackages(): void {
+    if (this.selected === 'All Packages') {
+      this.packages = Object.keys(this.surgicalPackages)
+        .filter(key => key !== '_id' && key !== 'package_includes' && key !== 'faqs')
+        .map(key => this.surgicalPackages[key])
+        .flat();
+    } else {
+      this.packages = this.surgicalPackages[this.selected] || [];
+    }
+
+    console.log(this.packages, 'Final packages after filtering');
+  }
+
   selectLocation(location: string) {
-    this.selected = location
-    this.updatePackages();    
+    this.selected = location;
+    this.updatePackages();
   }
-  
-  viewPackageDetails(){
+
+  viewPackageDetails(obj: any) {
+    console.log(obj, 'view obj..');
     this.router.navigate(['/fixed-surgery-details'], {
       queryParams: {
-        location:this.selected
+        location: this.selected,
+        selected_package: JSON.stringify(obj) // ✅ Serialize object
       }
     });
-    // fixed-surgery-details
   }
+
 }
