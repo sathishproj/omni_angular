@@ -4,6 +4,17 @@ import { ActivatedRoute } from '@angular/router';
 import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 declare var $: any;
+interface HealthPackage {
+  _id: string;
+  package_title: string;
+  oldPrice: number;
+  newPrice: number;
+  description: string;
+  image: string;
+  location: string;
+  package_details: string[];
+  discount:number
+}
 
 @Component({
   selector: 'app-package-details',
@@ -17,33 +28,10 @@ export class PackageDetailsComponent {
   modalInstance: any;
   nearestBranch: any = {};
   selectedPackageId: any;
-  selectedPackage: any;
   mapUrl: SafeResourceUrl | null = null;
-
-  // packageDetails = [
-  //   { id: 1, name: "Complete blood picture with ESR" },
-  //   { id: 2, name: "Blood grouping & RH typing" },
-  //   { id: 3, name: "Fasting blood sugar (FBS)" },
-  //   { id: 4, name: "Post lunch blood sugar (PLBS)" },
-  //   { id: 5, name: "Serum urea, Serum creatinine" },
-  //   { id: 6, name: "Serum calcium, Serum uric acid" },
-  //   { id: 7, name: "Lipid profile, Liver function test (LFT)" },
-  //   { id: 8, name: "Thyroid Stimulating hormone (TSH)" },
-  //   { id: 9, name: "Prostate specific antigen (PSA) for male" },
-  //   { id: 10, name: "HBSAG, HIV, HCV, Pap smear (for female)" },
-  //   { id: 11, name: "X-ray chest" },
-  //   { id: 12, name: "Ultrasound scan whole abdomen" },
-  //   { id: 13, name: "CT scan brain (plain)" },
-  //   { id: 14, name: "Complete urine examination (CUE)" },
-  //   { id: 15, name: "Stool routine analysis" },
-  //   { id: 16, name: "ECG" },
-  //   { id: 17, name: "2D ECHO" },
-  //   { id: 18, name: "Treadmill test (Stress test)" },
-  //   { id: 19, name: "Pulmonary function test (PFT)" },
-  //   { id: 20, name: "Clinical examination" },
-  //   { id: 21, name: "Consultation by Gen.Physician" },
-  //   { id: 22, name: "Dietician consultation" }
-  // ];
+  selectedPackage: HealthPackage | null = null;
+  carouselPackages: HealthPackage[] = [];
+  allPackages: HealthPackage[] = [];
   BRANCH_LOCATIONS: any = [
     {
       key: 'kukatpally',
@@ -100,58 +88,6 @@ export class PackageDetailsComponent {
       img: "giggles_vizag_location.svg"
     }
   ]
-
-  dummy_packages = [
-    {
-      image: 'assets/health_checkup/health_checkup_package_dummy_assets.png',
-      title: 'Whole Body Check-Up',
-      originalPrice: '₹7666/-',
-      discountedPrice: '₹1999/-',
-      discount: '60%'
-    },
-    {
-      image: 'assets/health_checkup/health_checkup_package_dummy_assets.png',
-      title: 'Whole Body Check-Up',
-      originalPrice: '₹7666/-',
-      discountedPrice: '₹1999/-',
-      discount: '60%'
-    },
-    {
-      image: 'assets/health_checkup/health_checkup_package_dummy_assets.png',
-      title: 'Whole Body Check-Up',
-      originalPrice: '₹7666/-',
-      discountedPrice: '₹1999/-',
-      discount: '60%'
-    },
-    {
-      image: 'assets/health_checkup/health_checkup_package_dummy_assets.png',
-      title: 'Whole Body Check-Up',
-      originalPrice: '₹7666/-',
-      discountedPrice: '₹1999/-',
-      discount: '60%'
-    },
-    {
-      image: 'assets/health_checkup/health_checkup_package_dummy_assets.png',
-      title: 'Whole Body Check-Up',
-      originalPrice: '₹7666/-',
-      discountedPrice: '₹1999/-',
-      discount: '60%'
-    },
-    {
-      image: 'assets/health_checkup/health_checkup_package_dummy_assets.png',
-      title: 'Whole Body Check-Up',
-      originalPrice: '₹7666/-',
-      discountedPrice: '₹1999/-',
-      discount: '60%'
-    },
-    {
-      image: 'assets/health_checkup/health_checkup_package_dummy_assets.png',
-      title: 'Whole Body Check-Up',
-      originalPrice: '₹7666/-',
-      discountedPrice: '₹1999/-',
-      discount: '60%'
-    }
-  ];
   constructor(
     private renderer: Renderer2,
     private health_packages: HealthPackageService,
@@ -167,10 +103,10 @@ export class PackageDetailsComponent {
     this.getPackageDetails()
     this.healthPackageSlides();
     this.activatedRoutesData();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition(position => {
-        const nearestBranch = this.BRANCH_LOCATIONS[0]; // Assuming it's an object
-        // this.selected_map_location = nearestBranch.name.toLowerCase(); // ✅ extract name string
+        const nearestBranch = this.BRANCH_LOCATIONS[0];
         const url = `https://maps.google.com/maps?q=${nearestBranch.lat},${nearestBranch.lng}&z=15&output=embed`;
         this.mapUrl = this.sanitizer.bypassSecurityTrustResourceUrl(url);
       });
@@ -180,39 +116,20 @@ export class PackageDetailsComponent {
   ngOnDestroy() {
     this.renderer.setStyle(document.body, 'background-color', 'rgb(234, 232, 232)');
   }
+
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
       const raw = params['selected_obj'];
+      this.selected_map_location = params['selected_loc'] || null;
       try {
         const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
-        this.packages = Array.isArray(parsed) ? parsed : [parsed];
+        this.selectedPackage = parsed;
       } catch (e) {
         console.error('Failed to parse selected_obj', e);
-        this.packages = [];
+        this.selectedPackage = null;
       }
-
-      // const loc = (params['selected_loc'] || '').toLowerCase();
-      // this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
-      // this.selectedPackageId = Number(params['selected_Id']);
-      // if (this.selectedPackageId) {
-      //   this.selectedPackage = this.packages.find(pkg => pkg.id === this.selectedPackageId);
-      //   console.log(this.selectedPackage,'selectedPackage...//');
-      // }
-
-      // // Parse selected_obj if available
-      // if (params['selected_obj']) {
-      //   try {
-      //     const selectedObj = JSON.parse(params['selected_obj']);
-      //     console.log(selectedObj, 'Parsed selected_obj');
-      //     this.selectedPackage = selectedObj;  // or handle however you need
-      //   } catch (e) {
-      //     console.error('Failed to parse selected_obj', e);
-      //   }
-      // }
     });
   }
-
-
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -241,16 +158,46 @@ export class PackageDetailsComponent {
 
 
   getPackageDetails() {
-    this.health_packages.getAllHealthPackagesDetails().subscribe((data: any) => {
-      console.log(data, 'data...');
-      this.packages = data;
-      console.log(this.packages, 'packagesyyy');
+    this.health_packages.getAllHealthPackagesDetails().subscribe((res: any) => {
+      const data = res?.data || [];
+      this.allPackages = data;
+      const selected = this.selectedPackage;
+      this.carouselPackages = selected
+        ? this.allPackages.filter(pkg => pkg.package_title !== selected.package_title)
+        : data;
+      this.cdr.detectChanges();
+      setTimeout(() => this.healthPackageSlides(), 100);
     });
   }
 
-  selectPackage(): any {
-    return this.packages.find(pkg => pkg.id === this.selectedPackageId);
+
+  destroyOwlCarousel() {
+    const $carousel = $('.owl-carousel');
+    if ($carousel && $carousel.data('owl.carousel')) {
+      $carousel.trigger('destroy.owl.carousel');
+      $carousel.find('.owl-stage-outer').children().unwrap();
+      $carousel.removeClass("owl-center owl-loaded owl-text-select-on");
+    }
   }
+
+
+  onPackageCardClick(pkg: any) {
+    const prevSelected = this.selectedPackage;
+    this.selectedPackage = pkg;
+    this.allPackages = this.allPackages.filter(p => p._id !== pkg._id);
+    if (prevSelected) {
+      this.allPackages.push(prevSelected);
+    }
+    this.destroyOwlCarousel();
+
+    // Delay a bit for DOM to update, then get new data and reinit carousel
+    setTimeout(() => {
+      this.getPackageDetails();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 100);
+  }
+
+
 
   valiDations() {
     this.appointmentForm = this.fb.group({

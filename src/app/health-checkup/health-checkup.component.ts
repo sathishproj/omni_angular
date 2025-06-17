@@ -24,7 +24,6 @@ export class HealthCheckupComponent {
   }
   ngOnInit() {
     this.getHealthPackageDetails();
-    // this.getDoctorsDetails();
     this.renderer.setStyle(document.body, 'background-color', 'white');
   }
 
@@ -50,11 +49,6 @@ export class HealthCheckupComponent {
   }
 
 
-
-  // getDoctorsDetails(){
-  //   this.http.get<any>('assets/json_data_files/depertment_details.json').subscribe(res => {
-  //   })
-  // }
   ngOnDestroy() {
     this.renderer.setStyle(document.body, 'background-color', 'rgb(234, 232, 232)');
   }
