@@ -63,33 +63,37 @@ export class CareersComponent {
     }
   }
 
-  onFileChange(event: any) {
-    if (event.target.files.length > 0) {
-      this.selectedFile = event.target.files[0];
-    }
-  }
-
   onSubmit() {
-    if (this.applyForm.valid) {
-      const formData = new FormData();
-      formData.append('firstName', this.applyForm.get('firstName')?.value);
-      formData.append('lastName', this.applyForm.get('lastName')?.value);
-      formData.append('phone', this.applyForm.get('phone')?.value);
-      formData.append('email', this.applyForm.get('email')?.value);
-      formData.append('position', this.applyForm.get('position')?.value);
-      if (this.selectedFile) {
-        formData.append('resume', this.selectedFile, this.selectedFile.name);
-      }
+  if (this.applyForm.valid) {
+    const formData = new FormData();
+    formData.append('firstName', this.applyForm.get('firstName')?.value);
+    formData.append('lastName', this.applyForm.get('lastName')?.value);
+    formData.append('phone', this.applyForm.get('phone')?.value);
+    formData.append('email', this.applyForm.get('email')?.value);
+    formData.append('position', this.applyForm.get('position')?.value);
 
-      this.http.post('http://localhost:3000/send-email', formData).subscribe(
-        res => alert('Email sent successfully!'),
-        err => alert('Failed to send email.')
-      );
-      // Add submission logic here (e.g., HTTP POST to backend)
-      alert('Form submitted successfully!');
-      this.applyForm.reset();
-    } else {
-      this.applyForm.markAllAsTouched();
+    // Attach file
+    if (this.selectedFile) {
+      formData.append('resume', this.selectedFile, this.selectedFile.name);
     }
+
+    // Send FormData in the request
+    this.http.post('http://localhost:3000/send-email', formData).subscribe(
+      res => alert('Email sent successfully!'),
+      err => alert('Failed to send email.')
+    );
+
+    this.applyForm.reset();
+  } else {
+    this.applyForm.markAllAsTouched();
   }
+}
+
+// Capture file selection event
+onFileChange(event: any) {
+  if (event.target.files.length > 0) {
+    this.selectedFile = event.target.files[0];  // Store selected file
+  }
+}
+
 }
