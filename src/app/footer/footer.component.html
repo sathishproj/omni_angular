@@ -1,5 +1,5 @@
 <section>
-  <div class="footer-top py-3 px-2 px-md-5 text-white mb-1">
+  <div class="footer-top py-3 px-2 px-md-5 text-white">
     <div class="container">
       <div class="row align-items-center g-2">
         <div class="col-12 col-md-auto mb-2 mb-md-0">
@@ -23,88 +23,71 @@
 </section>
 
 <footer class="footer_bg pt-4">
-    <section class="container">
-        <div class="row d-flex align-items-center text-center text-md-start">
-            <div class="col-md-3 d-flex flex-column align-items-center align-items-md-start me-md-3 p-0 mb-4 mb-md-0">
-              <img src="assets/images/omni_footer_white_logo.svg" alt="Footer Logo" class="img-fluid mb-2">
-              <div class="d-flex gap-2 justify-content-center ms-lg-4">
-                <div class="d-flex gap-2 text_center">
-                    <img ocial_media
-                      [src]="hoveredIcon === 'fb' ? 'assets/images/social_media/facebook.svg':'assets/icons/fac_white.svg' " 
-                      alt="Facebook"
-                      (mouseenter)="hoveredIcon = 'fb'" 
-                      (mouseleave)="hoveredIcon = ''"
-                      class="img-fluid" style="width: 30px; height: 30px;"
-                    >
-                    
-                    <img 
-                      [src]="hoveredIcon === 'tw' ? 'assets/images/social_media/cross_icon.svg':'assets/icons/twite_white.svg' " 
-                      alt="Twitter"
-                      (mouseenter)="hoveredIcon = 'tw'" 
-                      (mouseleave)="hoveredIcon = ''"
-                      class="img-fluid" style="width: 30px; height: 30px;"
-                    >
-                  
-                    <img 
-                      [src]="hoveredIcon === 'ig' ? 'assets/images/social_media/instagram.svg':'assets/icons/inst_white.svg' " 
-                      alt="Instagram"
-                      (mouseenter)="hoveredIcon = 'ig'" 
-                      (mouseleave)="hoveredIcon = ''"
-                      class="img-fluid" style="width: 30px; height: 30px;"
-                    >
-                  
-                    <img 
-                      [src]="hoveredIcon === 'yt' ? 'assets/images/social_media/youtube.svg':'assets/icons/you_white.svg' " 
-                      alt="YouTube"
-                      (mouseenter)="hoveredIcon = 'yt'" 
-                      (mouseleave)="hoveredIcon = ''"
-                      class="img-fluid" style="width: 30px; height: 30px;"
-                    >
-                  
-                    <img 
-                      [src]="hoveredIcon === 'ln' ? 'assets/images/social_media/linkedin.svg':'assets/icons/link_white.svg' " 
-                      alt="LinkedIn"
-                      (mouseenter)="hoveredIcon = 'ln'" 
-                      (mouseleave)="hoveredIcon = ''"
-                      class="img-fluid" style="width: 30px; height: 30px;"
-                    >
-                  </div>
-              </div>
-            </div>
-          
-            <div class="col-md-5 d-flex flex-column align-items-center align-items-md-start mb-4 mb-md-0">
-              <ul class="list-unstyled mb-0 mt-3 text-start">
-                <h6 class="text_prm fw-bold mb-2">OUR HOSPITALS</h6>
-                <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kukatpally</a></li>
-                <li class="mb-1 ms-3">• <a href="#" class="text-white">UDAI OMNI Hospitals, Chapel Road</a></li>
-                <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kothapet</a></li>
-                <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Vizag</a></li>
-                <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kurnool</a></li>
-                <li class="mb-1 ms-3">• <a href="#" class="text-white">Giggles by OMNI, Vizag</a></li>
-              </ul>
-            </div>
-          
-            <div class="col-md-3 d-flex flex-column align-items-center align-items-md-start">
-              <ul class="list-unstyled mb-0 p-0 mt-3 text-start">
-                <h6 class="text_prm fw-bold mb-2">PATIENT SERVICES</h6>
-                    <li class="mb-1 ms-2">• <a routerLink="/book-an-appointment" class="text-white ">Request an appointment</a></li>
-                    <li class="mb-1 ms-2">• <a routerLink="/feedback" class="text-white ">Feedback</a></li>
-                    <li class="mb-1 ms-2">• <a routerLink="/news-media" class="text-white ">Media</a></li>
-              </ul>
-            </div>
+  <section class="container">
+    <div class="row d-flex align-items-center text-center text-md-start">
+      <div class="col-md-3 d-flex flex-column align-items-center align-items-md-start me-md-3 p-0 mb-4 mb-md-0">
+        <img src="assets/images/omni_footer_white_logo.svg" alt="Footer Logo" class="img-fluid mb-2">
+        <div class="d-flex gap-2 justify-content-center ms-lg-4">
+          <div class="d-flex gap-2 text_center">
+            <img ocial_media
+              [src]="hoveredIcon === 'fb' ? 'assets/images/social_media/facebook.svg':'assets/icons/fac_white.svg' "
+              alt="Facebook" (mouseenter)="hoveredIcon = 'fb'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
+              style="width: 30px; height: 30px;">
+
+            <img
+              [src]="hoveredIcon === 'tw' ? 'assets/images/social_media/cross_icon.svg':'assets/icons/twite_white.svg' "
+              alt="Twitter" (mouseenter)="hoveredIcon = 'tw'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
+              style="width: 30px; height: 30px;">
+
+            <img
+              [src]="hoveredIcon === 'ig' ? 'assets/images/social_media/instagram.svg':'assets/icons/inst_white.svg' "
+              alt="Instagram" (mouseenter)="hoveredIcon = 'ig'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
+              style="width: 30px; height: 30px;">
+
+            <img [src]="hoveredIcon === 'yt' ? 'assets/images/social_media/youtube.svg':'assets/icons/you_white.svg' "
+              alt="YouTube" (mouseenter)="hoveredIcon = 'yt'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
+              style="width: 30px; height: 30px;">
+
+            <img [src]="hoveredIcon === 'ln' ? 'assets/images/social_media/linkedin.svg':'assets/icons/link_white.svg' "
+              alt="LinkedIn" (mouseenter)="hoveredIcon = 'ln'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
+              style="width: 30px; height: 30px;">
           </div>
-
-    </section>
-      
-    <div class="sec_footer_bg py-2 mt-3">
-        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center">
-            <span>2025 Incor Hospitals Pvt Ltd</span>
-            <span>
-                <a href="#" class="text-black text-decoration-none">Terms of Service</a> |
-                <a href="#" class="text-black text-decoration-none">Privacy Policy</a> |
-                <a href="#" class="text-black text-decoration-none">Disclaimer</a>
-            </span>
         </div>
-    </div>
-</footer>
+      </div>
 
+      <div class="col-md-5 d-flex flex-column align-items-center align-items-md-start mb-4 mb-md-0">
+        <ul class="list-unstyled mb-0 mt-3 text-start">
+          <h6 class="text_prm fw-bold mb-2">OUR HOSPITALS</h6>
+          <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kukatpally</a></li>
+          <li class="mb-1 ms-3">• <a href="#" class="text-white">UDAI OMNI Hospitals, Chapel Road</a></li>
+          <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kothapet</a></li>
+          <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Vizag</a></li>
+          <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kurnool</a></li>
+          <li class="mb-1 ms-3">• <a href="#" class="text-white">Giggles by OMNI, Vizag</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 d-flex flex-column align-items-center align-items-md-start">
+        <ul class="list-unstyled mb-0 p-0 mt-3 text-start">
+          <h6 class="text_prm fw-bold mb-2">PATIENT SERVICES</h6>
+          <li class="mb-1 ms-2">• <a routerLink="/book-an-appointment" class="text-white ">Request an appointment</a>
+          </li>
+          <li class="mb-1 ms-2">• <a routerLink="/feedback" class="text-white ">Feedback</a></li>
+          <li class="mb-1 ms-2">• <a routerLink="/news-media" class="text-white ">Media</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="sec_footer_bg py-2 mt-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center">
+      <span>2025 Incor Hospitals Pvt Ltd</span>
+      <span>
+        <a href="#" class="text-black text-decoration-none">Terms of Service</a> |
+        <a href="#" class="text-black text-decoration-none">Privacy Policy</a> |
+        <a href="#" class="text-black text-decoration-none">Disclaimer</a>
+      </span>
+    </div>
+  </div>
+</footer>
