@@ -5,7 +5,9 @@ import { Injectable } from '@angular/core';
   providedIn: 'root'
 })
 export class UsersService {
-  private BASE_URL = 'http://localhost:3000';
+  // private BASE_URL = 'http://localhost:3000';
+  private BASE_URL = 'https://omniservicebackend.onrender.com/';
+
 
   constructor(private http: HttpClient) { }
   signupUser(data: any) {
@@ -16,10 +18,10 @@ export class UsersService {
     return this.http.get(`${this.BASE_URL}/getusers`);
   }
 
-getUserByEmail(emailId: string) {
-  return this.http.get(`${this.BASE_URL}/getuserbyid`, {
-    params: { emailId }
-  });
-}
+  getUserByEmail(emailId: string) {
+    return this.http.get(`${this.BASE_URL}/getuserbyid`, {
+      params: { emailId }
+    });
+  }
 
 }
