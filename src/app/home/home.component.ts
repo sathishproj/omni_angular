@@ -16,7 +16,7 @@ import { UsersService } from '../users.service';
   styleUrls: ['./home.component.css']
 })
 export class HomeComponent {
-  
+
   @ViewChild('owlCarousel', { static: false }) owlCarousel!: ElementRef;
   @ViewChild('patientowlCarousel', { static: false }) patientowlCarousel!: ElementRef;
   @ViewChild('newsMediaCarousel', { static: false }) newsMediaCarousel!: ElementRef;
@@ -24,10 +24,10 @@ export class HomeComponent {
   @ViewChild('swiperContainer', { static: false }) swiperContainer!: ElementRef;
 
   textHeading = 'Advanced Lung Care';
-textParagraph = 'Comprehensive diagnostics and treatment';
+  textParagraph = 'Comprehensive diagnostics and treatment';
 
-spanizedHeading: string[] = [];
-spanizedParagraph: string[] = [];
+  spanizedHeading: string[] = [];
+  spanizedParagraph: string[] = [];
 
   videoPlayed: boolean = false;
   sanitizedVideoUrl!: SafeResourceUrl;
@@ -99,7 +99,8 @@ spanizedParagraph: string[] = [];
     { id: 2, img: 'assets/technologies/Technologies_Ultrasound.jpg', label: 'Ultra Sound' },
     { id: 3, img: 'assets/technologies/technologies_Cathlab.jpg', label: 'Cathlab' },
     { id: 4, img: 'assets/technologies/Technologies_Dialysis.jpg', label: 'Dialysis' },
-    { id: 5, img: 'assets/technologies/Technologies_Incubater.jpg', label: 'Incubater' }
+    { id: 5, img: 'assets/technologies/Technologies_Incubater.jpg', label: 'Incubater' },
+    { id: 6, img: 'assets/technologies/ot.jpg', label: 'OT' }
   ];
 
   userTestimonials = [
@@ -279,8 +280,8 @@ spanizedParagraph: string[] = [];
   }
 
   ngOnInit(): void {
-     this.spanizedHeading = this.textHeading.split('');
-  this.spanizedParagraph = this.textParagraph.split('');
+    this.spanizedHeading = this.textHeading.split('');
+    this.spanizedParagraph = this.textParagraph.split('');
     this.onBackendIntigration()
     this.onUserDetails()
     this.getUsers();
