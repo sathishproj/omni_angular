@@ -15,44 +15,46 @@ export class HeaderComponent {
   activeTab = 'home';
 
   navItems = [
-    { key: 'home', label: '',  route: '/home' },
-    { key: 'about', label: 'About us', route: '/about-us',
-      children : [
-    { id: 'aboutOmni', label: 'About OMNI Hospitals',img:'',route:'/about-us' },
-    { id: 'ourChairman', label: 'Our Chairman',img:'',route:'/about-us' },
-    { id: 'boardMembers', label: 'Board Members',img:'',route:'/about-us' },
-    { id: 'leadershipTeam', label: 'Leadership Team',img:'',route:'/about-us' },
-  ],
-     },
-    { key: 'doctor', label: 'Find a Doctor',img:'', route:'/our-doctors'},
-    { key: 'specialities', label: 'Our Specialities', route:'/our-specialities' },
-    { label: 'Our Branches', key: 'branches', modalTarget: '#branchesModal',
+    { key: 'home', label: '', route: '/home' },
+    {
+      key: 'about', label: 'About us', route: '/about-us',
       children: [
-    {
-      id: 'Kothapet', label: 'Kothapet',img: 'omni_kothapet.png', route: ''
+        { id: 'aboutOmni', label: 'About OMNI Hospitals', img: '', route: '/about-us' },
+        { id: 'ourChairman', label: 'Our Chairman', img: '', route: '/about-us' },
+        { id: 'boardMembers', label: 'Board Members', img: '', route: '/about-us' },
+        { id: 'leadershipTeam', label: 'Leadership Team', img: '', route: '/about-us' },
+      ],
     },
+    { key: 'doctor', label: 'Find a Doctor', img: '', route: '/our-doctors' },
+    { key: 'specialities', label: 'Our Specialities', route: '/our-specialities' },
     {
-      id: 'Kukatpally', label: 'Kukatpally',img: 'omni_kukatpally.png', route: ''
+      label: 'Our Branches', key: 'branches', modalTarget: '#branchesModal',
+      children: [
+        {
+          id: 'Kothapet', label: 'Kothapet', img: 'omni_kothapet.png', route: ''
+        },
+        {
+          id: 'Kukatpally', label: 'Kukatpally', img: 'omni_kukatpally.png', route: ''
+        },
+        {
+          id: 'UDAI OMNI - Nampally', label: 'UDAI OMNI - Nampally', img: 'udai_omni.png', route: ''
+        },
+        {
+          id: 'Vizag', label: 'Vizag', img: 'omni_vizag.png',
+          route: ''
+        },
+        {
+          id: 'Giggles Vizag', label: 'Giggles Vizag', img: 'giggles_vizag_building.png', route: ''
+        },
+        {
+          id: 'Kurnool', label: 'Kurnool', img: 'kurnool_location.png', route: ''
+        }
+      ]
     },
-    {
-      id: 'UDAI OMNI - Nampally', label: 'UDAI OMNI - Nampally',img: 'udai_omni.png', route: ''
-    },
-    {
-      id: 'Vizag', label: 'Vizag',img: 'omni_vizag.png',
-       route: ''
-    },
-    {
-      id: 'Giggles Vizag', label: 'Giggles Vizag',img: 'giggles_vizag_building.png', route: ''
-    },
-    {
-      id: 'Kurnool', label: 'Kurnool',img: 'kurnool_location.png', route: ''
-    }
-  ]
-     },
-    { key: 'empanelments', label: 'Our Empanelments', route:'/our-empanelment' },
-    { key: 'blogs', label: 'Blogs', route:"/blogs" },
-    { key: 'careers', label: 'Careers', route:"/careers" },
-    { key: 'contact', label: 'Contact us', route:"/contact-us" },
+    { key: 'empanelments', label: 'Our Empanelments', route: '/our-empanelment' },
+    { key: 'blogs', label: 'Blogs', route: "/blogs" },
+    { key: 'careers', label: 'Careers', route: "/careers" },
+    { key: 'contact', label: 'Contact us', route: "/contact-us" },
   ];
 
   infoItems = [
@@ -63,7 +65,7 @@ export class HeaderComponent {
     {
       icon: 'assets/icons/book_an_appointment_nav.svg',
       title: 'Book Appointment',
-      route:'/book-an-appointment'
+      route: '/book-an-appointment'
     },
     {
       icon: 'assets/icons/call_bttn_nav.svg',
@@ -92,45 +94,56 @@ export class HeaderComponent {
       id: 6, location_name: 'Kurnool', img: 'kurnool_location.png'
     }
   ]
-  locationToggle(num:number){
+  locationToggle(num: number) {
 
   }
 
-  constructor(private router: Router, private activated_routes:ActivatedRoute){
+  constructor(private router: Router, private activated_routes: ActivatedRoute) {
 
   }
 
-  ngOnInit(){
-   this.activeTab = 'home';
+  ngOnInit() {
+    this.activeTab = 'home';
   }
-  routeToLocation(location:string, selected_image:string){
+
+  ngAfterViewInit() {
+    const modals = document.querySelectorAll('.modal');
+    modals.forEach((modal) =>
+      modal.addEventListener('hidden.bs.modal', () => {
+        this.activeTab = '';
+      })
+    );
+  }
+
+
+  routeToLocation(location: string, selected_image: string) {
     const modalElement = document.getElementById('branchesModal');
-  const modalInstance = bootstrap.Modal.getInstance(modalElement);
-  if (modalInstance) {
-    modalInstance.hide();
-  }
+    const modalInstance = bootstrap.Modal.getInstance(modalElement);
+    if (modalInstance) {
+      modalInstance.hide();
+    }
 
-  setTimeout(() => {
-    this.router.navigate(['/our-branches'], {
-      queryParams: {
-        selected_location: location,
-        selected_image:selected_image
-      }
-    });
-  }, 300); // optional delay for smoother transition
+    setTimeout(() => {
+      this.router.navigate(['/our-branches'], {
+        queryParams: {
+          selected_location: location,
+          selected_image: selected_image
+        }
+      });
+    }, 300); // optional delay for smoother transition
   }
 
   setActive(tab: string) {
     this.activeTab = tab;
-    console.log(this.activeTab,'this.activeTab');
-    
+    console.log(this.activeTab, 'this.activeTab');
+
   }
 
   isModalRouteActive(modalRoutePrefix: string): boolean {
     return this.router.url.startsWith(modalRoutePrefix);
   }
 
-  goToBookAnAppointment(){
+  goToBookAnAppointment() {
     this.router.navigate(['/book-an-appointment']).then(success => {
       if (success) {
         console.log('Navigation to Book An Appointment successful');
@@ -140,27 +153,27 @@ export class HeaderComponent {
     }).catch(error => console.error('Navigation error:', error));
   }
 
-  onChildClick(key: string, id: string,img:string) {
-  if (key === 'about') {
-      this.router.navigate(['/about-us'], { queryParams: {id: id} });
-    this.setActiveSection(id);
-  } else if(key == 'branches'){
-    this.router.navigate(['/our-branches'], {
-      queryParams: {
-        selected_location: id,
-        selected_image:img,
-      }
-    });
+  onChildClick(key: string, id: string, img: string) {
+    if (key === 'about') {
+      this.router.navigate(['/about-us'], { queryParams: { id: id } });
+      this.setActiveSection(id);
+    } else if (key == 'branches') {
+      this.router.navigate(['/our-branches'], {
+        queryParams: {
+          selected_location: id,
+          selected_image: img,
+        }
+      });
+    }
+    this.hoveredItem = null; // Always close the submenu after click
   }
-  this.hoveredItem = null; // Always close the submenu after click
-}
   setActiveSection(sectionId: string) {
     console.log(sectionId);
     this.activeSection = sectionId;
   }
 
   navigateToAboutSection(sectionId: string) {
-  this.hoveredItem = null;
-  // this.router.navigate(['/about-us'], { queryParams: {sectionId: id} });
-}
+    this.hoveredItem = null;
+    // this.router.navigate(['/about-us'], { queryParams: {sectionId: id} });
+  }
 }
