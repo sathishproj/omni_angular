@@ -1,6 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { ChangeDetectorRef, Component } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
+import { Title, Meta } from '@angular/platform-browser';
 
 @Component({
   selector: 'app-blog-details',
@@ -19,8 +20,10 @@ export class BlogDetailsComponent {
   constructor(
     private activated_routes: ActivatedRoute,
     private cdr: ChangeDetectorRef,
-    private http: HttpClient
-  ) {}
+    private http: HttpClient,
+    private titleService: Title,
+    private metaService: Meta
+  ) { }
 
   ngOnInit(): void {
     this.getBlogsDetails();
@@ -73,6 +76,8 @@ export class BlogDetailsComponent {
       this.selectedCategoryBlogs = [this.mainBlog];
       this.blog_title = this.mainBlog.blog_title;
       this.carouselInitialized = false;
+      this.titleService.setTitle(this.mainBlog.metaTitle);
+      this.metaService.updateTag({ name: 'description', content: this.mainBlog.metaDescription });
     } else {
       this.selectedCategoryBlogs = [];
       this.surgeryPackages = [];
@@ -86,5 +91,7 @@ export class BlogDetailsComponent {
     this.selectedCategoryBlogs = [this.mainBlog];
     this.blog_title = this.mainBlog.blog_title;
     this.carouselInitialized = false;
+    this.titleService.setTitle(this.mainBlog.metaTitle);
+    this.metaService.updateTag({ name: 'description', content: this.mainBlog.metaDescription });
   }
 }

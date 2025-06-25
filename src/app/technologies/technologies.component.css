@@ -28,14 +28,9 @@
     transition: transform 0.3s ease;
   }
   
-  /* .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
-  } */
-  
   .card-img-top {
     object-fit: cover;
-    height: 200px;
+    /* height: 200px; */
     border-top-left-radius: 1rem;
     border-top-right-radius: 1rem;
   }

@@ -71,6 +71,10 @@ export class HeaderComponent {
       icon: 'assets/icons/call_bttn_nav.svg',
       title: '888 0101 000',
     },
+    {
+      icon:'assets/icons/nabh_patient_safety_and_quality_of care_.svg',
+      title:''
+    }
   ];
 
 

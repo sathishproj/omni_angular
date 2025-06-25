@@ -10,11 +10,11 @@
             </h3>
             <div class="row px-1">
               <div class="col-md-4 col-sm-6 mb-4" *ngFor="let tech of technologies">
-                <div class="card h-100 shadow-sm rounded-4" (click)="onClickTechnologies(tech['id'], tech['title']) ">
-                  <img src="assets/images/technologies.svg" class="card-img-top" alt="{{ tech.title }}">
+                <div class="card h-100 shadow-sm rounded-4" (click)="onClickTechnologies(tech) ">
+                  <img [src]="tech['img_main']" class="card-img-top" alt="{{ tech.title }}">
                   <div class="card-body">
                     <h5 class="card-title text-primary">{{ tech.title }}</h5>
-                    <p class="card-text text-muted">{{ tech.description }}</p>
+                    <p class="card-text text-muted">{{ tech.short_desc }}</p>
                     <a class="fw-bold text-dark">Read More »</a>
                   </div>
                 </div>

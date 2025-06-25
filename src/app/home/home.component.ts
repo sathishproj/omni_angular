@@ -72,10 +72,20 @@ export class HomeComponent {
   ]
 
   our_specialities = [
-    { id: 1, dep_name: 'Cardiology', img_blue: 'assets/our_specialities/Cardio_blue.svg', img: "assets/our_specialities/Cardio_gray.svg" }, { id: 2, dep_name: 'ENT', img_blue: 'assets/our_specialities/ENT_blue.svg', img: "assets/our_specialities/ENT.svg" }, { id: 3, dep_name: 'General Medicine', img_blue: 'assets/our_specialities/Internal_medic_blue.svg', img: "assets/our_specialities/general_medicine.svg" }, { id: 4, dep_name: 'General Surgery', img_blue: 'assets/our_specialities/General_Surgery_blue.svg', img: "assets/our_specialities/General_Surgery.svg" }, { id: 5, dep_name: 'Gastroenterology', img_blue: 'assets/our_specialities/Gastro_blue.svg', img: "assets/our_specialities/Gastro.svg" }, { id: 6, dep_name: 'Neurology', img_blue: 'assets/our_specialities/brain_blue.svg', img: "assets/our_specialities/brain.svg" },
+    { id: 1, dep_name: 'Cardiology', img_blue: 'assets/our_specialities/Cardio_blue.svg', img: "assets/our_specialities/Cardio_gray.svg" },
+    { id: 2, dep_name: 'ENT', img_blue: 'assets/our_specialities/ENT_blue.svg', img: "assets/our_specialities/ENT.svg" },
+    { id: 3, dep_name: 'General Medicine', img_blue: 'assets/our_specialities/Internal_medic_blue.svg', img: "assets/our_specialities/general_medicine.svg" },
+    { id: 4, dep_name: 'General Surgery', img_blue: 'assets/our_specialities/General_Surgery_blue.svg', img: "assets/our_specialities/General_Surgery.svg" },
+    { id: 5, dep_name: 'Gastroenterology', img_blue: 'assets/our_specialities/Gastro_blue.svg', img: "assets/our_specialities/Gastro.svg" },
+    { id: 6, dep_name: 'Neurology', img_blue: 'assets/our_specialities/brain_blue.svg', img: "assets/our_specialities/brain.svg" },
     {
       id: 7, dep_name: 'Nephrology', img_blue: 'assets/our_specialities/Nephrology_Urology_blue.svg', img: "assets/our_specialities/Nephrology_Urology.svg"
-    }, { id: 8, dep_name: 'Gynaecology', img_blue: 'assets/our_specialities/Gynaecology_blue.svg', img: "assets/our_specialities/Gynaecology.svg" }, { id: 9, dep_name: 'Paediatrics', img_blue: 'assets/our_specialities/Paediatrics_blue.svg', img: "assets/our_specialities/Paediatrics.svg" }, { id: 10, dep_name: 'Pulmonology', img_blue: 'assets/our_specialities/Pulmonology_blue.svg', img: "assets/our_specialities/Pulmonology.svg" }, { id: 11, dep_name: 'Psychiatry', img_blue: 'assets/our_specialities/Psychiatry_blue.svg', img: "assets/our_specialities/Psychiatry.svg" }, { id: 12, dep_name: 'Orthopaedics', img_blue: 'assets/our_specialities/Orthopedic_blue.svg', img: "assets/our_specialities/Orthopedic.svg" },
+    },
+    { id: 8, dep_name: 'Gynaecology', img_blue: 'assets/our_specialities/Gynaecology_blue.svg', img: "assets/our_specialities/Gynaecology.svg" },
+    { id: 9, dep_name: 'Paediatrics', img_blue: 'assets/our_specialities/Paediatrics_blue.svg', img: "assets/our_specialities/Paediatrics.svg" },
+    { id: 10, dep_name: 'Pulmonology', img_blue: 'assets/our_specialities/Pulmonology_blue.svg', img: "assets/our_specialities/Pulmonology.svg" },
+    { id: 11, dep_name: 'Psychiatry', img_blue: 'assets/our_specialities/Psychiatry_blue.svg', img: "assets/our_specialities/Psychiatry.svg" },
+    { id: 12, dep_name: 'Orthopaedics', img_blue: 'assets/our_specialities/Orthopedic_blue.svg', img: "assets/our_specialities/Orthopedic.svg" },
     {
       id: 13, dep_name: 'Vascular Surgery', img_blue: 'assets/our_specialities/Vascular-Surgery_blue.svg', img: "assets/our_specialities/Vascular_Surgery.svg"
     }
@@ -95,12 +105,12 @@ export class HomeComponent {
     { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
   ];
   technologies = [
-    { id: 1, img: 'assets/technologies/ct_scan_tech.jpg', label: 'CT Scan' },
-    { id: 2, img: 'assets/technologies/Technologies_Ultrasound.jpg', label: 'Ultra Sound' },
-    { id: 3, img: 'assets/technologies/technologies_Cathlab.jpg', label: 'Cathlab' },
-    { id: 4, img: 'assets/technologies/Technologies_Dialysis.jpg', label: 'Dialysis' },
-    { id: 5, img: 'assets/technologies/Technologies_Incubater.jpg', label: 'Incubater' },
-    { id: 6, img: 'assets/technologies/ot.jpg', label: 'OT' }
+    { id: 1, img: 'assets/technologies/ct_scan_tech.jpg', label: 'CT Scan', short_desc: 'At OMNI Hospitals, we use advanced CT scan technology to provide fast, accurate and safe diagnostic imaging...' },
+    { id: 2, img: 'assets/technologies/Technologies_Ultrasound.jpg', label: 'Ultra Sound', short_desc: 'Ultrasound is commonly used to assess the abdomen, pelvis, kidneys, liver, thyroid, and during pregnancy...' },
+    { id: 3, img: 'assets/technologies/technologies_Cathlab.jpg', label: 'Cathlab', short_desc: 'Cath Lab (Cardiac Catheterization Laboratory) is a specialized facility where minimally invasive procedures..' },
+    { id: 4, img: 'assets/technologies/Technologies_Dialysis.jpg', label: 'Dialysis', short_desc: 'At OMNI Hospitals, we offer advanced dialysis care for patients with chronic kidney disease or kidney failure...' },
+    { id: 5, img: 'assets/technologies/Technologies_Incubater.jpg', label: 'Incubator', short_desc: 'At OMNI Hospitals, our neonatal incubators provide a safe, temperature-controlled environment for newborns who need...' },
+    { id: 6, img: 'assets/technologies/ot.jpg', label: 'Modular OT', short_desc: 'At OMNI Hospitals, our Operation Theatres (OTs) are designed with cutting-edge technology to ensure safe, sterile, and efficient..' }
   ];
 
   userTestimonials = [
