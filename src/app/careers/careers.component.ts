@@ -14,9 +14,9 @@ export class CareersComponent {
   selectedFile: File | null = null;
   emil: string = 'doctors@omnihospitals.in';
   careers = [
-    { title: 'Compassionate Culture', image: 'culture_image.png', description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s," },
-    { title: 'Career Growth', image: 'career_growth.png', description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s," },
-    { title: 'Great Teamwork', image: 'great_teamwork.png', description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s," },
+    { title: 'Compassionate Culture', image: 'culture_image.png', description: "We believe great healthcare starts with kindness. Our workplace culture is built on empathy, respect, and a shared commitment to patient well-being creating an environment where every voice is valued." },
+    { title: 'Career Growth', image: 'career_growth.png', description: "Your growth matters to us. With continuous learning opportunities, mentoring, and internal advancement programs, we empower you to shape a fulfilling and long-term career in healthcare." },
+    { title: 'Great Teamwork', image: 'great_teamwork.png', description: "Collaboration is at the heart of everything we do. Our multidisciplinary teams work together seamlessly to deliver the best outcomes supporting one another, learning from each other, and celebrating success together." },
   ];
 
   jobList = [

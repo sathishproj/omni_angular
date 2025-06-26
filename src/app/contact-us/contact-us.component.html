@@ -7,13 +7,10 @@
     <div class="contact-container">
       <h2><span class="blue">Get In Touch</span> <span class="green"> With Us</span></h2>
       <p class="description">
-        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's
-        standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make
-        a
-        type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting,
-        remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing
-        Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions
-        of Lorem Ipsum.
+        We’re here to support you at every step of your healthcare journey. Whether you’re looking to book an
+        appointment, inquire about our medical services, clarify insurance details, or share your feedback, our team is
+        ready to assist you. Feel free to reach out via phone, email, or visit your nearest OMNI Hospitals branch. Your
+        health is our priority, and we’re just a call or message away.
       </p>
 
       <div class="contact-details py-3 my-2">
@@ -51,7 +48,8 @@
                 </div>
               </div>
               <div class="col-12">
-                <label for="feedback" class="form-label d-flex justify-content-start form_label">Type Your Message Here</label>
+                <label for="feedback" class="form-label d-flex justify-content-start form_label">Type Your Message
+                  Here</label>
                 <textarea class="form-control" id="feedback" rows="4" placeholder=""></textarea>
               </div>
               <div class="col-12 text-center">
@@ -61,25 +59,25 @@
           </form>
         </div>
       </div>
-      
+
       <div class="dropdown-wrapper">
         <div class="top-border"></div>
         <div class="dropdowns">
           <select (change)="onStateChange($event)">
             <!-- <option>Select the State</option> -->
-             <option value="">Select the State</option>
+            <option value="">Select the State</option>
             <option *ngFor="let state of states" [value]="state">{{ state }}</option>
           </select>
-      
+
           <select (change)="onLocationChange($event)" [disabled]="!locations.length">
             <!-- <option>Select the Location</option> -->
-              <option value="">Select the Location</option>
+            <option value="">Select the Location</option>
             <option *ngFor="let loc of locations" [value]="loc.key">{{ loc.name }}</option>
           </select>
         </div>
       </div>
-      
-      
+
+
     </div>
 
     <!-- contact.component.html -->
@@ -87,25 +85,23 @@
       <div class="row">
         <div class="col-md-6">
           <!-- Cards -->
-          <div class="card mb-3" *ngFor="let location of filteredBranches" style="border-radius: 10px; border: 2px solid rgba(130, 130, 130, 1);">
+          <div class="card mb-3" *ngFor="let location of filteredBranches"
+            style="border-radius: 10px; border: 2px solid rgba(130, 130, 130, 1);">
             <div class="card-body py-2 px-3">
               <div class="row g-2">
                 <!-- Image Column -->
                 <div class="col-12 col-sm-4 text-center">
-                  <img 
-                    src="assets/locations/{{location['img']}}" 
-                    alt="Location" 
-                    class="img-fluid location-image">
+                  <img src="assets/locations/{{location['img']}}" alt="Location" class="img-fluid location-image">
                 </div>
-        
+
                 <!-- Text + Button Column -->
                 <div class="col-12 col-sm-8">
                   <h6 class="text_blue mb-1 mt-2">{{ location.name }}</h6>
-                  <p class="mb-1 small" style="color: rgba(130, 130, 130, 1); font-weight: 300; font-family: 'roboto';">{{ location.address }}</p>
+                  <p class="mb-1 small" style="color: rgba(130, 130, 130, 1); font-weight: 300; font-family: 'roboto';">
+                    {{ location.address }}</p>
                   <p class="text_blue mb-2 small">{{ location.phone }}</p>
-                  <button 
-                    class="btn btn-sm float-end" 
-                    style="font-size: 12px; padding: 4px 8px; background-color: rgba(0, 143, 213, 1); color: rgba(255, 255, 255, 1);" 
+                  <button class="btn btn-sm float-end"
+                    style="font-size: 12px; padding: 4px 8px; background-color: rgba(0, 143, 213, 1); color: rgba(255, 255, 255, 1);"
                     (click)="selectBranch(location)">
                     View Map
                   </button>
@@ -114,7 +110,7 @@
             </div>
           </div>
         </div>
-        
+
         <div class="col-md-6">
           <h3>Nearest OMNI Hospital:</h3>
           <ng-container *ngIf="nearestBranch['key'] === 'kukatpally'">

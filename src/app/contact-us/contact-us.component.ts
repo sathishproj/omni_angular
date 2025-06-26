@@ -179,28 +179,6 @@ getStateFromAddress(address: string): string {
   return stateName;
 }
 
-// onStateChange(event: Event) {
-//   const selectElement = event.target as HTMLSelectElement;
-//   this.selectedState = selectElement.value;
-//   console.log(this.selectedState,'this.selectedState');
-  
-//   this.locations = this.BRANCH_LOCATIONS.filter(
-//     (branch:any) => this.getStateFromAddress(branch.address) === this.selectedState
-//   );
-// }
-
-// onLocationChange(event: Event) {
-//   const selectElement = event.target as HTMLSelectElement;
-//   const locationKey = selectElement.value;
-//   this.nearestBranch = this.BRANCH_LOCATIONS.find((loc:any) => loc.key === locationKey);
-//   const index = this.BRANCH_LOCATIONS.findIndex((b: any) => b.key === this.nearestBranch.key);
-//   if (index > -1) {
-//     const selected = this.BRANCH_LOCATIONS[index];
-//     const rest = this.BRANCH_LOCATIONS.filter((b: any) => b.key !== this.nearestBranch.key);
-//     this.BRANCH_LOCATIONS = [selected, ...rest]; 
-//   }
-// }
-
 onStateChange(event: Event) {
   const selectElement = event.target as HTMLSelectElement;
   this.selectedState = selectElement.value;
