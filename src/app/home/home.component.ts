@@ -93,8 +93,8 @@ export class HomeComponent {
   selectedIndex: number = 0;
   counters = [
     { id: 1, img: 'why_choose_hospitals.svg', label: 'Hospitals', target: 6, value: 0 },
-    { id: 2, img: 'hospital_beds.svg', label: 'Beds', target: 750, value: 0 },
-    { id: 3, img: 'why_choose_doctors.svg', label: 'Doctors', target: 450, value: 0 },
+    { id: 2, img: 'hospital_beds.svg', label: 'Beds', target: 1200, value: 0 },
+    { id: 3, img: 'why_choose_doctors.svg', label: 'Doctors', target: 200, value: 0 },
     { id: 4, img: 'pharmacy.svg', label: 'Pharmacy', target: 10, value: 0 }
   ];
   newsMedia = [
