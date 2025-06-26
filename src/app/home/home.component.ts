@@ -517,7 +517,7 @@ export class HomeComponent {
 
 
   goToDetails(id: number) {
-    this.router.navigate(['/our-specialities-details'], {
+    this.router.navigate(['/our-specialities'], {
       queryParams: {
         selected_Id: id,
       }
