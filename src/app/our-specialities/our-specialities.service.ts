@@ -7,7 +7,8 @@ import { Observable } from 'rxjs';
 })
 export class OurSpecialitiesService {
 
-   private BASE_URL = 'http://localhost:3000';
+  //  private BASE_URL = 'http://localhost:3000'; 
+   private BASE_URL = 'https://omniservicebackend.onrender.com'; 
   
     constructor(private http: HttpClient) { }
    
