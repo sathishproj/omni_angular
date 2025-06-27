@@ -1,34 +1,42 @@
 <app-header></app-header>
 <header class="container-fluid p-0">
-        <img
-          src="assets/images/second_opinion_banner_image.svg"
-          class=" w-100" alt="Lungs Image" height="">
-      </header>
+    <img src="assets/images/second_opinion_banner_image.svg" class=" w-100" alt="Lungs Image" height="">
+</header>
 <section class="bg-white">
     <div class="container">
         <div class="row pt-5">
             <div class="col-md-8 col-lg-8 col-sm-12 col-xs-12">
                 <div class="head_text">
-                    <h3 class="opinion_head">What is Lorem Ipsum?</h3>
-                    <p class="fw-medium" style="font-size: 15px">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
-                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
-                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum</p>
+                    <h3 class="opinion_head">Why should you consider a second opinion?</h3>
+                    <p class="fw-medium" style="font-size: 15px">Getting a second opinion can make a big difference in
+                        your treatment journey, especially when dealing with a new, complex, or serious diagnosis. It
+                        gives you a chance to confirm your diagnosis, explore alternative treatments, and feel more
+                        confident in the path you choose. At OMNI Hospitals, our free online second opinion service
+                        connects you with senior consultants who review your case thoroughly. This added step can help
+                        avoid unnecessary procedures and ensure you’re on the most effective treatment path. To help us
+                        give you the most accurate advice, please share all relevant medical reports, including test
+                        results, surgery or discharge summaries, current medications, and treatment plans. Our
+                        specialists carefully assess each case with a multidisciplinary approach to provide clarity and
+                        reassurance. This service is exclusively available for online enquiries. Please complete the
+                        form to proceed.</p>
                 </div>
                 <div class="text-center mt-4 counter_bg py-3">
                     <div class="row">
                         <div class="col-md-6 col-12 mb-4" *ngFor="let counter of counters">
-                          <div class="info-box d-flex align-items-center justify-content-center" [ngClass]="counter['id']==1?'par_counter':''">
-                            <div class="icon-circle">
-                              <img src="assets/images/{{counter.img}}" alt="{{ counter.label }}" width="142px" height="142px">
+                            <div class="info-box d-flex align-items-center justify-content-center"
+                                [ngClass]="counter['id']==1?'par_counter':''">
+                                <div class="icon-circle">
+                                    <img src="assets/images/{{counter.img}}" alt="{{ counter.label }}" width="142px"
+                                        height="142px">
+                                </div>
+                                <div class="text-left ms-3">
+                                    <h5 class="counter" [attr.data-target]="counter.target">{{ counter.value }}+</h5>
+                                    <span class="counter-label">{{ counter.label }}</span>
+                                </div>
                             </div>
-                            <div class="text-left ms-3">
-                              <h5 class="counter" [attr.data-target]="counter.target">{{ counter.value }}+</h5>
-                              <span class="counter-label">{{ counter.label }}</span>
-                            </div>
-                          </div>
                         </div>
                     </div>
-                  </div>
+                </div>
             </div>
             <div class="col-md-4 col-lg-4 col-sm-12 col-xs-12 ">
                 <div class="d-flex align-items-center justify-content-center">

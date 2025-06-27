@@ -17,27 +17,4 @@ export class OurEmpanelmentComponent {
     'All Insurance Logos For Website_Medvantage.svg', 'good_health.svg', 'paramount_health.svg', 'raksha_health.svg', 'vidal_health_insurence_logo.svg',
     'vipul_medicorp.svg', 'aditya_birla.svg', 'future_cenerali.svg', 'genins_india_insurance.svg', 'libarty_health_insurance.svg', 'oriental_insurance.svg', 'park_mediclaim.svg', 'phpl_behind.svg', 'relaince_general_insurance.svg', 'univeral_sompo.svg'
   ];
-  // directions = ['left', 'right', 'left', 'left'];
-
-
-  // ngAfterViewInit(): void {
-  //   this.directions.forEach((_, i) => {
-  //     $(`.carousel-row-${i}`).owlCarousel({
-  //       loop: true,
-  //       margin: 10,
-  //       autoplay: true,
-  //       autoplayTimeout: 3000,
-  //       autoplayHoverPause: true,
-  //       dots: false,
-  //       rtl: i % 2 === 1,
-  //       responsive: {
-  //         0: { items: 2 },
-  //         576: { items: 3 },
-  //         768: { items: 4 },
-  //         992: { items: 5 },
-  //         1200: { items: 6 }
-  //       }
-  //     });
-  //   });
-  // }
 }
