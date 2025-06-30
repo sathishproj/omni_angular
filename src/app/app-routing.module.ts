@@ -1,5 +1,5 @@
 import { NgModule } from '@angular/core';
-import { RouterModule, Routes } from '@angular/router';
+import { ExtraOptions, RouterModule, Routes } from '@angular/router';
 import { OurDoctorsComponent } from './our-doctors/our-doctors.component';
 import { HomeComponent } from './home/home.component';
 import { SecondOpinionComponent } from './second-opinion/second-opinion.component';
@@ -54,11 +54,19 @@ const routes: Routes = [
   { path: 'fixed-surgery-details', component: FixedSurgeryDetailsComponent},
   { path: 'our-empanelment', component: OurEmpanelmentComponent},
   { path: 'thank-you', component: ThankYouComponent},
+  { path: 'home', loadChildren: () => import('./pages/home/home.module').then(m => m.HomeModule) },
+  { path: 'our-doctors', loadChildren: () => import('./pages/our-doctors/our-doctors.module').then(m => m.OurDoctorsModule) },
   { path: '**', redirectTo: 'home', pathMatch: 'full' },
 ];
 
+const routerOptions: ExtraOptions = {
+  scrollPositionRestoration: 'enabled',
+  anchorScrolling: 'enabled', 
+  scrollOffset: [0, 0],
+};
+
 @NgModule({
-  imports: [RouterModule.forRoot(routes)],
+  imports: [RouterModule.forRoot(routes, routerOptions)],
   exports: [RouterModule]
 })
 export class AppRoutingModule { }
