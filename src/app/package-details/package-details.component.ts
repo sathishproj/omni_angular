@@ -100,9 +100,9 @@ export class PackageDetailsComponent {
   }
   ngOnInit() {
     this.renderer.setStyle(document.body, 'background-color', 'white');
+    this.activatedRoutesData();
     this.getPackageDetails()
     this.healthPackageSlides();
-    this.activatedRoutesData();
     window.scrollTo({ top: 0, behavior: 'smooth' });
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition(position => {
@@ -119,8 +119,11 @@ export class PackageDetailsComponent {
 
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
+      console.log(params,'params checking..');
       const raw = params['selected_obj'];
       this.selected_map_location = params['selected_loc'] || null;
+      console.log(this.selected_map_location,'selected_map_location checking..');
+      
       try {
         const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
         this.selectedPackage = parsed;

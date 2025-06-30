@@ -43,8 +43,8 @@
 <section class="text-center pt-4" style="background-color: #F1F1F1;">
   <ng-container>
     <div class="row g-3 location_section d-flex justify-content-center gap-5">
-      <div class="col-md-2 col-12 col-sm-12 width_height" data-bs-toggle="modal"
-        data-bs-target="#locationModal" style="cursor: pointer;">
+      <div class="col-md-2 col-12 col-sm-12 width_height" data-bs-toggle="modal" data-bs-target="#locationModal"
+        style="cursor: pointer;">
         <!-- <img class="gray-icon" src="assets/images/location_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/location_blue.svg" alt="">
         <h6 class="mt-3">Our Locations</h6> -->
@@ -52,13 +52,15 @@
       </div>
 
 
-      <div class="col-md-2 col-12 col-sm-12 width_height " data-bs-toggle="modal" data-bs-target="#appointmentModal" style="cursor: pointer;">
+      <div class="col-md-2 col-12 col-sm-12 width_height " data-bs-toggle="modal" data-bs-target="#appointmentModal"
+        style="cursor: pointer;">
         <!-- <img class="gray-icon" src="assets/images/calender_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/calender_blue.svg" alt="">
         <h6 class="mt-3">Book an Appointment</h6> -->
         <img class="img-fluid" src="assets/icons/book_an_appointment_new_home_logo.svg" alt="">
       </div>
-      <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="openSecondOpinion()" style="cursor: pointer;">
+      <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="openSecondOpinion()"
+        style="cursor: pointer;">
         <!-- <img class="gray-icon" src="assets/images/second_opeanion_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/second opeanion_blue.svg" alt="">
         <h6 class="mt-3">Free Second
@@ -71,7 +73,8 @@
         <h6 class="mt-3">Health Checkup</h6> -->
         <img class="img-fluid" src="assets/icons/Images_Health_Checkup.svg" alt="">
       </div>
-      <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="goToFixedSurgical()" style="cursor: pointer;">
+      <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="goToFixedSurgical()"
+        style="cursor: pointer;">
         <!-- <img class="gray-icon" src="assets/images/doctor_gray.svg" alt="">
         <img class="blue-icon" src="assets/images/doctor_blue.svg" alt="">
         <h6 class="mt-3">Fixed Surgical Packages</h6> -->
@@ -243,12 +246,10 @@
       <div class="col-md-8">
         <h4 class="choose_txt fw-bold mt-5">WHY CHOOSE OMNI HOSPITALS?</h4>
         <p class="text-justify">
-          OMNI hospitals was established with an intention of being a comprehensive & cost-effective chain of hospitals
-          that provides super-specialty services with warmth and care. Omni hospitals is owned by the healthcare
-          division of Incor
-          group.
+          OMNI Hospitals is committed to delivering exceptional healthcare that combines advanced medical expertise with
+          compassionate care. With a strong presence across multiple locations,
           <span *ngIf="showMore">
-            It aims to provide high-quality treatment with cutting-edge technology and experienced doctors.
+           we offer a wide range of super-specialty services designed to meet the evolving needs of patients and their families.
           </span>
           <button (click)="toggleReadMore()" class="btn btn-link choose_txt fw-bold p-0">
             {{ showMore ? 'Read Less <<' : 'Read More >>' }} </button>

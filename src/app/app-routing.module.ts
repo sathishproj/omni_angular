@@ -54,8 +54,6 @@ const routes: Routes = [
   { path: 'fixed-surgery-details', component: FixedSurgeryDetailsComponent},
   { path: 'our-empanelment', component: OurEmpanelmentComponent},
   { path: 'thank-you', component: ThankYouComponent},
-  { path: 'home', loadChildren: () => import('./pages/home/home.module').then(m => m.HomeModule) },
-  { path: 'our-doctors', loadChildren: () => import('./pages/our-doctors/our-doctors.module').then(m => m.OurDoctorsModule) },
   { path: '**', redirectTo: 'home', pathMatch: 'full' },
 ];
 
