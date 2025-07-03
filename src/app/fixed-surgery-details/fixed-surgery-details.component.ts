@@ -224,7 +224,7 @@ export class FixedSurgeryDetailsComponent implements AfterViewInit {
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
       const loc = (params['location'] || '').toLowerCase();
-      this.selected_map_location = loc === 'nampally' ? 'udai' : loc;
+      this.selected_map_location = loc;
       console.log(this.selected_map_location, 'selected_map_location...');
 
       const selectedPackageStr = params['selected_package'];

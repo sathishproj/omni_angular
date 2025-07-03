@@ -66,7 +66,7 @@ export class FixedSurgicalPackagesComponent {
   }
 
   viewPackageDetails(obj: any) {
-    console.log(obj, 'view obj..');
+    console.log(obj,this.selected, 'view obj.. selected');
     this.router.navigate(['/fixed-surgery-details'], {
       queryParams: {
         location: this.selected,

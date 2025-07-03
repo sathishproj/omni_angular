@@ -28,3 +28,6 @@
         font-size: 13px !important;
       }
   }
+  .description_text{
+      white-space: pre-wrap;
+  }

@@ -7,11 +7,10 @@ import { ActivatedRoute, Router } from '@angular/router';
   styleUrls: ['./about-us.component.css']
 })
 export class AboutUsComponent {
-  activeSection = 'aboutOmni'; // Default
+  activeSection = 'aboutOmni';
   showModal = false;
   selectedLeader: any = null;
   sections = [
-    // { id: 'visionMission', name: 'Vision & Mission' },
     { id: 'aboutOmni', name: 'About OMNI Hospitals' },
     { id: 'ourChairman', name: 'Our Chairman' },
     { id: 'boardMembers', name: 'Board Members' },
@@ -32,7 +31,6 @@ export class AboutUsComponent {
     { name: 'Dr. Durgesh Shiva', title: 'Group Chief Executive Officer', image: 'assets/about_us/our_ceo_message.svg' },
     { name: 'Dr. Aloke Chandra Mullick', title: 'Group Chief Growth Officer', image: 'assets/about_us/dr.aloke_mullick.jpg' },
     { name: 'Ankit Shah', title: 'Group Chief Financial Officer', image: 'assets/about_us/ankit_group_cfo.jpg' }
-    // { name: 'MR ANKIT', title: 'CFO', image: 'assets/images/leadership.png' }
   ];
   constructor(private route: ActivatedRoute,private router: Router) {
 

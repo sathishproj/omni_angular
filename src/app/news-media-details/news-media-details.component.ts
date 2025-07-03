@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
+import { NewsService } from '../services/news.service';
 
 @Component({
   selector: 'app-news-media-details',
@@ -8,17 +9,21 @@ import { ActivatedRoute } from '@angular/router';
 })
 export class NewsMediaDetailsComponent {
   getting_media_object: any = null;
-
-  recentImages = [
+  news_details: any[] = [];
+  recentnewposts = [
     'assets/images/media_recent_post.svg',
     'assets/images/media_recent_post.svg',
     'assets/images/media_recent_post.svg'
   ];
 
-  constructor(private activated_routes: ActivatedRoute) {
+  constructor(private activated_routes: ActivatedRoute, private newsservice: NewsService) {
     this.activatedRoutesData();
   }
-  
+
+  ngOnInit() {
+    this.getNewsDetails();
+  }
+
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
       try {
@@ -30,4 +35,27 @@ export class NewsMediaDetailsComponent {
       }
     });
   }
+
+  getNewsDetails() {
+    this.newsservice.getAllNews().subscribe((response: any) => {
+      if (response && response.data && response.data.length > 0) {
+        this.news_details = response.data[0].news;
+        console.log(this.news_details, 'news details fetched successfully');
+      } else {
+        console.error('No data found in the response');
+      }
+    }, (error: any) => {
+      console.error('Error fetching news details:', error);
+    });
+  }
+
+
+  newCardsSwap() {
+    const temp = this.recentnewposts[0];
+    this.recentnewposts[0] = this.recentnewposts[1];
+    this.recentnewposts[1] = this.recentnewposts[2];
+    this.recentnewposts[2] = temp;
+    console.log(this.recentnewposts, 'recent images after swap');
+  }
+
 }

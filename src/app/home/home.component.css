@@ -3,7 +3,6 @@ body {
 }
 
 
-/* <!--------------------Video */
 .video-container {
   position: relative;
   cursor: pointer;
@@ -27,7 +26,6 @@ body {
   width: 80px;
   height: 80px;
   background-color: #e50914;
-  /* Customize this color as needed */
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -43,12 +41,9 @@ body {
   width: 0;
   height: 0;
   border-left: 20px solid white;
-  /* Play icon color */
   border-top: 12px solid transparent;
   border-bottom: 12px solid transparent;
 }
-
-/* <!--------------------Video */
 
 
 .text_black {
@@ -147,7 +142,6 @@ h6 {
   cursor: pointer;
 }
 
-/* Custom column for 1/7 width on large screens */
 @media (min-width: 1200px) {
   .col-xl-1-7 {
     flex: 0 0 auto;
@@ -352,20 +346,6 @@ h6 {
   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-/* .image_hover {
-    position: relative;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: gray;
-    cursor: pointer;
-    background: white;
-    border-radius: 10px;
-    padding: 20px;
-} */
-
 .gray-icon {
   display: block;
 }
@@ -374,20 +354,6 @@ h6 {
   display: none;
 }
 
-/* On hover, swap the images */
-/* .image_hover:hover .gray-icon {
-    display: none;
-}
-
-.image_hover:hover .blue-icon {
-    display: block;
-} */
-
-/* Change text color to blue on hover */
-/* .image_hover:hover h6 {
-    color: #008FD5;
-    
-} */
 
 /* Add shadow effect on hover */
 .image_hover:hover {
@@ -719,12 +685,10 @@ h6 {
   background: blue;
 }
 
-/* Ensure all cards have the same height */
 .testimonial-item {
   padding: 20px 15px;
   max-width: 580px;
   height: 100%;
-  /* background: white; */
   border-radius: 15px;
   overflow: hidden;
   transition: transform 0.3s ease-in-out;
@@ -826,7 +790,6 @@ h6 {
   padding: 10px 15px;
   background: #fff;
   height: calc(289px - 180px);
-  /* Remaining height for content */
 }
 
 .blog-title {
@@ -886,11 +849,6 @@ h6 {
   transition: transform 0.5s ease-in-out;
 }
 
-/* .tech-carousel .carousel-item {
-            flex: 0 0 33.33%;
-            display: flex;
-            justify-content: center;
-        } */
 .tech-card {
   width: 18rem;
   margin: 0 10px;
@@ -924,51 +882,7 @@ h6 {
   }
 }
 
-/************ Side Fixed buttons *****************/
-/* .fixed_buttons {
-  position: fixed;
-  top: 35%;
-  right: 0;
-  display: flex;
-  flex-direction: column;
-  z-index: 999;
-}
 
-.side_button {
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  color: #fff;
-  font-weight: bold;
-  font-size: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  text-align: center;
-  cursor: pointer;
-  gap: 10px;
-}
-
-.side_button img {
-  width: 20px;
-  height: 20px;
-  transform: rotate(-180deg);
-}
-
-.bg_green{
-  background-color: #70bf45; 
-  color: #f1f1f1 !important;
-  letter-spacing: 1px;
-  padding: 15px 5px;
-  border-bottom-right-radius: 5px;
-}
-
-.bg_blue {
-  background-color: rgba(15, 157, 204, 1);
-  border-top-right-radius: 5px;
-  color: #f1f1f1 !important;
-  letter-spacing: 1px;
-  padding: 15px 5px;
-} */
 
 /******** Side fixed buttons css end *********************/
 
@@ -1286,52 +1200,7 @@ h6 {
   font-size: 1.2rem;
 }
 
-/* Nav Styling */
-/* .banner-slider .owl-nav {
-  position: absolute;
-  top: 50%;
-  width: 100%;
-  transform: translateY(-50%);
-  display: flex;
-  justify-content: space-between;
-  padding: 0 1rem;
-  z-index: 3;
-} */
 
-/* .banner-slider .owl-nav button {
-  background: rgba(0, 0, 0, 0.5) !important;
-  color: #fff !important;
-  font-size: 2rem !important;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  border: none;
-  outline: none;
-} */
-
-/* Dots Styling */
-/* .banner-slider .owl-dots {
-  position: absolute;
-  bottom: 20px;
-  width: 100%;
-  text-align: center;
-  z-index: 3;
-} */
-
-/* .banner-slider .owl-dot span {
-  width: 12px;
-  height: 12px;
-  margin: 0 5px;
-  background: rgba(255, 255, 255, 0.6);
-  display: inline-block;
-  border-radius: 50%;
-  transition: background 0.3s ease;
-} */
-
-/* .banner-slider .owl-dot.active span,
-.banner-slider .owl-dot:hover span {
-  background: #ffffff;
-} */
 .banner-slider .owl-dots .owl-dot.active span,
 .owl-theme .owl-dots .owl-dot:hover span {
   background: #11c485 !important;
@@ -1367,13 +1236,16 @@ h6 {
   color: #000000;
 }
 
-/* .banner-caption span {
-  display: inline-block;
-  opacity: 0;
-  transform: translateX(-20px);
-  animation: fadeInLeft 0.6s forwards;
-  animation-delay: calc(0.02s * var(--i));
-} */
+@media screen and (width: 1024px) {
+  .key_tab {
+    padding-left: 3rem !important;
+  }
+  .img_left_margin{
+    margin-left: 2.5rem !important;
+  }
+}
+
+
 .banner-caption span {
   display: inline-block;
   opacity: 0;
@@ -1469,4 +1341,14 @@ h6 {
     transform: scale(1);
   }
 }
+@media (max-height: 650px) and (max-width: 1024px) {
+  .testimonial_card {
+    height: 220px;
+  }
+}
 
+@media screen and (width: 1280px){
+  .testimonial_card {
+    /* height: 220px; */
+  }
+}

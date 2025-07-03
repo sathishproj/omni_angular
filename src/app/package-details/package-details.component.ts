@@ -13,7 +13,7 @@ interface HealthPackage {
   image: string;
   location: string;
   package_details: string[];
-  discount:number
+  discount: number
 }
 
 @Component({
@@ -119,11 +119,11 @@ export class PackageDetailsComponent {
 
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
-      console.log(params,'params checking..');
+      console.log(params, 'params checking..');
       const raw = params['selected_obj'];
       this.selected_map_location = params['selected_loc'] || null;
-      console.log(this.selected_map_location,'selected_map_location checking..');
-      
+      console.log(this.selected_map_location, 'selected_map_location checking..');
+
       try {
         const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
         this.selectedPackage = parsed;
@@ -142,7 +142,7 @@ export class PackageDetailsComponent {
 
   healthPackageSlides() {
     $('.owl-carousel').owlCarousel({
-      loop: true,
+      loop: this.carouselPackages.length>2,
       margin: 16,
       nav: false,
       dots: false,
@@ -166,8 +166,10 @@ export class PackageDetailsComponent {
       this.allPackages = data;
       const selected = this.selectedPackage;
       this.carouselPackages = selected
-        ? this.allPackages.filter(pkg => pkg.package_title !== selected.package_title)
-        : data;
+        ? this.allPackages
+          .filter((pkg: HealthPackage) => pkg.package_title !== selected.package_title)
+          .filter((pkg: HealthPackage) => pkg.location === this.selected_map_location)
+        : data.filter((pkg: HealthPackage) => pkg.location === this.selected_map_location);
       this.cdr.detectChanges();
       setTimeout(() => this.healthPackageSlides(), 100);
     });

@@ -10,9 +10,10 @@
   }
 }
 
-.border_strip{
+.border_strip {
   border: 3px solid #70bf45;
 }
+
 .custom-strip {
   border-bottom-left-radius: 10px;
   border-top-right-radius: 10px;
@@ -20,16 +21,18 @@
 }
 
 .button-box {
-  background: linear-gradient(to right, #70bf45,  rgb(15, 157, 204));
+  background: linear-gradient(to right, #70bf45, rgb(15, 157, 204));
   border-radius: 30px;
   padding: 10px 20px;
   transition: transform 0.2s ease;
   min-height: 60px;
   width: 70%;
 }
+
 .button-box:hover {
   transform: scale(1.03);
 }
+
 .icon {
   width: 40px;
   height: 40px;
@@ -45,18 +48,22 @@
 
 @media (max-width: 768px) {
   .responsive-text {
-    font-size: 0.95rem; /* smaller font on mobile */
+    font-size: 0.95rem;
   }
+
   .button-box {
     flex-direction: row;
     justify-content: center;
     text-align: center;
+    width: 82%;
   }
+
   .icon {
     width: 20px;
     height: 20px;
   }
 }
+
 .more_package_txt {
   color: rgba(0, 143, 213, 1);
   font-weight: 700;
@@ -189,20 +196,23 @@
   width: 189px;
   height: 130px;
 }
+
 @media (max-width: 767.98px) {
   .slide_images {
     width: auto !important;
     height: auto !important;
-    padding: 2px 15px !important;
+    padding: 15px 15px !important;
     margin-top: 2px;
   }
 }
-.btn_view_bg{
-  background-color:rgba(0, 143, 213, 1);
+
+.btn_view_bg {
+  background-color: rgba(0, 143, 213, 1);
   color: rgba(255, 255, 255, 1);
   font-weight: 600;
   font-size: 12px;
 }
+
 .custom-input {
   border: none;
   border-bottom: 1.5px solid rgba(130, 130, 130, 1);
@@ -213,7 +223,7 @@
   box-shadow: none;
 }
 
-.book_txt_primary{
+.book_txt_primary {
   color: rgba(0, 143, 213, 1);
   font-weight: 500;
   font-size: 25px;
@@ -231,6 +241,7 @@
 .custom-submit-btn:hover {
   background-color: #f0f0f0;
 }
+
 .consult_button {
   background-color: #8BC34A;
   color: rgba(255, 255, 255, 1);

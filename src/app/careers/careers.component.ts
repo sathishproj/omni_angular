@@ -20,15 +20,15 @@ export class CareersComponent {
   ];
 
   jobList = [
-    { title: 'IP Operations', location: 'Hyderabad', department: 'Operations', postedDate: '2025-04-01', lastDate: '2025-06-10' },
-    { title: 'Billing Executive', location: 'Vijayawada', department: 'Billing', postedDate: '2025-04-01', lastDate: '2025-06-12' },
-    { title: 'Pharmacist', location: 'Chennai', department: 'Pharmacy', postedDate: '2025-04-03', lastDate: '2025-06-08' },
-    { title: 'Nursing Supervisor', location: 'Vizag', department: 'Nursing', postedDate: '2025-04-01', lastDate: '2025-06-20' },
+    { title: 'IP Operations', location: 'Hyderabad', department: 'Operations', postedDate: '2025-04-01', lastDate: '2025-07-10' },
+    { title: 'Billing Executive', location: 'Vijayawada', department: 'Billing', postedDate: '2025-04-01', lastDate: '2025-08-12' },
+    { title: 'Pharmacist', location: 'Chennai', department: 'Pharmacy', postedDate: '2025-04-03', lastDate: '2025-09-08' },
+    { title: 'Nursing Supervisor', location: 'Vizag', department: 'Nursing', postedDate: '2025-04-01', lastDate: '2025-07-20' },
     { title: 'Front Office Executive', location: 'Hyderabad', department: 'FO', postedDate: '2025-03-25', lastDate: '2025-03-05' },
-    { title: 'Radiologist', location: 'Vijayawada', department: 'Radiology', postedDate: '2025-04-02', lastDate: '2025-06-18' },
-    { title: 'HR Executive', location: 'Vizag', department: 'HR', postedDate: '2025-04-01', lastDate: '2025-04-11' },
-    { title: 'Lab Technician', location: 'Hyderabad', department: 'Lab', postedDate: '2025-04-05', lastDate: '2025-06-09' },
-    { title: 'Marketing Officer', location: 'Chennai', department: 'Marketing', postedDate: '2025-04-06', lastDate: '2025-06-30' },
+    { title: 'Radiologist', location: 'Vijayawada', department: 'Radiology', postedDate: '2025-04-02', lastDate: '2025-08-18' },
+    { title: 'HR Executive', location: 'Vizag', department: 'HR', postedDate: '2025-04-01', lastDate: '2025-08-11' },
+    { title: 'Lab Technician', location: 'Hyderabad', department: 'Lab', postedDate: '2025-04-05', lastDate: '2025-09-09' },
+    { title: 'Marketing Officer', location: 'Chennai', department: 'Marketing', postedDate: '2025-04-06', lastDate: '2025-07-30' },
     { title: 'Housekeeping Staff', location: 'Vizag', department: 'Housekeeping', postedDate: '2025-03-20', lastDate: '2025-06-01' },
   ];
 

@@ -28,8 +28,6 @@
     left: 50%;
     width: 50px;
     height: 50px;
-    /* If you want red */
-    /* background-color: #e50914;  */
     background-color: black;
     border-radius: 50%;
     display: flex;
@@ -55,4 +53,22 @@ iframe {
     width: 100%;
     height: 100%;
     border: none;
+}
+
+@media (min-width: 768px) and (max-width: 1280px) {
+  .video-container {
+    width: 134px !important;
+    height: 107px !important;
+  }
+
+  .video-container img.thumbnail {
+    width: 134px !important;
+    height: 107px !important;
+  }
+
+  /* Optional: resize play button if needed */
+  .video-container .play-button {
+    width: 40px; /* Adjust size as needed */
+    height: 40px;
+  }
 }

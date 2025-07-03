@@ -638,8 +638,10 @@ export class HomeComponent {
       autoplayHoverPause: true,
       responsive: {
         0: { items: 1 },
-        768: { items: 3 },
-        992: { items: 3 }
+        768: { items: 2 },
+        992: { items: 2 },
+        1200: { items: 2 },
+        1400: { items: 3 }
       }
     });
   }
