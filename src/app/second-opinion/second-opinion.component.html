@@ -23,8 +23,14 @@
                 <div class="text-center mt-4 counter_bg py-3">
                     <div class="row">
                         <div class="col-md-6 col-12 mb-4" *ngFor="let counter of counters">
-                            <div class="info-box d-flex align-items-center justify-content-center"
-                                [ngClass]="counter['id']==1?'par_counter':''">
+                            <div class="info-box d-flex align-items-center flex-column flex-md-row text-center text-md-start"
+     [ngClass]="{
+       'justify-content-md-start': counter.id === 2 || counter.id === 4,
+       'justify-content-md-center': counter.id !== 2 && counter.id !== 4,
+       'ms-md-4': counter['id']==3 && counter['id']==3,
+       'justify-content-center': true
+     }">
+
                                 <div class="icon-circle">
                                     <img src="assets/images/{{counter.img}}" alt="{{ counter.label }}" width="142px"
                                         height="142px">

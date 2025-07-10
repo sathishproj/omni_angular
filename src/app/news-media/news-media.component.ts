@@ -139,15 +139,13 @@ export class NewsMediaComponent {
   }
 
   goToMediaDetails(obj: any) {
-    console.log(obj,'obj duplcation data checking..');
-    
     this.router.navigate(['/news-media-details'], {
       queryParams: {
         selected_obj: JSON.stringify(obj)
       }
     });
+    
   }
-
 
   playVideo(index: number): void {
     this.testimonials.forEach((item, idx) => {
@@ -169,6 +167,12 @@ export class NewsMediaComponent {
     }, (error: any) => {
       console.error('Error fetching news details:', error);
     });
+  }
+
+
+  removeDuplicates(){
+    const xamparray = ["banana", "apple", "orange", "guva", "pinapple", "banana", "apple", "orange"];
+
   }
 
 }

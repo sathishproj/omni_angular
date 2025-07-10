@@ -23,8 +23,7 @@ export class HomeComponent {
   @ViewChild('blogCarousel', { static: false }) blogCarousel!: ElementRef;
   @ViewChild('swiperContainer', { static: false }) swiperContainer!: ElementRef;
 
-  textHeading = 'Advanced Lung Care';
-  textParagraph = 'Comprehensive diagnostics and treatment';
+  banner_one_text = 'Best Multispeciality Hospitals in Andhra Pradesh, Telangana';
 
   spanizedHeading: string[] = [];
   spanizedParagraph: string[] = [];
@@ -95,7 +94,7 @@ export class HomeComponent {
     { id: 1, img: 'why_choose_hospitals.svg', label: 'Hospitals', target: 6, value: 0 },
     { id: 2, img: 'hospital_beds.svg', label: 'Beds', target: 1200, value: 0 },
     { id: 3, img: 'why_choose_doctors.svg', label: 'Doctors', target: 200, value: 0 },
-    { id: 4, img: 'pharmacy.svg', label: 'Pharmacy', target: 10, value: 0 }
+    { id: 4, img: 'pharmacy.svg', label: 'Pharmacy', target: 6, value: 0 }
   ];
   newsMedia = [
     { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
@@ -290,8 +289,8 @@ export class HomeComponent {
   }
 
   ngOnInit(): void {
-    this.spanizedHeading = this.textHeading.split('');
-    this.spanizedParagraph = this.textParagraph.split('');
+    this.spanizedHeading = this.banner_one_text.split('');
+    // this.spanizedParagraph = this.textParagraph.split('');
     this.onBackendIntigration()
     this.onUserDetails()
     this.getUsers();
@@ -589,15 +588,11 @@ export class HomeComponent {
       loop: true,
       margin: 0,
       nav: false,
-      dots: true,
+      dots: false,
       autoplay: true,
       autoplayTimeout: 3000,
       autoplayHoverPause: true,
       items: 1,
-      // navText: [
-      //   '<span class="bi bi-chevron-left"></span>',
-      //   '<span class="bi bi-chevron-right"></span>'
-      // ],
       responsive: {
         0: { items: 1 },
         768: { items: 1 },

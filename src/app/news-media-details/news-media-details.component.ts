@@ -40,7 +40,7 @@ export class NewsMediaDetailsComponent {
     this.newsservice.getAllNews().subscribe((response: any) => {
       if (response && response.data && response.data.length > 0) {
         this.news_details = response.data[0].news;
-        console.log(this.news_details, 'news details fetched successfully');
+        console.log(this.news_details, 'news_details..');
       } else {
         console.error('No data found in the response');
       }
@@ -49,8 +49,22 @@ export class NewsMediaDetailsComponent {
     });
   }
 
+  callBack(): void {
+    const dum: number[] = [1, 11, 3, 13, 5, 15, 7, 17];
+    if (dum && dum.length > 0) {
+      const even_numbers = dum.filter((num) => num % 2 == 0);
+      console.log(even_numbers, 'even_numbers');
+    } else {
+      const odd_numbers = dum.filter((data) => data % 2 != 0);
+      console.log(odd_numbers, 'odd_numbers');
+    }
+  }
 
+  categoryData() {
+    const categoryData = ["cardio", "ortho", "neuro", "gastro", "urology"];
+  }
   newCardsSwap() {
+    this.callBack();
     const temp = this.recentnewposts[0];
     this.recentnewposts[0] = this.recentnewposts[1];
     this.recentnewposts[1] = this.recentnewposts[2];

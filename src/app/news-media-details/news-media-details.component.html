@@ -3,6 +3,7 @@
 <section class="bg_light_blue">
   <div class="container">
     <div class="row py-4">
+
       <div class="col-lg-8 col-md-12 mb-4" *ngIf="getting_media_object">
         <h4 class="fw-medium meadia_title">{{ getting_media_object?.title }}</h4>
         <div class="pb-4 mobile_view">
@@ -19,8 +20,8 @@
         </h5>
         <div class="br_gray bg_whie rounded-bottom-4">
           <div class="card border_remove rounded-bottom-4 recent-card cursor-pointer py-3 px-3 gap-3">
-            <ng-container *ngFor="let media of recentnewposts">
-              <img src="{{media}}" class="card-img-top" alt="blog image">
+            <ng-container *ngFor="let media of recentnewposts" >
+              <img src="{{media}}" class="card-img-top" alt="blog image" (click)="newCardsSwap()">
             </ng-container>
           </div>
         </div>
