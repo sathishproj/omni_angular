@@ -3,7 +3,7 @@ import { CommonModule as AngularCommonModule } from '@angular/common';
 import { RouterModule, Routes } from '@angular/router';
 
 
-import { OurDoctorsComponent } from './our-doctors/our-doctors.component';
+// import { OurDoctorsComponent } from './our-doctors/our-doctors.component';
 import { HomeComponent } from './home/home.component';
 import { SecondOpinionComponent } from './second-opinion/second-opinion.component';
 import { AboutUsComponent } from './about-us/about-us.component';
@@ -35,7 +35,7 @@ const routes: Routes = [
   { path: '', redirectTo: 'home', pathMatch: 'full' },
   // { path: 'home', component: HomeComponent },
   { path: 'home', component: HomeComponent },
-  { path: 'our-doctors', component: OurDoctorsComponent },
+  // { path: 'our-doctors', component: OurDoctorsComponent },
   { path: 'second-opinion', component: SecondOpinionComponent },
   { path: 'about-us', component: AboutUsComponent },
   { path: 'health-checkup', component: HealthCheckupComponent },

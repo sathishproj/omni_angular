@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core';
 import { ExtraOptions, RouterModule, Routes } from '@angular/router';
-import { OurDoctorsComponent } from './our-doctors/our-doctors.component';
+// import { OurDoctorsComponent } from './our-doctors/our-doctors.component';
 import { HomeComponent } from './home/home.component';
 import { SecondOpinionComponent } from './second-opinion/second-opinion.component';
 import { AboutUsComponent } from './about-us/about-us.component';
@@ -26,7 +26,7 @@ import { DoctorDetailsComponent } from './doctor-details/doctor-details.componen
 import { ThankYouComponent } from './thank-you/thank-you.component';
 import { FixedSurgeryDetailsComponent } from './fixed-surgery-details/fixed-surgery-details.component';
 import { OurEmpanelmentComponent } from './our-empanelment/our-empanelment.component';
-
+// import { OurDoctorsModule } from './our-doctors/oour-doctors/our-doctors.module';
 // const routes: Routes = [
 //   { path: '', redirectTo: 'home', pathMatch: 'full' },
 //   // { path: 'home', component: HomeComponent },
@@ -61,11 +61,17 @@ import { OurEmpanelmentComponent } from './our-empanelment/our-empanelment.compo
 
  const routes: Routes = [
   { path: '', redirectTo: 'home', pathMatch: 'full' },
+{
+  path: 'our-doctors',
+  loadChildren: () => import('./our-doctors/our-doctors/our-doctors.module').then(m => m.OurDoctorsModule)
+},
+
   {
     path: '',
     loadChildren: () =>
       import('./common-pages.module').then(m => m.CommonPagesModule)
   },
+ 
   { path: '**', redirectTo: 'home', pathMatch: 'full' },
 ];
 
