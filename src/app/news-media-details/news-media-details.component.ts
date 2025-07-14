@@ -63,13 +63,17 @@ export class NewsMediaDetailsComponent {
   categoryData() {
     const categoryData = ["cardio", "ortho", "neuro", "gastro", "urology"];
   }
-  newCardsSwap() {
-    this.callBack();
-    const temp = this.recentnewposts[0];
-    this.recentnewposts[0] = this.recentnewposts[1];
-    this.recentnewposts[1] = this.recentnewposts[2];
-    this.recentnewposts[2] = temp;
-    console.log(this.recentnewposts, 'recent images after swap');
+  newCardsSwap(news:any,index:number) {
+    // this.callBack();
+    // const temp = this.recentnewposts[0];
+    // this.recentnewposts[0] = this.recentnewposts[1];
+    // this.recentnewposts[1] = this.recentnewposts[2];
+    // this.recentnewposts[2] = temp;
+    // console.log(this.recentnewposts, 'recent images after swap');
+    this.news_details = this.news_details.filter((item) => item.title !== news.title);
+    this.news_details.splice(index,1,this.getting_media_object);
+    this.getting_media_object = news;
+    
   }
 
 }

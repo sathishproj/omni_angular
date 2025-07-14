@@ -19,9 +19,19 @@
         <h5 class="bg_blue text-white rounded-top-4 py-2 text-center m-0 fw-medium" style="font-size:25px">Recent Posts
         </h5>
         <div class="br_gray bg_whie rounded-bottom-4">
-          <div class="card border_remove rounded-bottom-4 recent-card cursor-pointer py-3 px-3 gap-3">
-            <ng-container *ngFor="let media of recentnewposts" >
-              <img src="{{media}}" class="card-img-top" alt="blog image" (click)="newCardsSwap()">
+          <div class="auto_scroll card border_remove rounded-bottom-4 recent-card cursor-pointer py-3 px-3 gap-3" height="100px">
+            <ng-container *ngFor="let media of news_details; let i = index" >
+              <!-- <img src="{{media}}" class="card-img-top" alt="blog image" (click)="newCardsSwap()"> -->
+            <div class="col-12 d-flex flex-column justify-content-center" (click)="newCardsSwap(media,i)">
+            <img src="assets/images/news_media/news.png" class="rounded news-image" width="100%" height="120px" alt="News Image"
+              style="object-fit: cover;">
+            <div class="d-flex flex-column py-2 bg-white">
+              <p class="pt-2 border_top fw-medium m-0" style="font-size:15px">{{media.title}}</p>
+              <address class="fw-medium m-0 py-2" style="font-size:10px">{{media.short_desc}}</address>
+              <label class="fw-medium" style="font-size:13px;text-decoration:underline">{{media.date}}</label>
+              <label class="fw-medium" style="font-size:13px;text-decoration:underline">Read More</label>
+            </div>
+          </div>
             </ng-container>
           </div>
         </div>

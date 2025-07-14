@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
-import { Router } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { NewsService } from '../services/news.service';
 
 @Component({
@@ -127,13 +127,17 @@ export class NewsMediaComponent {
   playerWidth = window.innerWidth < 768 ? 320 : 640;
   playerHeight = window.innerWidth < 768 ? 180 : 360;
 
-  constructor(private router: Router, public sanitizer: DomSanitizer, private newsservice: NewsService) {
+  constructor(private activated_route:ActivatedRoute,private router: Router, public sanitizer: DomSanitizer, private newsservice: NewsService) {
   }
 
   ngOnInit() {
+    this.activated_route.queryParams.subscribe(params => {
+      console.log('Query Params:', params);
+    });
     window.scrollTo(0, 0)
     this.getNewsDetails();
   }
+
   showMedia(index: number) {
     this.media_type = index;
   }
@@ -144,7 +148,6 @@ export class NewsMediaComponent {
         selected_obj: JSON.stringify(obj)
       }
     });
-    
   }
 
   playVideo(index: number): void {

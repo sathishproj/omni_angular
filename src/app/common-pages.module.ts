@@ -29,6 +29,7 @@ import { DoctorDetailsComponent } from './doctor-details/doctor-details.componen
 import { ThankYouComponent } from './thank-you/thank-you.component';
 import { FixedSurgeryDetailsComponent } from './fixed-surgery-details/fixed-surgery-details.component';
 import { OurEmpanelmentComponent } from './our-empanelment/our-empanelment.component';
+import { BlogDetailsDataComponent } from './blog-details-data/blog-details-data.component';
 
 
 const routes: Routes = [
@@ -50,6 +51,7 @@ const routes: Routes = [
   { path: 'careers', component: CareersComponent },
   { path: 'feedback', component: FeedbackComponent },
   { path: 'blogs-details', component: BlogDetailsComponent },
+  { path: 'blogs-details-data', component: BlogDetailsDataComponent },
   { path: 'news-media-details', component: NewsMediaDetailsComponent },
   { path: 'book-an-appointment', component: BookAnAppointmentComponent },
   { path: 'board-members', component: BoardMembersComponent },

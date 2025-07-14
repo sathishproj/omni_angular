@@ -53,6 +53,13 @@ body {
   border-radius: 5px;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
+.text_monial{
+    color: #000000 !important;
+  font-size: 18px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
 
 .text_black:hover {
   color: white !important;
@@ -1250,6 +1257,9 @@ h6 {
 
 .text_black {
   color: #000000;
+}
+.text_monial{
+    color: #000000;
 }
 
 @media screen and (width: 1024px) {

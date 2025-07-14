@@ -269,7 +269,7 @@
         <div class="row g-0">
           <!-- Image Section (Full Width) -->
           <div class="col-12 d-flex flex-column justify-content-center" (click)="onNewsCLick()">
-            <img [src]="news.image" class="rounded news-image" width="150px" height="80px" alt="News Image"
+            <img src="assets/images/news_media/news.png" class="rounded news-image" width="150px" height="80px" alt="News Image"
               style="object-fit: cover;">
             <div class="d-flex flex-column px-4 py-2 bg-white">
               <p class="pt-2 border_top fw-medium m-0" style="font-size:15px">{{news.title}}</p>
@@ -287,6 +287,7 @@
       <span *ngFor="let news of newsMedia; let idx = index" (click)="goToNewsSlide(idx)" class="news-dot"
         [class.active]="idx === currentNewsIndex"></span>
     </div>
+    
   </div>
 </section>
 
@@ -336,7 +337,7 @@
               <img [src]="testimonial.image" class="me-2 cicle_image" alt="User Image" style="object-fit: cover;">
               <div class="d-flex justify-content-between w-100">
                 <div>
-                  <h6 class="mb-0 text_black" style="font-weight: 600;">{{ testimonial.name }}</h6>
+                  <h6 class="mb-0 text_monial" style="font-weight: 600;">{{ testimonial.name }}</h6>
                   <small class="text-muted">{{ testimonial.location }}</small>
                 </div>
                 <img src="assets/images/quote.svg" style="width:29px;height:26px">

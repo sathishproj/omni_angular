@@ -25,21 +25,13 @@ export class OurDoctorsComponent {
 getDoctorDetails() {
   this.doctorservice.getDoctors().subscribe((data: any) => {
     this.allDoctorData = data.data || [];
-
-    // Flatten all doctors
     this.doctors = this.allDoctorData.flatMap(loc => loc.doctors);
 
     // Extract unique doctor_location values
-    const allLocations = this.doctors
-      .map(doc => doc.doctor_location?.trim())
-      .filter(Boolean);
-    this.locations = Array.from(new Set(allLocations));
+    this.locations = [...new Set(this.doctors.map(d => d.location?.[0]?.trim()).filter(Boolean))];
 
     // Extract unique doctor_designation values
-    const allSpecialties = this.doctors
-      .map(doc => doc.doctor_designation?.trim())
-      .filter(Boolean);
-    this.specialities = Array.from(new Set(allSpecialties));
+    this.specialities = [...new Set(this.doctors.map(d => d.doctor_designation?.trim()).filter(Boolean))];
   });
 }
 

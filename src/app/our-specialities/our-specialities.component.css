@@ -39,6 +39,9 @@
   .specialty-name {
     font-size: 14px;
   }
+  .h_txt{
+    font-size: 20px;
+  }
 }
 .filter-btn {
   border-radius: 20px;

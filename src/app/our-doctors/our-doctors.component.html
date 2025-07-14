@@ -9,13 +9,18 @@
         <div class="row mx-1">
             <div class="col-lg-8 col-12 mb-4">
                 <div *ngFor="let details of doctors; index as i" class="row border-start border-end pt-2"
-                    [ngClass]="details['id']==1?'border-top border_top_radius pt-4':details['id']==5?'border-bottom border_bottom_radius':''">
+                    [ngClass]="{
+  'border-top border_top_radius pt-4': i === 0,
+  'border-bottom border_bottom_radius': i === doctors.length - 1
+}">
 
                     <!-- Doctor Image -->
                     <div class="col-md-3 col-12 d-flex align-items-center justify-content-center mb-3 mb-md-0"
                         (click)="goToDoctorDetails()">
-                        <img [src]="details['doctor_profile']?details['doctor_profile']:'assets/our_doctors/doctor_dummy_image.svg'" alt="" class="img-fluid rounded-circle" width="140"
-                            height="140">
+                        <img 
+  [src]="details['doctor_profile'] ? details['doctor_profile'] : 'assets/our_doctors/doctor_dummy_image.svg'" 
+  [alt]="details['doctor_name'] || 'Doctor Profile Image'" 
+  class="img-fluid rounded-circle" width="140" height="140">
                             <!-- <img src="assets/our_doctors/doctor_dummy_image.svg" alt=""> -->
                     </div>
 

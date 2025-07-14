@@ -10,6 +10,7 @@ declare var $: any;
 import 'owl.carousel';
 import { firstValueFrom, Observable } from 'rxjs';
 import { UsersService } from '../users.service';
+import { NewsService } from '../services/news.service';
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
@@ -24,9 +25,10 @@ export class HomeComponent {
   @ViewChild('swiperContainer', { static: false }) swiperContainer!: ElementRef;
 
   banner_one_text = 'Best Multispeciality Hospitals in Andhra Pradesh, Telangana';
-
+  carouselInitialized = false;
   spanizedHeading: string[] = [];
   spanizedParagraph: string[] = [];
+  newsMedia: any[] = [];
 
   videoPlayed: boolean = false;
   sanitizedVideoUrl!: SafeResourceUrl;
@@ -41,13 +43,14 @@ export class HomeComponent {
   showmoreactive_one: boolean = false;
   startIndex = 0;
   currentIndex = 0;
-  currentNewsIndex = 0;
+  currentNewsIndex:number = 0;
   currentBlogIndex = 0;
   totalItems: number = 0;
   prevBtn!: HTMLElement | null;
   nextBtn!: HTMLElement | null;
   carousel!: HTMLElement | null;
   slidesPerView = 3;
+
   breakpointsJson = JSON.stringify({
     0: { slidesPerView: 1.1 },     // small devices
     480: { slidesPerView: 1.5 },   // mobile landscape
@@ -96,13 +99,13 @@ export class HomeComponent {
     { id: 3, img: 'why_choose_doctors.svg', label: 'Doctors', target: 200, value: 0 },
     { id: 4, img: 'pharmacy.svg', label: 'Pharmacy', target: 6, value: 0 }
   ];
-  newsMedia = [
-    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-    { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-  ];
+  // newsMedia = [
+  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
+  // ];
   technologies = [
     { id: 1, img: 'assets/technologies/ct_scan_tech.jpg', label: 'CT Scan', short_desc: 'At OMNI Hospitals, we use advanced CT scan technology to provide fast, accurate and safe diagnostic imaging...' },
     { id: 2, img: 'assets/technologies/Technologies_Ultrasound.jpg', label: 'Ultra Sound', short_desc: 'Ultrasound is commonly used to assess the abdomen, pelvis, kidneys, liver, thyroid, and during pregnancy...' },
@@ -134,7 +137,7 @@ export class HomeComponent {
   ];
 
 
-  totalNewsSlides = this.newsMedia.length;
+  totalNewsSlides: number= 0;
   hoveredCard = '';
 
   testimonials = [
@@ -284,7 +287,7 @@ export class HomeComponent {
     },
   ];
   index = 0;
-  constructor(private http: HttpClient, private sanitizer: DomSanitizer, private router: Router, private renderer: Renderer2, private cdr: ChangeDetectorRef, private UsersService: UsersService) {
+  constructor(private newsservice: NewsService, private http: HttpClient, private sanitizer: DomSanitizer, private router: Router, private renderer: Renderer2, private cdr: ChangeDetectorRef, private UsersService: UsersService) {
 
   }
 
@@ -294,7 +297,7 @@ export class HomeComponent {
     this.onBackendIntigration()
     this.onUserDetails()
     this.getUsers();
-
+    this.getNewsDetails()
 
     this.router.events.subscribe(event => {
       if (event instanceof NavigationEnd) {
@@ -308,6 +311,22 @@ export class HomeComponent {
     this.updateSlidesPerView();
     window.addEventListener('resize', this.updateSlidesPerView.bind(this));
     register();
+  }
+
+  getNewsDetails() {
+    this.newsservice.getAllNews().subscribe((response: any) => {
+      if (response && response.data && response.data.length > 0) {
+        this.newsMedia = response.data[0].news;
+        console.log('News details fetched successfully:', this.newsMedia);
+        console.log(this.newsMedia);
+        this.totalNewsSlides = this.newsMedia.length;
+
+      } else {
+        console.error('No data found in the response');
+      }
+    }, (error: any) => {
+      console.error('Error fetching news details:', error);
+    });
   }
 
   async onBackendIntigration() {
@@ -349,7 +368,12 @@ export class HomeComponent {
     this.observeCounters();
     this.bannerImagesSlides();
     this.blogsSlide();
-    this.news();
+    setTimeout(() => {
+      if (this.newsMedia.length > 0) {
+        this.news();
+      }
+    }, 100);
+
     this.owl();
     this.testowl();
     setTimeout(() => {
@@ -375,6 +399,11 @@ export class HomeComponent {
       const swiper = this.swiperContainer.nativeElement.swiper;
       this.updateArrowStates(swiper);
     }
+    if (this.newsMedia && this.newsMedia.length > 0 && !this.carouselInitialized) {
+      this.news();
+      this.carouselInitialized = true;
+    }
+
   }
 
   toggleReadMore(): void {
@@ -484,10 +513,15 @@ export class HomeComponent {
   goToNewsSlide(index: number) {
     this.currentNewsIndex = index;
     $(this.newsMediaCarousel.nativeElement).trigger('to.owl.carousel', [index, 300]);
+    console.log('Current News Index:', this.currentNewsIndex);
+    
+    
   }
   goToBlogSlide(index: number) {
     this.currentBlogIndex = index;
     $(this.blogCarousel.nativeElement).trigger('to.owl.carousel', [index, 300]);
+   // console.log('Current Blog Index:', this.currentBlogIndex);
+    
   }
 
   prev() {
@@ -670,7 +704,7 @@ export class HomeComponent {
       loop: true,
       margin: 15,
       nav: false,
-      dots: false, // Custom dots
+      dots: false,
       autoplay: true,
       autoplayTimeout: 3000,
       autoplayHoverPause: true,
@@ -680,11 +714,10 @@ export class HomeComponent {
         992: { items: 3 }
       }
     });
-
-    // ✅ Update dot when auto-slide changes
     newsowl.on('changed.owl.carousel', (event: any) => {
-      let realIndex = event.item.index - event.relatedTarget._clones.length / 2;
+      const realIndex = event.item.index - event.relatedTarget._clones.length / 2;
       this.currentNewsIndex = (realIndex + this.totalNewsSlides) % this.totalNewsSlides;
+      this.cdr.detectChanges(); // ✅ Force Angular to update view
     });
 
   }
@@ -733,5 +766,12 @@ export class HomeComponent {
         console.error('Error:', err);
       }
     );
+  }
+  goToMediaDetails(obj: any) {
+    this.router.navigate(['/news-media-details'], {
+      queryParams: {
+        selected_obj: JSON.stringify(obj)
+      }
+    });
   }
 }

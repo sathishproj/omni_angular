@@ -38,6 +38,7 @@ import { DoctorDetailsComponent } from './doctor-details/doctor-details.componen
 import { ThankYouComponent } from './thank-you/thank-you.component';
 import { FixedSurgeryDetailsComponent } from './fixed-surgery-details/fixed-surgery-details.component';
 import { OurEmpanelmentComponent } from './our-empanelment/our-empanelment.component';
+import { BlogDetailsDataComponent } from './blog-details-data/blog-details-data.component';
 
 @NgModule({
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
@@ -63,6 +64,7 @@ import { OurEmpanelmentComponent } from './our-empanelment/our-empanelment.compo
     CareersComponent,
     FeedbackComponent,
     BlogDetailsComponent,
+    BlogDetailsDataComponent,
     NewsMediaDetailsComponent,
     BookAnAppointmentComponent,
     // FixedSurgicalPackagesComponent,

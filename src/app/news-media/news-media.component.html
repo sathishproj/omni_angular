@@ -37,39 +37,41 @@
       <ng-container *ngIf="media_type==2">
         <div class="container py-4">
           <div class="row g-4">
-            <div class="col-12 col-sm-6 col-lg-3" *ngFor="let testimonial of testimonials; let idx = index">
-              <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden position-relative">
-        
-                <!-- Thumbnail with Play Button -->
-                <div *ngIf="!testimonial.videoPlayed" class="video-thumbnail" (click)="playVideo(idx)">
-                  <img
-                    [src]="'https://img.youtube.com/vi/' + testimonial.thumbnailUrl + '/hqdefault.jpg'"
-                    class="w-100 h-100 object-fit-cover"
-                    [alt]="testimonial.name" />
-                  <div class="play-button">▶</div>
-                </div>
-        
-                <!-- YouTube Video Embed (Only when Played) -->
-                <div *ngIf="testimonial.videoPlayed" class="ratio ratio-16x9">
-                  <iframe
-                    class="w-100 h-100 border-0"
-                    [src]="sanitizer.bypassSecurityTrustResourceUrl(getUnmutedVideoUrl(testimonial.videoUrl))"
-                    allow="autoplay; encrypted-media"
-                    allowfullscreen>
-                  </iframe>
-                </div>
-        
-                <!-- Content -->
-                <div class="card-body">
-                  <h6 class="card-title mb-1">{{ testimonial.name }}</h6>
-                  <small class="text-muted">{{ testimonial.profession }}</small>
-                  <p class="card-text mt-2">{{ testimonial.text }}</p>
-                </div>
-                <div class="card-footer text-muted small">
-                  {{ testimonial.date }}
-                </div>
-              </div>
-            </div>
+<div class="col-12 col-sm-6 col-lg-3" *ngFor="let testimonial of testimonials; let idx = index">
+                      <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden position-relative">
+
+                        <!-- Thumbnail with Play Button -->
+                        <div *ngIf="!testimonial.videoPlayed" class="video-thumbnail" (click)="playVideo(idx)">
+                          <img [src]="'https://img.youtube.com/vi/' + testimonial.thumbnailUrl + '/hqdefault.jpg'"
+                            class="w-100 h-100 object-fit-cover" [alt]="testimonial.name" />
+                          <div class="play-button">▶</div>
+                        </div>
+
+                        <!-- YouTube Video Embed (Only when Played) -->
+                        <div *ngIf="testimonial.videoPlayed" class="ratio ratio-16x9">
+                          <iframe class="w-100 h-100 border-0"
+                            [src]="sanitizer.bypassSecurityTrustResourceUrl(getUnmutedVideoUrl(testimonial.videoUrl))"
+                            allow="autoplay; encrypted-media" allowfullscreen>
+                          </iframe>
+                        </div>
+
+                        <!-- Content -->
+                        <div class="card-body">
+                          <h6 class="card-title mb-1">{{ testimonial.name }}</h6>
+                          <small class="text-muted">{{ testimonial.profession }}</small>
+                          <p class="card-text mt-2">{{ testimonial.text }}</p>
+                        </div>
+                        <div class="card-footer text-muted small">
+                          {{ testimonial.date }}
+                        </div>
+                      </div>
+                    </div>
+
+
+
+
+
+          
           </div>
         </div>
       </ng-container>
