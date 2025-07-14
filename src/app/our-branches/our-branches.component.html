@@ -13,12 +13,47 @@
             </div>
             <div class="col-md-8">
               <h5 class="text-primary fw-bold mt-lg-4">{{getting_location}}</h5>
-              <p class="small text-muted">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sodales purus et sapien facilisis, sed
-                pharetra risus faucibus.
+              <p class="small text-muted" *ngIf="getting_location=='Kothapet'">
+                Located in the heart of Hyderabad, OMNI Hospitals, Kothapet is a trusted multi-specialty healthcare
+                destination offering comprehensive medical services under one roof. With a commitment to compassionate
+                care and clinical excellence, this branch is equipped with advanced infrastructure and highly
+                experienced specialists across departments.
               </p>
-              <p class="small text-muted">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis molestias deleniti!
+              <p class="small text-muted" *ngIf="getting_location=='Kothapet'">
+                Whether it’s routine health concerns or complex treatments, OMNI Hospitals, Kothapet ensures
+                personalized attention and quality care, making it a preferred choice for families in the region.
+              </p>
+              <p class="small text-muted" *ngIf="getting_location=='Giggles Vizag'">
+                Giggles by OMNI is a dedicated mother & child hospital in Visakhapatnam, designed to provide world-class
+                maternity, gynecology, neonatal, pediatric, and fertility services. With expert obstetricians,
+                neonatologists, and a warm, family-friendly environment, Giggles ensures comprehensive care for mothers
+                and newborns. The facility combines clinical excellence with compassionate support for every stage of
+                motherhood.
+              </p>
+              <p class="small text-muted" *ngIf="getting_location=='Kurnool'">
+                OMNI Hospitals Kurnool serves as a critical healthcare provider for the Rayalaseema region. This
+                multi-specialty unit offers high-quality medical services across departments like General Medicine,
+                Pediatrics, Surgery, Orthopedics, and more. With a patient-first approach and modern medical facilities,
+                OMNI Kurnool is committed to delivering affordable and reliable care to the local community.
+              </p>
+              <p class="small text-muted" *ngIf="getting_location=='UDAI OMNI - Nampally'">
+                Udai OMNI Hospital in Nampally, Hyderabad, is a renowned center for Orthopedics, Joint Replacement,
+                Spine Surgery, and Trauma Care. With a legacy of excellence, this unit is led by some of the most
+                respected orthopedic surgeons in South India. It is known for delivering advanced surgical outcomes
+                using minimally invasive techniques and personalized rehabilitation programs.
+              </p>
+              <p class="small text-muted" *ngIf="getting_location=='Vizag'">
+                OMNI RK Multi Specialty Hospital is a state-of-the-art facility offering advanced tertiary care across
+                major specialties. Backed by experienced consultants and cutting-edge infrastructure, it has become a
+                trusted destination for specialized treatments and surgical procedures. With a strong focus on patient
+                satisfaction, OMNI RK is committed to accessible and ethical healthcare delivery.
+              </p>
+              <p class="small text-muted" *ngIf="getting_location=='Kukatpally'">
+                OMNI Hospitals, Kukatpally is a leading multi-specialty hospital. known for its excellence in patient
+                care and clinical expertise. With NABH accreditation and a team of renowned doctors, this unit offers
+                advanced diagnostic and treatment facilities across specialties like Cardiology, Neurology,
+                Gastroenterology, Orthopedics, and more. Conveniently located and supported by a dedicated staff, OMNI
+                Kukatpally continues to set new benchmarks in quality healthcare for the region.
               </p>
               <div class="col-md-3 p-0 m-0" (click)="openDirections(getting_location)"
                 *ngIf="(getting_location != 'Vizag' || '')">
