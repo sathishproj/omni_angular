@@ -856,49 +856,49 @@ export class BlogsComponent {
       link: "9-page"
     },
     {
-      image: "assets/blogs/obesity_symptoms_causes.jpg",
+      image: "assets/blogs_main/obesity_symptoms_causes.jpg",
       category_name: "Endocrinology",
       title: "Obesity – Symptoms & Causes",
       description: "Obesity Overview Obesity is a common condition characterized by excessive body mass. It is often a long-term or chronic health condition that progresses over time. Having excessive body fat may deteriorate health greatly and increase the risk of many health conditions, including high blood sugar and pressure, heart diseases, etc. It is possible to improve",
       date: "March 4, 2024",
       link: "10-page"
     }, {
-      image: "assets/blogs/thyroid_what_types_causes_symptoms.webp",
+      image: "assets/blogs_main/thyroid_what_types_causes_symptoms.jpg",
       category_name: "Endocrinology",
       title: "Thyroid: What it is, Types, Causes & Symptoms",
       description: "Introduction The thyroid gland is an essential endocrine gland in the body that produces and secretes hormones responsible for many crucial functions in the body, particularly the metabolism and energy utilisation aspects. Having more or less than the normal amount of thyroid hormones can disrupt such processes in the body, leading to appearance of adverse",
       date: "January 17, 2024",
       link: "12-page"
     }, {
-      image: "assets/blogs/importance_regular_checkups.webp",
+      image: "assets/blogs_main/importance_regular_checkups.jpg",
       category_name: "Infectious Diseases",
       title: "The Importance of Regular Health Check-ups",
       description: "In this fast-moving world, it is normal to be caught up in the whirlwind of life and forget about health. However, regular health checkups are important in maintaining good health and preventing potential health issues early enough. This blog delves into the significance of standard medical examinations, individuals who require them, what these examinations involve,",
       date: "February 6, 2024",
       link: "11-page"
     }, {
-      image: "assets/blogs/mental_health_awareness.jpg",
+      image: "assets/blogs_main/mental_health_awareness.jpg",
       category_name: "Infectious Diseases",
       title: "Mental Health Awareness",
       description: "What is Mental Health Awareness? Mental health awareness refers to efforts focused on building collective understanding regarding emotional, psychological, and social well-being in human beings. It involves disseminating helpful information to dispel myths and stereotypes surrounding mental health conditions. The goal is to create more compassionate, supportive communities for those managing mental health concerns. Ideally,",
       date: "December 22, 2023",
       link: "12-page"
     }, {
-      image: "assets/blogs/healthy_living_nutrition.jpg",
+      image: "assets/blogs_main/healthy_living_nutrition.jpg",
       category_name: "General Health & Wellness",
       title: "Healthy Living and Nutrition",
       description: "Introduction of Healthy Lifestyle: Living a healthy life remains essential for everyone who seeks a high quality of life. Eating right, being active, and managing stress positively affect our health. We can significantly minimise the risks for various chronic diseases, keep fit, feel fresher and live longer if we are smart about our choices and",
       date: "December 20, 2023",
       link: "12-page"
     }, {
-      image: "assets/blogs/rheumatoid_arthritis.webp",
+      image: "assets/blogs_main/rheumatoid_arthritis.jpg",
       category_name: "Rheumatology",
       title: "Rheumatoid Arthritis: Symptoms, Diagnosis, and Treatment",
       description: "Rheumatoid Arthritis (RA) is a complex and debilitating autoimmune disease that affects millions of people worldwide. The main characteristic of rheumatoid arthritis is the body’s immune system accidentally attacking healthy cells, leading to inflammation (painful swelling) in the areas of the body affected. This chronic inflammatory condition can result in severe joint damage, pain, and",
       date: "November 11, 2023",
       link: "13-page"
     }, {
-      image: "assets/blogs/signs_symptoms_copper_deficiency.jpg",
+      image: "assets/blogs_main/signs_symptoms_copper_deficiency.jpg",
       category_name: "Nutritional Health",
       title: "9 Signs and Symptoms of Copper Deficiency",
       description: "Copper is an important mineral that promotes skeletal health, as well as nerve and bone function. However, a shortage of copper content in the human body can lead to severe discomfort and health issues. Copper plays a crucial role in the production of haemoglobin and red blood cells, in addition to aiding the efficient utilisation",
