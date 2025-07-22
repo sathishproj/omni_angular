@@ -2,10 +2,10 @@
   background-color: #f2f9fd !important;
   background: #f2f9fd !important;
 }
-.card-img-top {
+/* .card-img-top {
   height: 180px;
   object-fit: cover;
-}
+} */
 
 .card-body {
   padding: 1rem 1.25rem;

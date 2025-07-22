@@ -3,11 +3,10 @@
     <section class="container py-5">
         <div class="row g-4">
             <div>
-            <!-- <div class="col-12 col-md-8 col-lg-9"> -->
+                <!-- <div class="col-12 col-md-8 col-lg-9"> -->
                 <h1 class="main_title">{{ selectedCategory.title }}</h1>
                 <div class="article-thumbnail">
                     <img [src]="selectedCategory.img" class="card-img-top" alt="blog image">
-    
                 </div>
                 <div class="article-content">
                     <div class="margin-top-20">
@@ -107,7 +106,6 @@
                         <div class="card-body">
                             <p class="card-text m-0" [innerHTML]="selectedCategory.intro"></p>
                         </div>
-    
                         <ng-container *ngFor="let section of selectedCategory.sections">
                             <h2>{{section.heading}}</h2>
                             <img *ngIf="section.img" [src]="section.img" alt="">
@@ -116,40 +114,116 @@
                                 <h3 class="subsection_heading" [innerHTML]="subsection.subheading"></h3>
                                 <p [innerHTML]="subsection.content"></p>
                                 <img *ngIf="subsection.img" [src]="subsection.img" alt="">
-                                <p *ngIf="subsection.content_2" class="pt-4 mt-2" [innerHTML]="subsection.content_2"></p>
+                                <p *ngIf="subsection.content_2" class="pt-4 mt-2" [innerHTML]="subsection.content_2">
+                                </p>
                             </ng-container>
                         </ng-container>
                     </div>
                 </div>
-              <section class="related-posts-wrapper py-4">
-      <div class="container">
-        <h3 class="widget-title mb-4 text-primary fw-bold">Related Blogs</h3>
-        <div class="row g-4">
-          <!-- Post 1 -->
-           <ng-container *ngFor="let relatedBlog of selectedCategory.related_blogs">
-               <div class="col-md-6 col-lg-6">
-                 <div class="d-flex">
-                   <div class="flex-shrink-0" style="width: 100px; height: 100px; background: url({{relatedBlog.img}}) center center / cover no-repeat;"></div>
-                   <div class="ms-3 d-flex flex-column justify-content-center">
-                     <h6 class="mb-1">{{relatedBlog.title}}</h6>
-                     <a (click)="this.getBlogsDetails(relatedBlog['title']);" class="text-primary text-decoration-underline small">READ MORE</a>
-                   </div>
-                 </div>
-               </div>
-           </ng-container>
-        </div>
-      </div>
-    </section>
-    
+                <section class="related-posts-wrapper py-4">
+                    <div class="container">
+                        <h3 class="widget-title mb-4 text-primary fw-bold">Related Blogs</h3>
+                        <div class="row g-4">
+                            <!-- Post 1 -->
+                            <ng-container *ngIf="selectedCategory">
+                                <div class="col-xs-12 col-sm-8 col-md-8 article-content single-article-content">
+                                    <div>
+                                        <h1>{{ selectedCategory.title }}</h1>
+                                        <img class="blog_image py-3"
+                                            [src]="selectedCategory.img || 'assets/blogs/The_Science_Behind_Sleep_Brain_Health_scaled.jpg'"
+                                            alt="{{ selectedCategory.title }}" />
+                                    </div>
+                                    <ng-container *ngFor="let section of selectedCategory.sections">
+                                        <div>
+                                            <h2 *ngIf="section?.heading" [innerHTML]="section?.heading"></h2>
+                                            <h3 class="pt-2" *ngIf="section?.subheading"
+                                                [innerHTML]="section?.subheading"></h3>
+                                            <p [innerHTML]="para" *ngFor="let para of section.paragraphs"></p>
+                                            <ng-container *ngFor="let subsec of section.subsections">
+                                                <h3>{{subsec.subheading}}</h3>
+                                                <h5 [innerHTML]="subsec.heading" *ngIf="subsec.heading"></h5>
+                                                <p [innerHTML]="seb_para_desc"
+                                                    *ngFor="let seb_para_desc of subsec.subheading_desc"></p>
+                                                <p [innerHTML]="para" *ngFor="let para of subsec.paragraphs"></p>
+
+
+                                                <ul>
+                                                    <li [innerHTML]="list" *ngFor="let list of subsec.list"></li>
+                                                </ul>
+                                                <p><span *ngFor="let subpara of subsec.subpara"
+                                                        [innerHtml]="subpara"></span></p>
+                                            </ng-container>
+                                            <!-- Hypertension: The Silent Killer – Unveiling the Dangers and Protecting Your Health -->
+                                            <ng-container *ngIf="section.tablar_format">
+                                                <table>
+                                                    <thead>
+                                                        <tr>
+                                                            <th>Blood Pressure Category</th>
+                                                            <th>Systolic Pressure (mmHg)</th>
+                                                            <th>and/or</th>
+                                                            <th>Diastolic Pressure (mmHg)</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr *ngFor="let row of section.tablar_format">
+                                                            <td>{{ row.category }}</td>
+                                                            <td>{{ row.systolic }}</td>
+                                                            <td>{{ row.condition }}</td>
+                                                            <td>{{ row.diastolic }}</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </ng-container>
+
+                                            <ul [class.no-marker]="section?.dot_show_dot">
+                                                <li [innerHTML]="list" *ngFor="let list of section.list"></li>
+                                            </ul>
+                                            <p><span *ngFor="let subpara of section.subpara"
+                                                    [innerHTML]="subpara"></span></p>
+                                        </div>
+                                    </ng-container>
+                                    <section class="related-posts-wrapper py-4">
+                                        <div class="container">
+                                            <h3 class="widget-title mb-4 fw-bold blue_heading">Related Blogs</h3>
+                                            <div class="row g-4">
+                                                <!-- Post 1 -->
+                                                <ng-container
+                                                    *ngFor="let relatedBlog of selectedCategory.related_blogs">
+                                                    <div class="col-md-6 col-lg-6">
+                                                        <div class="d-flex">
+                                                            <div class="flex-shrink-0"
+                                                                style="width: 100px; height: 100px; background: url({{relatedBlog.img}}) center center / cover no-repeat;">
+                                                            </div>
+                                                            <div class="ms-3 d-flex flex-column justify-content-center">
+                                                                <h6 class="mb-1">{{relatedBlog.title}}</h6>
+                                                                <a (click)="this.getBlogsDetails(relatedBlog['title']);"
+                                                                    class="text-primary text-decoration-underline small">READ
+                                                                    MORE</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </ng-container>
+                                            </div>
+                                        </div>
+                                    </section>
+                                </div>
+                                <div class="col-xs-12 col-sm-4 col-md-4">
+                                </div>
+                            </ng-container>
+                        </div>
+                    </div>
+                </section>
+
             </div>
-    
+
             <div class="col-12 col-md-4 col-lg-3" *ngIf="false">
                 <div class="sidebar m-0">
                     <h4 class="sidebar-title">Choose Categories</h4>
                     <div class="category-container">
                         <ul class="category-list">
-                            <li *ngFor="let category of allCategoriesBlogs" [class.active]="category === selectedCategory"
-                                (click)="selectCategory(category)" class="category-item">
+                            <li *ngFor="let category of allCategoriesBlogs"
+                                [class.active]="category === selectedCategory" (click)="selectCategory(category)"
+                                class="category-item">
                                 <span>{{ category | titlecase }}</span>
                             </li>
                         </ul>
@@ -157,7 +231,7 @@
                 </div>
             </div>
         </div>
-    
+
     </section>
 </section>
 
