@@ -848,7 +848,7 @@ export class BlogsComponent {
       link: "2-page"
     },
     {
-      image: "assets/blogs/vascular_surgery.jpg",
+      image: "assets/blogs_main/vascular_surgery.jpg",
       category_name: "Vascular Surgery",
       title: "What is Vascular Surgery? Early Detection and Treatment Options",
       description: "Introduction Vascular surgery refers to a particular subset of surgical procedures that focus on treating conditions and disorders related to the blood vessels in the body. It is an intricate surgery that targets the arteries, veins, and lymphatic vessels to restore blood flow and function, thus enhancing the patient’s quality of life. Vascular surgery may",
