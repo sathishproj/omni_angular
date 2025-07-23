@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
+import { OurSpecialitiesService } from '../our-specialities/our-specialities.service';
 
 @Component({
   selector: 'app-our-specialities-details',
@@ -7,6 +8,7 @@ import { ActivatedRoute } from '@angular/router';
   styleUrls: ['./our-specialities-details.component.css']
 })
 export class OurSpecialitiesDetailsComponent {
+  specialties: any[] = [];
   selectedDepartment: any = {};
   selected_dep: string = '';
   departmentName: string = '';
@@ -83,26 +85,32 @@ export class OurSpecialitiesDetailsComponent {
   selectedLocation = '';
   filteredDoctors = [...this.doctors];
   // selectedLocation = this.locations[0];
-  constructor(private activated_routes: ActivatedRoute,
+  constructor(private activated_routes: ActivatedRoute, private specialitiesService: OurSpecialitiesService
   ) {
     this.activatedRoutesData();
   }
 
   ngOnInit() {
     window.scrollTo(0, 0)
+    this.getAllSpecialities();
   }
 
   activatedRoutesData() {
-    this.activated_routes.queryParams.subscribe(res => {
-      console.log(res, 'params...');
+    this.activated_routes.queryParams.subscribe(params => {
+      console.log(params, 'params...');
+      this.departmentName = params['selected_speciality'] || 'N/A';
 
-      try {
-        this.selectedDepartment = res['selected_obj'] ? JSON.parse(res['selected_obj']) : {};
-        console.log(this.selectedDepartment, 'selectedDepartment...');
-      } catch (err) {
-        this.selectedDepartment = {};
-        console.error('Failed to parse selected_obj:', err);
+      if (this.specialties?.length) {
+        this.setSelectedDepartmentByName(this.departmentName);
       }
+      // console.log(res, 'params...');
+      // try {
+      //   this.selectedDepartment = res['selected_obj'] ? JSON.parse(res['selected_obj']) : {};
+      //   console.log(this.selectedDepartment, 'selectedDepartment...');
+      // } catch (err) {
+      //   this.selectedDepartment = {};
+      //   console.error('Failed to parse selected_obj:', err);
+      // }
 
       this.selected_dep = this.selectedDepartment._id || '';
       this.departmentName = this.selectedDepartment.name || 'N/A';
@@ -110,6 +118,14 @@ export class OurSpecialitiesDetailsComponent {
       console.log(this.departmentName, 'departmentName...');
       this.filterDoctors();  // call filter immediately
     });
+  }
+
+  setSelectedDepartmentByName(name: string) {
+    const matched = this.specialties.find(dep => dep.name?.toLowerCase() === name?.toLowerCase());
+    this.selectedDepartment = matched || {};
+    this.selected_dep = matched?._id || '';
+    console.log(this.selectedDepartment, 'matched department...');
+    this.filterDoctors();  // apply filtering logic
   }
 
 
@@ -120,8 +136,9 @@ export class OurSpecialitiesDetailsComponent {
   }
 
   getDepartmentName(): string {
-    return this.selectedDepartment?.name || 'N/A';
+    return this.selectedDepartment?.name || '';
   }
+
 
 
   filterDoctors(): void {
@@ -144,6 +161,18 @@ export class OurSpecialitiesDetailsComponent {
       const matchLocation = !location || doctor.location === location;
       return matchName && matchLocation;
     });
+  }
+
+  getAllSpecialities() {
+    this.specialitiesService.getAllSpecialities().subscribe(
+      res => {
+        this.specialties = res?.SpecialtyData || [];
+        this.activatedRoutesData();
+      },
+      err => {
+        console.error('Error:', err);
+      }
+    );
   }
 
 }

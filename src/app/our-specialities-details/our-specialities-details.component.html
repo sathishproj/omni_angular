@@ -41,14 +41,6 @@
               <input type="text" class="form-control floating-input" [value]="getDepartmentName()" readonly>
             </div>
 
-            <!-- <div class="mb-3 position-relative">
-                            <select class="form-select floating-input" (change)="onLocationChange($event)" required>
-                                <option value="" disabled selected>Select Location</option>
-                                <option *ngFor="let location of locations" [value]="location.id">{{ location.name }}
-                                </option>
-                            </select>
-                        </div> -->
-
             <!-- Centered Submit Button -->
           </form>
           <div class="text-center w-100 my-4">
@@ -66,15 +58,6 @@
     <div class="row">
       <!-- Doctor Cards (Scrollable Section) -->
       <div class="col-md-8 col-12 no-scrollbar" style="max-height: calc(100vh - 40px); overflow-y: scroll;">
-        <!-- <div *ngIf="searchName && selectedLocation">
-              <h5 class="mb-3">Showing results for "{{ searchName }}" in "{{ selectedLocation }}"</h5>
-            </div>
-            <div *ngIf="searchName && !selectedLocation">
-              <h5 class="mb-3">Showing results for Doctor "{{ searchName }}"</h5>
-            </div>
-            <div *ngIf="!searchName && selectedLocation">
-              <h5 class="mb-3">Showing Doctors in "{{ selectedLocation }}"</h5>
-            </div> -->
         <div class="row d-flex align-items-center justify-content-center gap-3 padding_none">
           <div class="col-lg-4 col-md-6 col-sm-6 col-12 board_container mt-3 mt-lg-0 mt-md-0"
             *ngFor="let doctor of filteredDoctors">
@@ -108,29 +91,6 @@
         <div class="card mt-4 p-4 border border-dark rounded-4 shadow-sm">
           <h5 class="text-primary fw-bold">{{dep['name']}}</h5>
           <p class="text-muted small">{{dep['package_info']}}</p>
-          <!-- <p class="text-muted small">
-            Why do we use it?
-            It is a long established fact that a reader will be distracted by the readable content of a page when
-            looking at its
-            layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as
-            opposed to
-            using 'Content here, content here', making it look like readable English. Many desktop publishing packages
-            and web
-            page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover
-            many web
-            sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes
-            on
-            purpose (injected humour and the like).
-          </p>
-          <p class="text-muted small">
-            Why do we use it?
-            It is a long established fact that a reader will be distracted by the readable content of a page when
-            looking at its
-            layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as
-            opposed to
-            using 'Content here, content here', making it look like readable English. Many desktop publishing packages
-          </p> -->
-
         </div>
       </div>
     </div>

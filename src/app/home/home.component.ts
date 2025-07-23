@@ -43,7 +43,7 @@ export class HomeComponent {
   showmoreactive_one: boolean = false;
   startIndex = 0;
   currentIndex = 0;
-  currentNewsIndex:number = 0;
+  currentNewsIndex: number = 0;
   currentBlogIndex = 0;
   totalItems: number = 0;
   prevBtn!: HTMLElement | null;
@@ -137,7 +137,7 @@ export class HomeComponent {
   ];
 
 
-  totalNewsSlides: number= 0;
+  totalNewsSlides: number = 0;
   hoveredCard = '';
 
   testimonials = [
@@ -514,14 +514,14 @@ export class HomeComponent {
     this.currentNewsIndex = index;
     $(this.newsMediaCarousel.nativeElement).trigger('to.owl.carousel', [index, 300]);
     console.log('Current News Index:', this.currentNewsIndex);
-    
-    
+
+
   }
   goToBlogSlide(index: number) {
     this.currentBlogIndex = index;
     $(this.blogCarousel.nativeElement).trigger('to.owl.carousel', [index, 300]);
-   // console.log('Current Blog Index:', this.currentBlogIndex);
-    
+    // console.log('Current Blog Index:', this.currentBlogIndex);
+
   }
 
   prev() {
@@ -549,22 +549,20 @@ export class HomeComponent {
   }
 
 
-  goToDetails(id: number) {
-    this.router.navigate(['/our-specialities'], {
+  goToDetails(speciality: string) {
+    this.router.navigate(['/our-specialities-details'], {
       queryParams: {
-        selected_Id: id,
+        selected_speciality: speciality
       }
     });
   }
 
-  onClickTechno() {
-    this.router.navigate(['/technologies']).then(success => {
-      if (success) {
-        console.log('Navigation to technologies successful');
-      } else {
-        console.log('Navigation failed');
+  onClickTechno(technology: string) {
+    this.router.navigate(['/technologies-details'], {
+      queryParams: {
+        selected_tech: technology
       }
-    }).catch(error => console.error('Navigation error:', error));
+    });
   }
 
   onNewsCLick() {

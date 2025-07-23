@@ -40,11 +40,10 @@ export class OurSpecialitiesComponent {
       : this.specialties.filter(s => s.location.includes(location));
   }
 
-  goToDetails(obj: any) {
-    console.log('obj..', obj);
+  goToDetails(speciality: string) {
     this.router.navigate(['/our-specialities-details'], {
       queryParams: {
-        selected_obj: JSON.stringify(obj)
+        selected_speciality: speciality
       }
     });
 
