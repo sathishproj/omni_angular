@@ -406,7 +406,7 @@ export class BlogsComponent {
       link: "15-page"
     },
     {
-      image: "",
+      image: "assets/blogs_main/know_about_shoulder_impingement.jpeg",
       category_name: "Orthopedics",
       title: "All You Need To Know About Shoulder Impingement",
       description: "Shoulder impingement is usually a reason for shoulder pain. A rotator cuff connects the upper arm bone and shoulder along with tendons. The acromion, present at the top of the shoulder, is where the rotator cuff is. If there is a shoulder impingement, your rotator cuff will snag or rub on the acromion. The area",
@@ -534,7 +534,7 @@ export class BlogsComponent {
       link: "33-page"
     },
     {
-      image: "assets/blogs_main/Joint Replacement Surgery – Hip & Knee",
+      image: "assets/blogs_main/joint_replacement_surgery_hip_knee.jpg",
       category_name: "Orthopedics",
       title: "Joint Replacement Surgery – Hip & Knee",
       description: "By Dr. Udai Prakash Dr.Udai Prakash is a consultant orthopedic and joint replacement surgeon at Udai Clinic Orthopedic Centre,Hyderabad.He holds",
@@ -690,7 +690,7 @@ export class BlogsComponent {
       link: "23-page"
     },
     {
-      image: "assets/blogs_mainogs/smoking_covid_ninteen.jpg",
+      image: "assets/blogs_main/smoking_covid_ninteen.jpg",
       category_name: "Pulmonology",
       title: "Smoking & COVID-19",
       description: "As COVID-19 continues to progress, questions are arising about the relationship between smoking and the virus, particularly if continuing to smoke makes you more likely to get COVID-19.   Are people who smoke at more risk from COVID-19? Yes, if you smoke and get the COVID-19 virus, you increase your risk of developing more severe",
@@ -1088,7 +1088,7 @@ export class BlogsComponent {
     // ************** Nephrologist ****************
 
     {
-      image: 'assets/blogs_main/',
+      image: 'assets/blogs_main/step_by_step_chronic_kidney_disease.jpeg',
       category_name: 'Nephrology',
       title: 'Step-by-Step Guide to Managing Chronic Kidney Disease (CKD)',
       description: 'Chronic Kidney Disease (CKD) is a progressive condition where the kidneys gradually lose their ability to function over time. It affects millions of people worldwide and if left unmanaged, CKD can lead to kidney failure, requiring dialysis or a kidney transplant. Early detection and effective management can slow the progression of CKD, improve quality of',
@@ -1885,7 +1885,7 @@ export class BlogsComponent {
       link: "-page"
     },
     {
-      image: "assets/blogs/cme_kurnool_ima.jpg",
+      image: "assets/blogs_main/cme_kurnool_ima.jpeg",
       category_name: "Others",
       title: "Dr Udai Prakash at the Intermediate Instructional Course on Total Hip Replacement, Oct 2015",
       description: "Tips for a healthy back by Dr Raghava Mulukutla Advice on ‘What a person needs to do to maintain a",

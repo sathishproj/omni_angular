@@ -639,7 +639,8 @@
         ],
         "profile": "assets/kukatpally_doctors_profiles/padmaja_subramanium.png",
         "education": [
-          ""
+          "MBBS Andhra Medical College Andhra University",
+          "DGO King George Hospital attached to Andhra medical college NTR University"
         ],
         "area_expertise": [
           "ERCP (Endoscopic Retrograde Cholangiopancreatography)",
@@ -655,27 +656,734 @@
           "Management of acute and chronic pancreatitis & complications"
         ],
         "fellowships": "",
-        "availability": "9AM - 5PM"
+        "availability": "9AM - 5PM",
+        "publications": ""
       },
       {
         "name": "Dr. Pramod Kumar Rao T",
         "qualification": [
-          "MD, DNB (medicine), DM Cardiology"
+          "MD, DNB (medicine),",
+          "DM Cardiology"
         ],
         "depertment": "Cardiology",
         "specialization": "Cardiologist",
         "work_location": "kukatpally",
         "experience": "18 yrs",
-        "bio": "Dr. Pramod Kumar Rao is a Cardiologist and Interventional Cardiologist in Hyderabad and has an experience of 10 years in these fields. He completed MBBS from K.M.C in 2001, MD – General Medicine from Gandhi Medical College, Hyderabad in 2005 and DM – Cardiology from Sri Venkateswara Institute of Medical Sciences (SVIMS), Tirupati in 2008.",
+        "bio": [
+          "Dr. Pramod Kumar Rao is a Cardiologist and Interventional Cardiologist in Hyderabad and has an experience of 10 years in these fields. He completed MBBS from K.M.C in 2001, MD – General Medicine from Gandhi Medical College, Hyderabad in 2005 and DM – Cardiology from Sri Venkateswara Institute of Medical Sciences (SVIMS), Tirupati in 2008."
+        ],
+        "awards": [
+          "Gold Medal in Pharmacology -KMC, Gold Medal in Medicine – NTR UHS",
+          " Shanthi Ayyangar Gold Medal- NTR UHS",
+          " AV Gandhi Award in Cardiology"
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/pramod_kumar_rao.png",
+        "education": [
+          "MBBS- Kasturba Medical College",
+          "MD - Gandhi Medical College",
+          "DM - Sri Venkateswara Institute Of Medical Sciences (SVIMS), Tirupati"
+        ],
+        "area_expertise": [
+          "Sr. Interventional Cardiologist",
+          "Specialist in Transradial",
+          "Interventions",
+          "Primary Angioplasty",
+          "Devices",
+          "ICDS & CRTD",
+          "Peripheral Interventional Carotid /",
+          "Renal Angioplasty",
+          "Baloon Angioplasty Procedures"
+        ],
+        "fellowships": "",
+        "availability": "12:30 PM - 5PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr Payal Chitransi",
+        "qualification": [
+          "MBBS, MS-ENT"
+        ],
+        "depertment": "ENT",
+        "specialization": "ENT",
+        "work_location": "kukatpally",
+        "experience": "22 yrs",
+        "bio": [
+          "Dr. Payal Chitranshi is an ENT/ Otorhinolaryngologist in Kukatpally, Hyderabad and has an experience of 11 years in this field. Dr. Payal Chitranshi practices at OMNI Hospitals in Kukatpally, Hyderabad. She completed MBBS from LTMMC Sion Mumbai in 2000 and MS – ENT from LTMMC Sion Mumbai in 2006.",
+          "Some of the services provided by the doctor are: Head and Neck Tumor / Cancer Surgery, Surgery for Snoring, Thyroid Disorder Treatment, Microsurgery of the Larynx and Ear Micro Surgery etc.",
+          "Listen to Dr. Payal Chitransi, ENT Doctor at Omni Hospitals Kukatpally, talk about various ENT issues, their causes and other lesser known facts about the issues regarding ENT."
+        ],
+        "awards": [
+          "IASSACON 2023- 1st price in Quiz"
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/payal_chitransi.png",
+        "education": [
+          "MBBS - Lokmanya Tilak Municipal Medical College, Sion,Mumbai",
+          "ENT - Lokmanya Tilak Municipal Medical College, Sion,Mumbai"
+        ],
+        "area_expertise": [
+          "Microsurgery of the Larynx",
+          "Surgery for Snoring",
+          "Functional Endoscopic",
+          "Sinus Surgery – FESS",
+          "Ear Micro Surgery",
+          "Throat and Voice problems",
+          "Head and Neck Tumor",
+          "Thyroid Disorder Treatment"
+        ],
+        "fellowships": "",
+        "availability": "2PM - 4PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr. Chirra Raveendra Reddy",
+        "qualification": [
+          "MBBS, M.S, MCH"
+        ],
+        "depertment": "Urology",
+        "specialization": "Urology",
+        "work_location": "kukatpally",
+        "experience": "23 yrs",
+        "bio": [
+          "Dr Ravinder Reddy is a Consultant Urologist based in Hyderabad. He holds his expertise in treatment and management of all Urological diseases like; Benign Prostatic Hyperplasia (BPH), Bladder Cancer, Female Urology, Incontinence, Kidney Cancer, Paediatric Urology, Peyronies disease, Prostate Cancer, Recurring Urinary Tract Infection, Renal Transplantation, Sexual Dysfunction, Stone Disease, and Testicular Cancer. He is an experienced doctor and with his knowledge and skills he has treated a number of patients with satisfactory results. Attending workshops and seminars is something which helps him walk hand-in-hand with the new technological advancements in the field of Urology."
+        ],
+        "awards": [
+          "Dr. G.M. Phadke Fellowship of Urology Society of India, 2015",
+          " K.L. Ashok Kumar best moderated Poster Award, south zone urology society, 2014",
+          " IPCA Urosciences Quiz 1st Price - 2015",
+          " Guntur neonephro Society Quiz 1st Prize - 2014"
+        ],
+        "profile": "",
+        "education": [
+          "MBBS - Osmania medical college",
+          "MS - Kakatiya medical college",
+          "M. Ch - Nizams Institute of Medical Sciences"
+        ],
+        "area_expertise": [
+          "Endourology and Andrology",
+          "Renal Stones",
+          "Cysoscope",
+          "Resectoscopy",
+          "Urethrotome",
+          "Ureterorenoscopy",
+          "Laparoscopy Urological surgeries",
+          "Male Sexual Problems",
+          "Minimally Invasive Urology",
+          "Urinary Tract Infection (UTI)",
+          "Vasectomy",
+          "Blood in Urine(Hematuria)",
+          "Male Infertility",
+          "Female Urology",
+          "Uro Oncology",
+          "Pediatric Urology",
+          "Renal transplantation"
+        ],
+        "fellowships": "",
+        "availability": "10AM - 12PM & 4PM - 5PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr S.Kiran",
+        "qualification": [
+          "MBBS, DDVL(Osm),",
+          "DNB (Dermatology),",
+          "MCSEPI, MIAS"
+        ],
+        "depertment": "Dermatology & Cosmetology",
+        "specialization": "Dermatology & Cosmetology",
+        "work_location": "kukatpally",
+        "experience": "23 yrs",
+        "bio": [
+          "Dr. S. Kiran is a skilled Dermatologist with extensive experience in clinical and aesthetic dermatology. He provides specialized care for a range of skin and hair conditions including eczema, acne, psoriasis, vitiligo, and skin allergies. Dr. Kiran is proficient in advanced treatments such as acne scar revision, laser therapy, and effective management of hair loss. He also offers diagnosis and treatment for sexually transmitted skin diseases, ensuring a discreet and comprehensive approach. With a strong focus on personalized care, Dr. Kiran blends clinical expertise with cosmetic precision to help patients achieve healthy, confident skin."
+        ],
+        "awards": [
+          "VAIDYA RATNA AWARD - DERMATOLOGY 2016"
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/S.kiran.png",
+        "education": [
+          "MBBS - Kamineni Institute Of Medical Sciences, Narketpally",
+          "DDVL - Osmania University",
+          "DNB - Osmania medical college, Hyderabad NTR UNIVERSITY OF HEALTH SCIENCES"
+        ],
+        "area_expertise": [
+          "Clinical dermatology",
+          "Eczema acne treatment",
+          "Hair loss",
+          "Allergies",
+          "Acne scar and laser treatment",
+          "Psoriasis treatment",
+          "Vitiligo treatment",
+          "Sexual diseases treatment"
+        ],
+        "fellowships": "",
+        "availability": "4 PM to 5PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr Nagavender Rao M",
+        "qualification": [
+          "MBBS, MD ( General Medicine )"
+        ],
+        "depertment": "General Medicine",
+        "specialization": "General Medicine",
+        "work_location": "kukatpally",
+        "experience": "24 yrs",
+        "bio": [
+          "Dr. Nagavender Rao M is an experienced General Physician with clinical expertise in managing a wide spectrum of acute and chronic medical conditions. His core areas of interest include infectious diseases, pyrexia of unknown origin (PUO), and communicable illnesses. Dr. Nagavender is well-versed in the long-term management of hypertension, diabetes, and thyroid disorders, providing evidence-based care tailored to each patient. He is also trained in handling acute poisoning cases and delivering effective critical care support in complex scenarios. With a thorough and compassionate approach, Dr. Nagavender is committed to accurate diagnosis and holistic treatment for patients across all age groups."
+        ],
         "awards": [
           ""
         ],
-        "profile": "",
+        "profile": "assets/kukatpally_doctors_profiles/nagavender_rao_m.png",
+        "education": [
+          "MBBS - Kakatiya Medical College ( KMC ) Warangal",
+          "NTR University of Health Science",
+          "MD - College: Kasturba Medical College",
+          "Manipal Academy of Higher Education (MAHE) Manipal"
+        ],
+        "area_expertise": [
+          "Infectious diseases",
+          "Pyrexia of unknown origin",
+          "Hypertension diabetes",
+          "Thyroid disorders",
+          "Critical care",
+          "Communicable diseases",
+          "Acute poisoning"
+        ],
+        "fellowships": "",
+        "availability": "9AM - 4PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr. Lokesh Kumar K",
+        "qualification": [
+          "MBBS, MD"
+        ],
+        "depertment": "Psychiatry",
+        "specialization": "PSYCHIATRY",
+        "work_location": "kukatpally",
+        "experience": "14 yrs",
+        "bio": [
+          "Dr. Lokesh Kumar is a Psychiatrist in Miyapur, Hyderabad and has an experience of 4 years in this field. Dr. Lokesh Kumar practices at OMNI Hospitals in Kukatpally, Hyderabad. He completed MBBS from Mamata Medical College, Khammam in 2009 and MD – Psychiatry from Kamineni Institute of Medical Sciences, Narketpally in 2013.",
+          "Some of the services provided by the doctor are: Psychosocial rehabilitation, Mental health, Insanity, Therapy for Austim and Psychotherapy for Couples etc."
+        ],
+        "awards": [
+          "Gold medal for the best paper on Suicide prevention strategies in farmers at State conference in Psychiatry"
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/lokesh_kumar.png",
+        "education": [
+          "MBBS - MAMATHA MEDICAL COLLEGE ",
+          "Mamatha Medical College",
+          "MD - DR NTR UNIVERSITY OF HEALTH SCIENCES",
+          "Kamineni Institute of Medical Sciences, Narketpally"
+        ],
+        "area_expertise": [
+          "Dementia",
+          "Alcohol, nicotine de addiction",
+          "Anger management",
+          "Schizophrenia",
+          "Depression, Mania, other mood disorders",
+          "Phobias",
+          "OCD",
+          "Anxiety disorders",
+          "Stress related disorders",
+          "Sleep & Sexual health issues"
+        ],
+        "fellowships": "Fellowship in Sexual medicine",
+        "availability": "3 PM - 4 PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr. G. UMA SRI",
+        "qualification": [
+          "MBBS DNB Pulmonology"
+        ],
+        "depertment": "Pulmonology",
+        "specialization": "Consultant Interventional Pulmonologist and Sleep Specialist",
+        "work_location": "kukatpally",
+        "experience": "5 yrs",
+        "bio": [
+          "1. DNB Pulmonology from Yashodha Hospitals Malak pet (2016 to 2019)",
+          "2. Presented a Paper in ATS (American Thorasic Society) Sandiego, California in 2018 and recived Student scholar Award",
+          "3. Published a Paper on Disseminated Tuberculosis with severe immune Thrombocytopenia in 2019",
+          "4. Sleep Fellowship from ISDA in 2022",
+          "5. Worked in MANA hospital and other hospitals from 2019 to 2022"
+        ],
+        "awards": [
+          "Student Scholar Award ATS 2018, California.",
+          "Presented more than 15 papers in National and international conferences."
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/g.uma_sri.png",
+        "education": [
+          "MBBS - GSL Medical College - Rajahmundry",
+          "Yashodha Hospitals Malakpet",
+          "National Board of Examinations."
+        ],
+        "area_expertise": [
+          "Allergy, Asthma, COPD, TB, ILD,",
+          "Plueral Diseases,",
+          "Sleep Disorders,",
+          "Bronchoscopy and other Lung Problems."
+        ],
+        "fellowships": "Fellowship in Sleep Medicine",
+        "availability": "2PM - 4PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr. M. Rama Krishna Reddy",
+        "qualification": [
+          "MBBS, DTCD, DNB, FCCP ( USA)"
+        ],
+        "depertment": "Pulmonology",
+        "specialization": "Clinical and Interventional Pulmonologist",
+        "work_location": "kukatpally",
+        "experience": "20 yrs",
+        "bio": [
+          "1. MBBS From Kurnool Medical College (1995 to 2001)",
+          "2. DTCD from SV Medical College Tirupati (2001 to 2003)",
+          "3. DNB from Medicity Hospitals, Hyderabad (2004 to 2006)",
+          "4. Senior Residency from Jipmer Pondicherry (2003)",
+          "5. Presented a Paper in Chest 2006 , Salt Lake City, Uttah, USA, on AE COPD",
+          "6.  2007 to 2012 Sumana Hospital and Narayana Hrudayalaya",
+          "7. 2012 to 2022  HOD of Department of Pulmonology Holistic Hospitals",
+          "8. Managing Director of MANA hospitals from 2017",
+          "9. Professor in  Department of Pulmonology,Mediciti Medical College , Medchal, Ghanapur"
+        ],
+        "awards": [
+          "Best outgoing PG student from Dept of TB chest - SV medical college - 2003 ",
+          "Best Outgoing DNB student from Dept of Pulmonology - Medico - 2006"
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/M.rama_krishna_reddy.png",
+        "education": [
+          "MBBS - Kurnool Medical College,",
+          "DTCD - SV Medical College Tirupati,",
+          "DNB - Medicity Hospitals ",
+          "Senior Residency from Jipmer Pondicherry (2003)",
+          "Presented a Paper in Chest 2006 , Salt Lake City, Uttah, USA, on AE COPD",
+          "MBBS from Dr. NTR health University",
+          "PG from NBE"
+        ],
+        "area_expertise": [
+          "Pulmonology",
+          "Critical care & sleep medicine",
+          "Specialist in Asthma",
+          "Tuberculosis",
+          "Pneumonia",
+          "Pleural effusion",
+          "ILD",
+          "Interventional pulmonologist",
+          "Expert in Rigid Bronchoscopy",
+          "Foreign body removal",
+          "Cryotherapy",
+          "Cryo lung biopsy & other interventions"
+        ],
+        "fellowships": "",
+        "availability": "11AM - 4 PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr. Varaprasad ",
+        "qualification": [
+          "MBBS, DNB( Neurosurgery)"
+        ],
+        "depertment": "Neurosurgeon",
+        "specialization": "Neurosurgeon",
+        "work_location": "kukatpally",
+        "experience": "10 yrs",
+        "bio": [
+          "Dr. Varaprasad has 14+ years of experience. he has expertise in Spine Surgeries like Minimal Invasive",
+          "Surgery, Endoscopic Spine Surgeries & Advanced Spine Surgeries. [OLIF, LLIF, ALIF, PPLIF & Spinal Prosthetic Surgeries]",
+          "Endoscopic, Stereotactic & Functional Neurosurgeries, & Epilepsy Surgeries [Prosthetic Surgeries – Vagus Nerve Stimulation Surgeries]"
+        ],
+        "awards": [
+          "Gold Medal In Pharmcology - 2011"
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          "MBBS- Gandi Medical College",
+          "Dr. NTR University Of Health Sciences",
+          "DNB - Yashoda Hospitals",
+          "National Borad Of Examinations Ministry Of Health Government Of India"
+        ],
+        "area_expertise": [
+          "Minimal Invasive Spine Surgery",
+          "Endoscopic – Neurosurgery",
+          "Pediatric Neurosurgery",
+          "Functional Neurosurgery"
+        ],
+        "fellowships": "",
+        "availability": "9 AM - 4 PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr. Vinay",
+        "qualification": [
+          "MBBS, DNB ( General  Medicine)"
+        ],
+        "depertment": "Diabetology",
+        "specialization": "General Physician & Diabetology",
+        "work_location": "kukatpally",
+        "experience": "15 yrs",
+        "bio": [
+          "Dr. Vinay Kumar, MBBS, DNB, brings over 15 years of expertise as a General Physician and",
+          "Diabetologist. Proficient in managing diverse medical conditions, he specializes in diabetes and",
+          "endocrine disorders. With a focus on personalized care, Dr. Vinay Kumar adeptly handles outpatient and critical care scenarios. His areas of proficiency include hypertension, thyroid disorders, autoimmune diseases, and more. Renowned for his precision and compassionate",
+          "approach, he remains committed to delivering excellence in patient care."
+        ],
+        "awards": [
+          "1. Best Paper presentation Award (General Medicine) at a state level Conference “JAMSHEDPUR LIVE” 2017",
+          "2. Best Paper presentation Award (General Medicine) at the 43nd Annual Conference of TATA MOTORS Hospital, Jamshedpur (2018)",
+          "3. PROFESSOR P V CHALAPATI RAO MEMORIAL AWARD- KIMS, SECUNDERABAD 2021 for Best outgoing resident.",
+          "4. Certificate of Excellence from KIMS, Secunderabad for the frontline work in COVID-19 Pandemic.",
+          "5. Certificate of Excellence from ANBAI, Telangana for outstanding services in COVID-19 Pandemic."
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          "MBBS - Tirunelveli Medical College and Hospital  - Tirunelveli",
+          "DNB - General Medicine - Krishna Institute of Medical Sciences - Secunderabad"
+        ],
+        "area_expertise": [
+          "● Expertise in the management of Diabetes and other Endocrinological disorders",
+          "● Can perform all the medical interventions individually",
+          "● Expertise in PUO and in cases with Diagnostic Dilemma",
+          "In diagnosing and treating",
+          "– Hypertension",
+          "– Diabetes",
+          "– Thyroid Disorders",
+          "– Obesity",
+          "– Unexplained Weight Loss",
+          "– High Cholesterol Disorders",
+          "– Autoimmune Diseases",
+          "– Septic Shock",
+          "– Chronic Kidney Disease",
+          "– Infectious Disease",
+          "– Cardiovascular Diseases",
+          "– Neurological Diseases",
+          "– Critical Illness",
+          "– Gastrointestinal Disorders",
+          "– Human Immunodeficiency Virus (HIV)",
+          "– Metabolic syndromes",
+          "– Polycystic ovary syndrome",
+          "– Hypogonadism",
+          "– Hormonal imbalances",
+          "– Respiratory Infections",
+          "– Allergies"
+        ],
+        "fellowships": ["Fellowship in Diabetology", "Certificate Course in Hypertension"],
+        "availability": "9AM - 5PM",
+        "publications": ""
+      },
+      {
+        "name": "Dr. Tagore Mohan Grandhi",
+        "qualification": [
+          "MBBS, MS, FRCS (UK),",
+          "DLS (France)"
+        ],
+        "depertment": "Surgical Gastroenterology",
+        "specialization": "Gastrointestinal Surgeon General, Bariatric & Minimal Access Surgeon",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
         "area_expertise": [
           ""
         ],
         "fellowships": "",
-        "availability": "12:30 PM - 5PM"
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "",
+        "qualification": [
+          ""
+        ],
+        "depertment": "",
+        "specialization": "",
+        "work_location": "kukatpally",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kukatpally_doctors_profiles/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          ""
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
       }
     ]
   },
