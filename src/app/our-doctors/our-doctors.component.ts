@@ -55,8 +55,13 @@ applyFilters() {
 
 
 
-  goToDoctorDetails() {
-    this.router.navigate(['/doctor-details']);
+  goToDoctorDetails(doctor_name:string) {
+    console.log(doctor_name,'doctor_name...');
+    this.router.navigate(['/doctor-details'], {
+      queryParams: {
+        selected_doctor: doctor_name
+      }
+    });
   }
 
   goToBookAppointment() {

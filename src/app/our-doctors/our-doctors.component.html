@@ -8,27 +8,25 @@
     <div class="container pb-2">
         <div class="row mx-1">
             <div class="col-lg-8 col-12 mb-4">
-                <div *ngFor="let details of doctors; index as i" class="row border-start border-end pt-2"
-                    [ngClass]="{
+                <div *ngFor="let details of doctors; index as i" class="row border-start border-end pt-2" [ngClass]="{
   'border-top border_top_radius pt-4': i === 0,
   'border-bottom border_bottom_radius': i === doctors.length - 1
 }">
 
                     <!-- Doctor Image -->
                     <div class="col-md-3 col-12 d-flex align-items-center justify-content-center mb-3 mb-md-0"
-                        (click)="goToDoctorDetails()">
-                        <img 
-  [src]="details['doctor_profile'] ? details['doctor_profile'] : 'assets/our_doctors/doctor_dummy_image.svg'" 
-  [alt]="details['doctor_name'] || 'Doctor Profile Image'" 
-  class="img-fluid rounded-circle" width="140" height="140">
-                            <!-- <img src="assets/our_doctors/doctor_dummy_image.svg" alt=""> -->
+                        (click)="goToDoctorDetails(details['name'])">
+                        <img [src]="details['profile'] ? details['profile'] : 'assets/our_doctors/doctor_dummy_image.svg'"
+                            [alt]="details['doctor_name'] || 'Doctor Profile Image'" class="img-fluid rounded-circle"
+                            width="140" height="140">
+                        <!-- <img src="assets/our_doctors/doctor_dummy_image.svg" alt=""> -->
                     </div>
 
                     <!-- Doctor Name & Details -->
-                    <div class="col-md-6 col-12 text-center text-md-start" (click)="goToDoctorDetails()">
-                        <h2 class="fs-5 fw-bold">{{details['doctor_name']}}</h2>
-                        <p class="mb-0">{{details['doctor_qualification']}}</p>
-                        <h5 class="fw_normal mt-2">{{details['doctor_designation']}}</h5>
+                    <div class="col-md-6 col-12 text-center text-md-start" (click)="goToDoctorDetails(details['name'])">
+                        <h2 class="fs-5 fw-bold">{{details['name']}}</h2>
+                        <p class="mb-0">{{details['qualification']}}</p>
+                        <h5 class="fw_normal mt-2">{{details['depertment']}}</h5>
                     </div>
 
                     <!-- Doctor Info: Experience, Time, Location, Button -->
@@ -36,15 +34,15 @@
                         <div class="d-flex flex-wrap justify-content-center justify-content-md-start gap-2">
                             <div class="d-flex align-items-center gap-2">
                                 <img src="assets/our_doctors/experience.svg" alt="" width="18">
-                                <span class="fw-medium">{{details['doctor_experience']}}</span>
+                                <span class="fw-medium">{{details['experience']}}</span>
                             </div>
                             <div class="d-flex align-items-center gap-2">
                                 <img src="assets/our_doctors/clock.svg" alt="" width="18">
-                                <span class="fw-medium">9AM to 5PM</span>
+                                <span class="fw-medium">{{details['availability']}}</span>
                             </div>
                             <div class="d-flex align-items-center gap-2">
                                 <img src="assets/our_doctors/location.svg" alt="" width="18">
-                                <span class="fw-medium">{{details['doctor_location']}}</span>
+                                <span class="fw-medium">{{details['work_location']}}</span>
                             </div>
                         </div>
                         <div class="my-3 text-center text-md-start">
