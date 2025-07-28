@@ -1,240 +1,98 @@
 <app-header></app-header>
 <section class="bg-white">
     <section class="container py-5">
-        <div class="row g-4">
-            <div>
-                <!-- <div class="col-12 col-md-8 col-lg-9"> -->
-                <h1 class="main_title">{{ selectedCategory.title }}</h1>
-                <div class="article-thumbnail">
-                    <img [src]="selectedCategory.img" class="card-img-top" alt="blog image">
-                </div>
-                <div class="article-content">
-                    <div class="margin-top-20">
-                        <!-- social meadia icons -->
-                        <!-- <div class="heateorSssClear"></div>
-                        <div class="heateor_sss_sharing_container heateor_sss_horizontal_sharing"
-                            data-heateor-sss-href="https://omnihospitals.in/science-behind-sleep-brain-health/">
-                            <div class="heateor_sss_sharing_title" style="font-weight:bold"></div>
-                            <div class="heateor_sss_sharing_ul"><a aria-label="Facebook" class="heateor_sss_facebook"
-                                    href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fomnihospitals.in%2Fscience-behind-sleep-brain-health%2F"
-                                    title="Facebook" rel="nofollow noopener" target="_blank"
-                                    style="font-size:32px!important;box-shadow:none;display:inline-block;vertical-align:middle">
-                                    <span class="heateor_sss_svg"
-                                        style="background-color:#0765FE;width:35px;height:35px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:32px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box">
-                                        <svg style="display:block;border-radius:999px;" focusable="false" aria-hidden="true"
-                                            xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
-                                            viewBox="0 0 32 32">
-                                            <path fill="#fff"
-                                                d="M28 16c0-6.627-5.373-12-12-12S4 9.373 4 16c0 5.628 3.875 10.35 9.101 11.647v-7.98h-2.474V16H13.1v-1.58c0-4.085 1.849-5.978 5.859-5.978.76 0 2.072.15 2.608.298v3.325c-.283-.03-.775-.045-1.386-.045-1.967 0-2.728.745-2.728 2.683V16h3.92l-.673 3.667h-3.247v8.245C23.395 27.195 28 22.135 28 16Z">
-                                            </path>
-                                        </svg>
-                                    </span></a>
-                                <a aria-label="X" class="heateor_sss_button_x"
-                                    href="https://twitter.com/intent/tweet?text=The%20Science%20Behind%20Sleep%20and%20Brain%20Health&amp;url=https%3A%2F%2Fomnihospitals.in%2Fscience-behind-sleep-brain-health%2F"
-                                    title="X" rel="nofollow noopener" target="_blank"
-                                    style="font-size:32px!important;box-shadow:none;display:inline-block;vertical-align:middle">
-                                    <span class="heateor_sss_svg heateor_sss_s__default heateor_sss_s_x"
-                                        style="background-color:#2a2a2a;width:35px;height:35px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:32px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box"><svg
-                                            width="100%" height="100%" style="display:block;border-radius:999px;"
-                                            focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-                                            viewBox="0 0 32 32">
-                                            <path fill="#fff"
-                                                d="M21.751 7h3.067l-6.7 7.658L26 25.078h-6.172l-4.833-6.32-5.531 6.32h-3.07l7.167-8.19L6 7h6.328l4.37 5.777L21.75 7Zm-1.076 16.242h1.7L11.404 8.74H9.58l11.094 14.503Z">
-                                            </path>
-                                        </svg></span></a>
-                                <a aria-label="Whatsapp" class="heateor_sss_whatsapp"
-                                    href="https://api.whatsapp.com/send?text=The%20Science%20Behind%20Sleep%20and%20Brain%20Health%20https%3A%2F%2Fomnihospitals.in%2Fscience-behind-sleep-brain-health%2F"
-                                    title="Whatsapp" rel="nofollow noopener" target="_blank"
-                                    style="font-size:32px!important;box-shadow:none;display:inline-block;vertical-align:middle">
-                                    <span class="heateor_sss_svg"
-                                        style="background-color:#55eb4c;width:35px;height:35px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:32px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box"><svg
-                                            style="display:block;border-radius:999px;" focusable="false" aria-hidden="true"
-                                            xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
-                                            viewBox="-6 -5 40 40">
-                                            <path class="heateor_sss_svg_stroke heateor_sss_no_fill" stroke="#fff"
-                                                stroke-width="2" fill="none"
-                                                d="M 11.579798566743314 24.396926207859085 A 10 10 0 1 0 6.808479557110079 20.73576436351046">
-                                            </path>
-                                            <path d="M 7 19 l -1 6 l 6 -1"
-                                                class="heateor_sss_no_fill heateor_sss_svg_stroke" stroke="#fff"
-                                                stroke-width="2" fill="none"></path>
-                                            <path d="M 10 10 q -1 8 8 11 c 5 -1 0 -6 -1 -3 q -4 -3 -5 -5 c 4 -2 -1 -5 -1 -4"
-                                                fill="#fff"></path>
-                                        </svg></span></a>
-                                <a aria-label="Instagram" class="heateor_sss_button_instagram"
-                                    href="https://www.instagram.com/" title="Instagram" rel="nofollow noopener"
-                                    target="_blank"
-                                    style="font-size:32px!important;box-shadow:none;display:inline-block;vertical-align:middle"><span
-                                        class="heateor_sss_svg"
-                                        style="background-color:#53beee;width:35px;height:35px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:32px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box">
-                                        <svg style="display:block;border-radius:999px;" version="1.1"
-                                            viewBox="-10 -10 148 148" width="100%" height="100%" xml:space="preserve"
-                                            xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                                            <g>
-                                                <g>
-                                                    <path
-                                                        d="M86,112H42c-14.336,0-26-11.663-26-26V42c0-14.337,11.664-26,26-26h44c14.337,0,26,11.663,26,26v44 C112,100.337,100.337,112,86,112z M42,24c-9.925,0-18,8.074-18,18v44c0,9.925,8.075,18,18,18h44c9.926,0,18-8.075,18-18V42 c0-9.926-8.074-18-18-18H42z"
-                                                        fill="#fff"></path>
-                                                </g>
-                                                <g>
-                                                    <path
-                                                        d="M64,88c-13.234,0-24-10.767-24-24c0-13.234,10.766-24,24-24s24,10.766,24,24C88,77.233,77.234,88,64,88z M64,48c-8.822,0-16,7.178-16,16s7.178,16,16,16c8.822,0,16-7.178,16-16S72.822,48,64,48z"
-                                                        fill="#fff"></path>
-                                                </g>
-                                                <g>
-                                                    <circle cx="89.5" cy="38.5" fill="#fff" r="5.5"></circle>
-                                                </g>
-                                            </g>
-                                        </svg></span></a><a aria-label="Linkedin" class="heateor_sss_button_linkedin"
-                                    href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fomnihospitals.in%2Fscience-behind-sleep-brain-health%2F"
-                                    title="Linkedin" rel="nofollow noopener" target="_blank"
-                                    style="font-size:32px!important;box-shadow:none;display:inline-block;vertical-align:middle">
-                                    <span class="heateor_sss_svg heateor_sss_s__default heateor_sss_s_linkedin"
-                                        style="background-color:#0077b5;width:35px;height:35px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:32px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box"><svg
-                                            style="display:block;border-radius:999px;" focusable="false" aria-hidden="true"
-                                            xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
-                                            viewBox="0 0 32 32">
-                                            <path
-                                                d="M6.227 12.61h4.19v13.48h-4.19V12.61zm2.095-6.7a2.43 2.43 0 0 1 0 4.86c-1.344 0-2.428-1.09-2.428-2.43s1.084-2.43 2.428-2.43m4.72 6.7h4.02v1.84h.058c.56-1.058 1.927-2.176 3.965-2.176 4.238 0 5.02 2.792 5.02 6.42v7.395h-4.183v-6.56c0-1.564-.03-3.574-2.178-3.574-2.18 0-2.514 1.7-2.514 3.46v6.668h-4.187V12.61z"
-                                                fill="#fff"></path>
-                                        </svg></span></a>
-                            </div>
-                            <div class="heateorSssClear"></div>
-                        </div>
-                        <div class="heateorSssClear"></div> -->
-                        <!-- social meadia icons -->
-                        <div class="card-body">
-                            <p class="card-text m-0" [innerHTML]="selectedCategory.intro"></p>
-                        </div>
-                        <ng-container *ngFor="let section of selectedCategory.sections">
-                            <h2>{{section.heading}}</h2>
-                            <img *ngIf="section.img" [src]="section.img" alt="">
-                            <p [innerHTML]="section.content"></p>
-                            <ng-container *ngFor="let subsection of section.subsections">
-                                <h3 class="subsection_heading" [innerHTML]="subsection.subheading"></h3>
-                                <p [innerHTML]="subsection.content"></p>
-                                <img *ngIf="subsection.img" [src]="subsection.img" alt="">
-                                <p *ngIf="subsection.content_2" class="pt-4 mt-2" [innerHTML]="subsection.content_2">
-                                </p>
-                            </ng-container>
-                        </ng-container>
+        <div class="">
+            <ng-container *ngIf="selectedCategory">
+                <div class="col-xs-12 col-sm-8 col-md-8 article-content single-article-content">
+                    <div>
+                        <h1>{{ selectedCategory.title }}</h1>
+                        <img class="blog_image py-3" [src]="selectedCategory.img" alt="{{ selectedCategory.title }}" />
                     </div>
-                </div>
-                <section class="related-posts-wrapper py-4">
-                    <div class="container">
-                        <h3 class="widget-title mb-4 text-primary fw-bold">Related Blogs</h3>
-                        <div class="row g-4">
-                            <!-- Post 1 -->
-                            <ng-container *ngIf="selectedCategory">
-                                <div class="col-xs-12 col-sm-8 col-md-8 article-content single-article-content">
-                                    <div>
-                                        <h1>{{ selectedCategory.title }}</h1>
-                                        <img class="blog_image py-3"
-                                            [src]="selectedCategory.img || 'assets/blogs/The_Science_Behind_Sleep_Brain_Health_scaled.jpg'"
-                                            alt="{{ selectedCategory.title }}" />
-                                    </div>
-                                    <ng-container *ngFor="let section of selectedCategory.sections">
-                                        <div>
-                                            <h2 *ngIf="section?.heading" [innerHTML]="section?.heading"></h2>
-                                            <h3 class="pt-2" *ngIf="section?.subheading"
-                                                [innerHTML]="section?.subheading"></h3>
-                                            <p [innerHTML]="para" *ngFor="let para of section.paragraphs"></p>
-                                            <ng-container *ngFor="let subsec of section.subsections">
-                                                <h3>{{subsec.subheading}}</h3>
-                                                <h5 [innerHTML]="subsec.heading" *ngIf="subsec.heading"></h5>
-                                                <p [innerHTML]="seb_para_desc"
-                                                    *ngFor="let seb_para_desc of subsec.subheading_desc"></p>
-                                                <p [innerHTML]="para" *ngFor="let para of subsec.paragraphs"></p>
+                    <ng-container *ngFor="let section of selectedCategory.sections">
+                        <div>
+                            <h2 *ngIf="section?.heading" [innerHTML]="section?.heading"></h2>
+                            <h3 class="pt-2" *ngIf="section?.subheading" [innerHTML]="section?.subheading"></h3>
+                            <p [innerHTML]="para" *ngFor="let para of section.paragraphs"></p>
+                            <img class="blog_image" [src]="section.img" alt="" *ngIf="section.img">
+                            <iframe *ngIf="section.video_src" width="500" height="281" [src]="section.video_src"
+                                frameborder="0" allowfullscreen>
+                            </iframe>
+                            <ng-container *ngFor="let subsec of section.subsections">
+                                <h3>{{subsec.subheading}}</h3>
+                                <h5 [innerHTML]="subsec.heading" *ngIf="subsec.heading"></h5>
+                                <p [innerHTML]="seb_para_desc" *ngFor="let seb_para_desc of subsec.subheading_desc"></p>
+                                <p [innerHTML]="para" *ngFor="let para of subsec.paragraphs"></p>
 
 
-                                                <ul>
-                                                    <li [innerHTML]="list" *ngFor="let list of subsec.list"></li>
-                                                </ul>
-                                                <p><span *ngFor="let subpara of subsec.subpara"
-                                                        [innerHtml]="subpara"></span></p>
-                                            </ng-container>
-                                            <!-- Hypertension: The Silent Killer – Unveiling the Dangers and Protecting Your Health -->
-                                            <ng-container *ngIf="section.tablar_format">
-                                                <table>
-                                                    <thead>
-                                                        <tr>
-                                                            <th>Blood Pressure Category</th>
-                                                            <th>Systolic Pressure (mmHg)</th>
-                                                            <th>and/or</th>
-                                                            <th>Diastolic Pressure (mmHg)</th>
-                                                        </tr>
-                                                    </thead>
-                                                    <tbody>
-                                                        <tr *ngFor="let row of section.tablar_format">
-                                                            <td>{{ row.category }}</td>
-                                                            <td>{{ row.systolic }}</td>
-                                                            <td>{{ row.condition }}</td>
-                                                            <td>{{ row.diastolic }}</td>
-                                                        </tr>
-                                                    </tbody>
-                                                </table>
-                                            </ng-container>
+                                <ul>
+                                    <li [innerHTML]="list" *ngFor="let list of subsec.list"></li>
+                                </ul>
+                                <img [src]="subsec.img" alt="" *ngIf="subsec.img">
+                                <p *ngFor="let subpara of subsec.subpara"><span [innerHtml]="subpara"></span></p>
+                            </ng-container>
+                            <!-- Hypertension: The Silent Killer – Unveiling the Dangers and Protecting Your Health -->
+                            <ng-container *ngIf="section.tablar_format">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th *ngFor="let header of section.tablar_format.headers">{{ header }}</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr *ngFor="let row of section.tablar_format.rows">
+                                            <td *ngFor="let cell of row">{{ cell }}</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </ng-container>
 
-                                            <ul [class.no-marker]="section?.dot_show_dot">
-                                                <li [innerHTML]="list" *ngFor="let list of section.list"></li>
-                                            </ul>
-                                            <p><span *ngFor="let subpara of section.subpara"
+                            <ul [class.no-marker]="section?.dot_show_dot">
+                                <li [innerHTML]="list" *ngFor="let list of section.list"></li>
+                            </ul>
+                            <p *ngFor="let subpara of section.subpara"><span [innerHTML]="subpara"></span></p>
+                            <ng-container *ngIf="section?.side_by_side_img">
+                                <div class="pain-image-grid">
+                                    <ng-container *ngFor="let img_data of section?.side_by_side_img">
+                                        <div class="pain-image-item">
+                                            <img class="blog_image" [src]="img_data.img" alt="Pain area" />
+                                            <p *ngFor="let subpara of img_data.subpara"><span
                                                     [innerHTML]="subpara"></span></p>
+
                                         </div>
                                     </ng-container>
-                                    <section class="related-posts-wrapper py-4">
-                                        <div class="container">
-                                            <h3 class="widget-title mb-4 fw-bold blue_heading">Related Blogs</h3>
-                                            <div class="row g-4">
-                                                <!-- Post 1 -->
-                                                <ng-container
-                                                    *ngFor="let relatedBlog of selectedCategory.related_blogs">
-                                                    <div class="col-md-6 col-lg-6">
-                                                        <div class="d-flex">
-                                                            <div class="flex-shrink-0"
-                                                                style="width: 100px; height: 100px; background: url({{relatedBlog.img}}) center center / cover no-repeat;">
-                                                            </div>
-                                                            <div class="ms-3 d-flex flex-column justify-content-center">
-                                                                <h6 class="mb-1">{{relatedBlog.title}}</h6>
-                                                                <a (click)="this.getBlogsDetails(relatedBlog['title']);"
-                                                                    class="text-primary text-decoration-underline small">READ
-                                                                    MORE</a>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </ng-container>
-                                            </div>
-                                        </div>
-                                    </section>
-                                </div>
-                                <div class="col-xs-12 col-sm-4 col-md-4">
                                 </div>
                             </ng-container>
                         </div>
-                    </div>
-                </section>
-
-            </div>
-
-            <div class="col-12 col-md-4 col-lg-3" *ngIf="false">
-                <div class="sidebar m-0">
-                    <h4 class="sidebar-title">Choose Categories</h4>
-                    <div class="category-container">
-                        <ul class="category-list">
-                            <li *ngFor="let category of allCategoriesBlogs"
-                                [class.active]="category === selectedCategory" (click)="selectCategory(category)"
-                                class="category-item">
-                                <span>{{ category | titlecase }}</span>
-                            </li>
-                        </ul>
-                    </div>
+                    </ng-container>
+                    <section class="related-posts-wrapper py-4">
+                        <div class="container">
+                            <h3 class="widget-title mb-4 fw-bold blue_heading">Related Blogs</h3>
+                            <div class="row g-4">
+                                <!-- Post 1 -->
+                                <ng-container *ngFor="let relatedBlog of selectedCategory.related_blogs">
+                                    <div class="col-md-6 col-lg-6">
+                                        <div class="d-flex">
+                                            <div class="flex-shrink-0"
+                                                style="width: 100px; height: 100px; background: url({{relatedBlog.img}}) center center / cover no-repeat;">
+                                            </div>
+                                            <div class="ms-3 d-flex flex-column justify-content-center">
+                                                <h6 class="mb-1">{{relatedBlog.title}}</h6>
+                                                <a (click)="this.getBlogsDetails(relatedBlog['title']);"
+                                                    class="text-primary text-decoration-underline small">READ MORE</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </ng-container>
+                            </div>
+                        </div>
+                    </section>
                 </div>
-            </div>
+                <div class="col-xs-12 col-sm-4 col-md-4">
+                </div>
+            </ng-container>
         </div>
 
     </section>
 </section>
-
-
 
 <app-footer></app-footer>

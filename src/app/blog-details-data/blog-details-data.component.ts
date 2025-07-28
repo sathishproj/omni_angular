@@ -42,9 +42,14 @@ allCategoriesBlogs:any[] = [];
 
   getBlogsDetails(blog_name:string): void {
     this.http.get<any>('assets/json_data_files/blogs.json').subscribe(data => {
+      console.log(blog_name,data, 'data...');
       this.allCategories = data.categories || [];
+      console.log(this.allCategories, 'allCategories...');
+      
       let categoryNames: any = this.allCategories.flatMap(category => category.name);
       this.allCategoriesBlogs = [...new Set(categoryNames)].sort();
+      console.log(this.allCategoriesBlogs, 'allCategoriesBlogs...');
+      
       if (this.allCategories.length > 0) {
         this.selectedCategory = this.allCategories
       .flatMap(category => category.blogs)

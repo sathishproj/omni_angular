@@ -39,6 +39,7 @@ import { ThankYouComponent } from './thank-you/thank-you.component';
 import { FixedSurgeryDetailsComponent } from './fixed-surgery-details/fixed-surgery-details.component';
 import { OurEmpanelmentComponent } from './our-empanelment/our-empanelment.component';
 import { BlogDetailsDataComponent } from './blog-details-data/blog-details-data.component';
+import { NotFoundComponent } from './not-found/not-found.component';
 
 @NgModule({
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
@@ -74,7 +75,8 @@ import { BlogDetailsDataComponent } from './blog-details-data/blog-details-data.
     DoctorDetailsComponent,
     ThankYouComponent,
     FixedSurgeryDetailsComponent,
-    OurEmpanelmentComponent
+    OurEmpanelmentComponent,
+    NotFoundComponent
   ],
   imports: [
     BrowserModule,

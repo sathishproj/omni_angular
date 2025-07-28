@@ -94,7 +94,7 @@
             {{ item.label }}
           </a> -->
           <!-- Submenu -->
-          <ul class="dropdown-menu show" *ngIf="item.children && hoveredItem === item.key">
+          <ul class="dropdown-menu show " *ngIf="item.children && hoveredItem === item.key">
             <li *ngFor="let child of item.children">
               <a class="dropdown-item"
                 (click)="onChildClick(item.key, child.id,child.img)">

@@ -2,8 +2,6 @@ import { NgModule } from '@angular/core';
 import { CommonModule as AngularCommonModule } from '@angular/common';
 import { RouterModule, Routes } from '@angular/router';
 
-
-// import { OurDoctorsComponent } from './our-doctors/our-doctors.component';
 import { HomeComponent } from './home/home.component';
 import { SecondOpinionComponent } from './second-opinion/second-opinion.component';
 import { AboutUsComponent } from './about-us/about-us.component';
@@ -21,7 +19,6 @@ import { FeedbackComponent } from './feedback/feedback.component';
 import { BlogDetailsComponent } from './blog-details/blog-details.component';
 import { NewsMediaDetailsComponent } from './news-media-details/news-media-details.component';
 import { BookAnAppointmentComponent } from './book-an-appointment/book-an-appointment.component';
-// import { FixedSurgicalPackagesComponent } from './fixed-surgical-packages/fixed-surgical-packages.component';
 import { BoardMembersComponent } from './board-members/board-members.component';
 import { FixedSurgicalPackagesComponent } from './fixed-surgical-packages/fixed-surgical-packages.component';
 import { ContactUsComponent } from './contact-us/contact-us.component';
@@ -30,13 +27,11 @@ import { ThankYouComponent } from './thank-you/thank-you.component';
 import { FixedSurgeryDetailsComponent } from './fixed-surgery-details/fixed-surgery-details.component';
 import { OurEmpanelmentComponent } from './our-empanelment/our-empanelment.component';
 import { BlogDetailsDataComponent } from './blog-details-data/blog-details-data.component';
-
+import { NotFoundComponent } from './not-found/not-found.component';
 
 const routes: Routes = [
   { path: '', redirectTo: 'home', pathMatch: 'full' },
-  // { path: 'home', component: HomeComponent },
   { path: 'home', component: HomeComponent },
-  // { path: 'our-doctors', component: OurDoctorsComponent },
   { path: 'second-opinion', component: SecondOpinionComponent },
   { path: 'about-us', component: AboutUsComponent },
   { path: 'health-checkup', component: HealthCheckupComponent },
@@ -55,21 +50,20 @@ const routes: Routes = [
   { path: 'news-media-details', component: NewsMediaDetailsComponent },
   { path: 'book-an-appointment', component: BookAnAppointmentComponent },
   { path: 'board-members', component: BoardMembersComponent },
-  { path: 'fixed-surgical-packages', component: FixedSurgicalPackagesComponent},
-  { path: 'contact-us', component: ContactUsComponent},
-  { path: 'doctor-details', component: DoctorDetailsComponent},
-  { path: 'fixed-surgery-details', component: FixedSurgeryDetailsComponent},
-  { path: 'our-empanelment', component: OurEmpanelmentComponent},
-  { path: 'thank-you', component: ThankYouComponent},
-  { path: '**', redirectTo: 'home', pathMatch: 'full' },
+  { path: 'fixed-surgical-packages', component: FixedSurgicalPackagesComponent },
+  { path: 'contact-us', component: ContactUsComponent },
+  { path: 'doctor-details', component: DoctorDetailsComponent },
+  { path: 'fixed-surgery-details', component: FixedSurgeryDetailsComponent },
+  { path: 'our-empanelment', component: OurEmpanelmentComponent },
+  { path: 'thank-you', component: ThankYouComponent },
+  { path: '**', component: NotFoundComponent }, // 👈 Show 404 page here
 ];
 
 @NgModule({
-  declarations: [],
   imports: [
     AngularCommonModule,
     RouterModule.forChild(routes)
-  ]
+  ],
+  declarations: []
 })
-
-export class CommonPagesModule  { }
+export class CommonPagesModule { }

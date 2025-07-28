@@ -355,3 +355,47 @@
 }
 
 /******** Side fixed buttons css end *********************/
+
+
+/* .mega-specialities-dropdown {
+  width: 900px;
+  left: 0;
+  top: 100%;
+  position: absolute;
+  background: #fff;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 8px 32px rgba(40,60,102,.08);
+  z-index: 200;
+  display: block;
+  padding: 0;
+}
+.mega-specialities-dropdown .dropdown-item {
+  font-size: 15px;
+  color: #222;
+  padding: 8px 10px;
+  border-radius: 3px;
+  transition: background 0.07s, color 0.07s;
+}
+.mega-specialities-dropdown .dropdown-item:hover {
+  background: #f3f3ff;
+  color: #f47b1b;
+  font-weight: 600;
+}
+.mega-specialities-dropdown ul {
+  list-style: none;
+  padding-left: 0;
+}
+.mega-specialities-dropdown .col-md-3 {
+  margin-bottom: 0.5rem;
+}
+@media (max-width: 991px) {
+  .mega-specialities-dropdown {
+    width: 100vw;
+    left: -24px;
+    right: 0;
+  }
+  .mega-specialities-dropdown .col-md-3 {
+    min-width: 40vw;
+    max-width: 50vw;
+  }
+} */

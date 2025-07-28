@@ -97,9 +97,8 @@ export class OurSpecialitiesDetailsComponent {
 
   activatedRoutesData() {
     this.activated_routes.queryParams.subscribe(params => {
-      console.log(params, 'params...');
+      console.log(params,'params....');
       this.departmentName = params['selected_speciality'] || 'N/A';
-
       if (this.specialties?.length) {
         this.setSelectedDepartmentByName(this.departmentName);
       }

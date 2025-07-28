@@ -10,7 +10,7 @@ import { Router } from '@angular/router';
 export class BlogsComponent {
   displayedBlogs: any[] = [];
   currentPage: number = 1;
-  blogsPerPage: number = 12;
+  blogsPerPage: number = 50;
   totalPages: number = 0;
   allCategoriesBlogs: any[] = [];
   selectedCategory: any = '';
