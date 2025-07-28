@@ -2407,6 +2407,7 @@ export class BlogsComponent {
     });
   }
   getBlogsDetails(): void {
+    this.blogs.sort((a: any, b: any) => { return new Date(b.date).getTime() - new Date(a.date).getTime() });
     this.blogs.forEach((blog: any) => {
       if (!this.allCategoriesBlogs.includes(blog.category_name)) {
         this.allCategoriesBlogs.push(blog.category_name);
