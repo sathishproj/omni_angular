@@ -7,8 +7,9 @@ import { Observable } from 'rxjs';
 export class HealthPackageService {
 
   private dataUrl = 'assets/json_data_files/data.json';
+  // private BASE_URL = 'http://localhost:3000';
 
-    private BASE_URL = 'https://omniservicebackend.onrender.com';
+  private BASE_URL = 'https://omniservicebackend.onrender.com';
 
   constructor(private http: HttpClient) { }
   updateHealthpackages(data: any) {

@@ -12,7 +12,7 @@ interface HealthPackage {
   description: string;
   image: string;
   location: string;
-  faqs : any[];
+  faqs?: any[];
   package_details: string[];
   discount: number
 }
@@ -128,6 +128,8 @@ export class PackageDetailsComponent {
       try {
         const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
         this.selectedPackage = parsed;
+        console.log(this.selectedPackage,'selectedPackage faqs checking...');
+        
       } catch (e) {
         console.error('Failed to parse selected_obj', e);
         this.selectedPackage = null;

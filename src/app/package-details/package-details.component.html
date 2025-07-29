@@ -56,12 +56,14 @@
         </div>
       </div>
       <section class="px-4">
-        <div *ngFor="let ques of selectedPackage.faqs">
-          <h4 class="faqs_quetions">{{ques['quetion']}}</h4>
-          <p class="faqs_answer">
-            {{ques['answer']}}
-          </p>
-        </div>
+        <ng-container *ngIf="selectedPackage.faqs?.length!=0">
+          <div *ngFor="let ques of selectedPackage.faqs">
+            <h4 class="faqs_quetions">{{ques['quetion']}}</h4>
+            <p class="faqs_answer">
+              {{ques['answer']}}
+            </p>
+          </div>
+        </ng-container>
       </section>
     </section>
 
