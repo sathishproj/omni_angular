@@ -59,6 +59,8 @@ export class HealthCheckupComponent {
 
 
   viewPackageDetails(selected_obj: any) {
+    console.log(selected_obj,'selected_obj...');
+    
     this.router.navigate(['/package-details'], {
       queryParams: {
         selected_obj: JSON.stringify(selected_obj),

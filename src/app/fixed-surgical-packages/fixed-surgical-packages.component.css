@@ -1,4 +1,4 @@
-.banner {
+/* .banner {
     height: 300px;
     overflow: hidden;
     position: relative;
@@ -15,7 +15,7 @@
       color: #fff;
       text-shadow: 0 0 5px rgba(0,0,0,0.6);
     }
-  }
+  } */
   
   .selected_bg{
     background-color: #008FD5;

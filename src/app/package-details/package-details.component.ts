@@ -12,6 +12,7 @@ interface HealthPackage {
   description: string;
   image: string;
   location: string;
+  faqs?: any[];
   package_details: string[];
   discount: number
 }
