@@ -56,7 +56,7 @@
         </div>
       </div>
       <section class="px-4">
-        <ng-container *ngIf="selectedPackage.faqs?.length!=0">
+        <ng-container *ngIf="selectedPackage.faqs">
           <div *ngFor="let ques of selectedPackage.faqs">
             <h4 class="faqs_quetions">{{ques['quetion']}}</h4>
             <p class="faqs_answer">
