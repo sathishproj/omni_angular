@@ -58,14 +58,12 @@
       <section class="px-4">
         <div *ngFor="let ques of selectedPackage.faqs">
           <h4 class="faqs_quetions">{{ques['quetion']}}</h4>
-          <p class="faqs_answer">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+          <p class="faqs_answer">
             {{ques['answer']}}
           </p>
         </div>
       </section>
     </section>
-    <!-- quetion and answers section end -->
-
 
 <section *ngIf="carouselPackages.length">
   <h4 class="more_package_txt pb-2 pt-3 ms-lg-3">For More Packages</h4>
