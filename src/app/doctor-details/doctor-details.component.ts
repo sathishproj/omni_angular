@@ -43,20 +43,18 @@ export class DoctorDetailsComponent {
 getDoctorDetails(): void {
   this.doctorservice.getDoctors().subscribe(
     (response: any) => {
-      const allDoctors = response?.data?.[0]?.doctors || [];
-      console.log('All doctors:', allDoctors);
-      console.log('Filtering for doctor name:', this.doctor_name);
+      const dataArray = response?.data || [];
+      const allDoctors = dataArray
+        .map((item: any) => item.doctors || [])
+        .flat();
       if (!this.doctor_name) {
-        console.warn('Doctor name is empty. Skipping filter.');
         this.doctors = [];
         return;
       }
       this.doctors = allDoctors.filter((doctor: any) =>
         doctor.name?.trim().toLowerCase() === this.doctor_name.toLowerCase()
       );
-      console.log(this.doctors,'doctors..');
       if (this.doctors.length === 0) {
-        console.warn('No doctor matched the given name.');
       }
     },
     (error: any) => {
@@ -65,10 +63,5 @@ getDoctorDetails(): void {
     }
   );
 }
-
-
-
-
-
 
 }
