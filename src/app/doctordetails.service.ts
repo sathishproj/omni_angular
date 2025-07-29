@@ -5,9 +5,9 @@ import { HttpClient } from '@angular/common/http';
   providedIn: 'root'
 })
 export class DoctordetailsService {
-  private BASE_URL = 'http://localhost:3000';
+  // private BASE_URL = 'http://localhost:3000';
 
-      // private BASE_URL = 'https://omniservicebackend.onrender.com';
+      private BASE_URL = 'https://omniservicebackend.onrender.com';
 
   constructor(private http: HttpClient) { }
 
