@@ -12,14 +12,14 @@
 }
 
 .section-title {
-  color: rgba(102, 102, 102, 1);
+  /* color: rgba(102, 102, 102, 1); */
   font-weight: 700;
   font-family: 'Roboto', sans-serif;
   font-size: 25px;
 }
 
 .about-text {
-  text-align: justify;
+  /* text-align: justify; */
   font-family: 'Roboto', sans-serif;
   color: rgba(130, 130, 130, 1);
   font-weight: 500;
@@ -77,7 +77,7 @@
 }
 
 .head {
-  color: rgba(102, 102, 102, 1);
+  /* color: rgba(102, 102, 102, 1); */
   font-weight: 700;
   font-family: 'Roboto', sans-serif;
   font-size: 25px;
