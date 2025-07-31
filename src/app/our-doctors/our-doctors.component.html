@@ -25,7 +25,11 @@
                     <!-- Doctor Name & Details -->
                     <div class="col-md-6 col-12 text-center text-md-start" (click)="goToDoctorDetails(details['name'])">
                         <h2 class="fs-5 fw-bold">{{details['name']}}</h2>
-                        <p class="mb-0">{{details['qualification']}}</p>
+                        <span class="mb-0">
+                            <div *ngFor="let qual of details['qualification']">
+                                {{ qual }}
+                            </div>
+                        </span>
                         <h5 class="fw_normal mt-2">{{details['depertment']}}</h5>
                     </div>
 
