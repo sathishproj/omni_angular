@@ -18,13 +18,13 @@
       <!-- News Block -->
       <ng-container *ngIf="media_type==1">
         <div class="row px-lg-3">
-          <div class="col-md-4 col-sm-6 mb-4" *ngFor="let ne of news">
+          <div class="col-md-4 col-sm-6 mb-4" *ngFor="let ne of allNews">
             <div class="card h-100 shadow-sm rounded-4">
               <!-- <img [src]="ne.image" class="card-img-top" alt="{{ ne.title }}"> -->
-               <img class="card-img-top" src="assets/images/news_images.png" alt="">
+               <img class="card-img-top" [src]="ne.image" alt="">
               <div class="card-body" (click)="goToMediaDetails(ne)">
                 <h5 class="card-title">{{ ne.title }}</h5>
-                <p class="card-text text-muted">{{ ne.short_desc }}</p>
+                <p class="card-text text-muted clamp" *ngFor="let data of ne.short_desc">{{ data }}</p>
                 <p class="p-0 m-0">{{ ne.date }}</p>
                 <a class="fw-bold text-dark p-0 m-0">Read More »</a>
               </div>

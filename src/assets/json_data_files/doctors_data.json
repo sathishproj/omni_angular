@@ -8,8 +8,8 @@
           "MBBS,M.D.- Anaesthesiology"
         ],
         "depertment": "Senior consultant and HOD Anaesthesiology",
-        "specialization": "Anaesthesia",
-        "work_location": "kukatpally",
+        "specialization": "ANAESTHETIST",
+        "work_location": "kothapet",
         "experience": "26 Years",
         "bio": [
           "Dr. Ch Nagaraj is a highly skilled Anaesthesiologist with specialized expertise in cardiac, neuro, and vascular anaesthesia. He is proficient in managing complex perioperative scenarios, with a strong focus on kidney transplant anaesthesia and intensive care medicine. Dr. Nagaraj’s practice encompasses the comprehensive management of high-risk surgical patients, ensuring safe anaesthesia delivery and seamless post-operative care. His core interests lie in perioperative medicine and critical care, where he contributes to improving patient outcomes through precise monitoring, pain management, and life support interventions. Dedicated and meticulous, Dr. Nagaraj upholds the highest standards of clinical excellence and patient safety in every procedure he undertakes."
@@ -17,7 +17,7 @@
         "awards": [
           ""
         ],
-        "profile": "assets/kothapet_doctors_profiles/CH_NAGARAJ.png",
+        "profile": "assets/kothapet_doctor_profiles_new/CH_NAGARAJ.png",
         "education": [
           ""
         ],
@@ -27,6 +27,871 @@
           "Intensive care management",
           "Perioperative Medicine"
         ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "V.A VANI",
+        "qualification": [
+          "MBBS,DA,",
+          "FCCM-Anaesthesiology"
+        ],
+        "depertment": "Anaesthesia",
+        "specialization": "Consultant anesthesiologist",
+        "work_location": "kothapet",
+        "experience": "12 Years",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          "Presented many papers & posters at various conferences"
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "Anaesthesia"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.N.Surya",
+        "qualification": [
+          "MBBS,MD,",
+          "Anaesthesiology"
+        ],
+        "depertment": "Anaesthesia",
+        "specialization": "Consultant Intensivist",
+        "work_location": "kothapet",
+        "experience": "25 Years",
+        "bio": [
+          "Dr. N. Surya is an experienced Intensivist specializing in the management of critically ill patients across a wide spectrum of medical emergencies. His clinical expertise includes the intensive care of patients with severe respiratory, cardiac, neurological, and renal conditions. Dr. Surya is also proficient in managing complex trauma cases and is well-versed in advanced life-support therapies, including ECMO (Extracorporeal Membrane Oxygenation). With a commitment to evidence-based medicine and multidisciplinary collaboration, he provides timely, precise, and compassionate care in high-acuity situations. Dr. Surya’s approach is centered on stabilizing critical conditions and guiding patients safely through the most challenging phases of illness."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/Dr_N_Surya.png",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "MANAGEMENT OF RESPIRATORY, CARDIAC, NEURO AND RENAL",
+          "CRITICALLY ILL PATIENT",
+          "MANAGEMENT OF TRAUMA RELATED CASES",
+          "MANAGEMENT OF ECMO CASES",
+          "MANAGEMENT OF RESPIRATORY, CARDIAC, NEURO AND RENAL",
+          "CRITICALLY ILL PATIENT"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Sudharshana reddy.g",
+        "qualification": [
+          "MBBS,MD-GENERAL Medicine,",
+          "DNB-Cardiology"
+        ],
+        "depertment": "Cardiologist",
+        "specialization": "Cardiology",
+        "work_location": "kothapet",
+        "experience": "43 Years",
+        "bio": [
+          "Dr. Sudharshana Reddy G is a skilled and dedicated Cardiologist with expertise in a wide range of interventional cardiac procedures. His clinical focus includes coronary and carotid peripheral interventions, pacemaker implantation, implantable cardioverter defibrillators (ICDs), and valvular interventions. With a strong commitment to patient-centered care, Dr. Sudharshana Reddy combines advanced procedural skills with evidence-based practices to manage both acute and chronic cardiovascular conditions. His thorough diagnostic approach and precision in interventional therapy make him a trusted specialist for complex cardiac care."
+        ],
+        "awards": [
+          "Presented many papers & posters at various national & international conferences"
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "Coronary and carotid peripheral intervention",
+          "pacemaker installation",
+          "ICD’s,",
+          "valvular interventions"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Leela Krishna Kaku",
+        "qualification": [
+          "MBBS,MD-GENERAL Medicine,",
+          "DM-Cardiology"
+        ],
+        "depertment": "Cardiologist",
+        "specialization": "Cardiology",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Vijaya Bhaskar Mallela ",
+        "qualification": [
+          "MBBS,M.D-D.V.L "
+        ],
+        "depertment": "Dermatologist",
+        "specialization": "Dermatology",
+        "work_location": "kothapet",
+        "experience": "8 Years",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "Dermatology",
+          "trichology and laser specialist",
+          "He has performed numerous laser surgeries."
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Kolloju Srikanth ",
+        "qualification": [
+          "MBBS,",
+          "DNB (Otorhinolaryngology)"
+        ],
+        "depertment": "ENT",
+        "specialization": "ENT",
+        "work_location": "kothapet",
+        "experience": "18 Years",
+        "bio": [
+          "Dr. Kolloju Srikanth is a skilled and experienced ENT specialist with comprehensive expertise in both medical and surgical management of ear, nose, and throat disorders. He is proficient in advanced procedures such as tonsil and adenoid surgeries, microscopic laryngeal surgery, grommet insertion, and Functional Endoscopic Sinus Surgery (FESS). Dr. Srikanth has a special focus on congenital ear conditions, hearing loss, tinnitus, and vertigo. His surgical skills also extend to thyroid surgery, septorhinoplasty, and endoscopic orbital and optic nerve decompression. Known for his patient-centered care, he also provides effective management for allergies and offers reconstructive middle ear surgery and hearing aid solutions."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/Dr_Kolloju_Srikanth.png",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "TONSIL AND ADENOID SURGERY",
+          "MICROSCOPIC LARYNGEAL SURGERY",
+          "GROMMET INSERTION",
+          "ENDOSCOPIC DCR, ORBITAL &amp; OPTIC NERVE DECOMPRESSION",
+          "CONGENITAL EAR PROBLEM TREATMENT",
+          "ALLERGY TREATMENT",
+          "FUNCTIONAL ENDOSCOPIC SINUS SURGERY – FESS",
+          "RECONSTRUCTIVE MIDDLE EAR SURGERY",
+          "TINNITUS MANAGEMENT",
+          "VERTIGO",
+          "THYROID SURGERY",
+          "SEPTORHINOPLASTY",
+          "HEARING LOSS AND HEARING AID."
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr .Katikareddy V .Venugopal Reddy",
+        "qualification": [
+          "MBBS",
+          "DM-gastroenterology"
+        ],
+        "depertment": "Gastroenterology",
+        "specialization": "Gastroenterology",
+        "work_location": "kothapet",
+        "experience": "15 Years",
+        "bio": [
+          "Dr. Katikareddy V. Venugopal Reddy is a highly experienced Gastroenterologist specializing in the diagnosis and management of a wide range of gastrointestinal, liver, and pancreatic disorders. His clinical expertise includes treating acid peptic disease, jaundice, peptic ulcers, and both acute and chronic conditions of the liver, bile ducts, and pancreas. He is well-versed in managing Inflammatory Bowel Diseases (IBD) such as Ulcerative Colitis and Crohn's Disease, and performs advanced procedures including endoscopy, colonoscopy, ERCP, biliary stenting, and banding (EVL). Dr. Reddy is known for delivering patient-centered care with precision and compassion."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/Dr_Katikareddy_V_Venugopal_Reddy.png",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "Acid peptic disease: Jaundice, Gas trouble, Management of acute and chronic – diseases like Liver, Pancreatic, Bile Duct diseases",
+          "Simple and Complex IBD (Ulcerative Colitis and Crohn&#39;s Disease)",
+          "Endoscopic &amp; Colonoscopic Procedures",
+          "ERCP/Biliary Stenting",
+          "Peptic ulcer disease",
+          "Banding – EVL"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Jayasimha.N ",
+        "qualification": [
+          "MBBS,",
+          "DNB General Surgery"
+        ],
+        "depertment": "General  surgeon",
+        "specialization": "General  surgery",
+        "work_location": "kothapet",
+        "experience": "13 Years",
+        "bio": [
+          "Dr Jayasimha Nagella is a laparoscopic surgeon, bariatric surgeon and general surgeon at Omni Hospital in Kothapet, Hyderabad, with eight years of experience. He completed an MBBS from Kurnool Medical College, Kurnool in 2004. He later obtained a DNB in General Surgery from the National Board of Examinations, New Delhi in 2011 and a Fellowship in Minimal Access Surgery from ASICON in 2012.",
+          "Some of the services provided by Dr Nagella are: All laparoscopic surgeries, stapled laser surgery for hemorrhoids, laser surgery for varicose veins, bariatric surgeries, etc."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/Dr_Jayasimha_N.png",
+        "education": [
+          "MBBS (Kurnool Medical College – 2004)",
+          "DNB (General Surgery New Delhi – 2011)"
+        ],
+        "area_expertise": [],
+        "fellowships": [
+          "Fellowship in Minimal Access Surgery from ASICON in 2012",
+          "Fellowship in the Indian Association of Gastrointestinal Endo Surgeons in 2014"
+        ],
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Surya prakash Reddy",
+        "qualification": [
+          "MBBS,",
+          "MS.General Surgery"
+        ],
+        "depertment": "General surgeon",
+        "specialization": "General  surgery",
+        "work_location": "kothapet",
+        "experience": "Years",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.B.Jaipal Reddy.",
+        "qualification": [
+          "MBBS,",
+          "M.D-General Medicine"
+        ],
+        "depertment": "General Physician",
+        "specialization": "General Medicine",
+        "work_location": "kothapet",
+        "experience": "19 Years",
+        "bio": [
+          "Dr B. Jaipal Reddy is a General Physician and Diabetologist in Kothapet, Hyderabad and has 19 years of experience in this field. Dr. Jaipal Reddy. He obtained an MBBS from Kakatiya Medical College, Warangal and in 2012, an MD in General Medicine from MNR Medical College, Sangareddy. In 2014, he received a PGDDM from Middle Sex University, UK WHO Certified, in Diabetology."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/Dr_B_Jaipal_Reddy.png",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "Management Of Pre – Diabetic Cases, Diabetic Complications",
+          "Thyroid Disorders",
+          "Hypertension, Body Pains",
+          "Infectious Diseases, Mainly Dengue Fevers",
+          "Vertigo",
+          "Chronic Kidney Condition",
+          "Adolescent And Geriatric Care",
+          "Dyslipidemia, Joint Pains(Including Ra)",
+          "Poisoning",
+          "Regional Pain Syndrome",
+          "Fibromyalgia"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Gopireddy Pavan Kumar Reddy",
+        "qualification": [
+          "MBBS,",
+          "M.D-General Medicine"
+        ],
+        "depertment": "General Physician",
+        "specialization": "General Medicine",
+        "work_location": "kothapet",
+        "experience": "18 Years",
+        "bio": [
+          "Dr. Gopireddy Pavan Kumar Reddy is a skilled General Physician with expertise in the comprehensive management of pre-diabetic conditions, diabetes-related complications, and thyroid disorders. He is also experienced in treating hypertension, dyslipidemia (high cholesterol), and infectious diseases, including sepsis. Dr. Reddy’s clinical approach focuses on early diagnosis, preventive care, and effective management of chronic illnesses. His proficiency also extends to managing vertigo and related systemic conditions, ensuring patients receive holistic and evidence-based care."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "MANAGEMENT OF PRE – DIABETIC CASES ; DIABETIC COMPLICATIONS",
+          "THYROID DISORDERS",
+          "HYPERTENSION",
+          "HIGH CHOLESTEROL DISEASES (DYSLIPIDEMIA)",
+          "SEPSIS AND INFECTIOUS DISEASES",
+          "VERTIGO"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Shiva Prasad",
+        "qualification": [
+          "MBBS,",
+          "DNB-General Medicine"
+        ],
+        "depertment": "General Physician",
+        "specialization": "General Medicine",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Radlam Padma Kumari",
+        "qualification": [
+          "MBBS, M.D.Obstetrics and",
+          "Gynaecology"
+        ],
+        "depertment": "Gynaecologist",
+        "specialization": "Gynaecology",
+        "work_location": "kothapet",
+        "experience": "26 Years",
+        "bio": [
+          "Dr. Radlam Padma Kumari is a skilled Obstetrician and Gynecologist with expertise in managing high-risk pregnancies, including pregnancy-induced hypertension, eclampsia, and pre-eclampsia. She is proficient in performing both elective and emergency LSCS (Cesarean sections) and offers advanced fertility care including In-Vitro Fertilization (IVF). Dr. Padma Kumari also has considerable experience in gynecological surgeries, ensuring comprehensive women’s health care through all stages of life."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "High Risk Pregnancy",
+          "Pregnancy Induced Hypertension",
+          "Eclampsia And Pre Eclampsia",
+          "Elective And Emergency Lscs",
+          "In-vitro Fertilization (Ivf)",
+          "Gynic Surgery"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Ch.Ranjith Kumar",
+        "qualification": [
+          "MBBS,MD,",
+          "Anaesthesiology"
+        ],
+        "depertment": "ICU",
+        "specialization": "ICU",
+        "work_location": "kothapet",
+        "experience": "3 Years",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          "Presented many papers & posters at various conferences"
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/Dr_Ch_Ranjith_Kumar.png",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Nallola Rahul Dev",
+        "qualification": [
+          "MBBS,MD,",
+          "Anaesthesiology"
+        ],
+        "depertment": "ICU",
+        "specialization": "ICU",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Konne Rekha",
+        "qualification": [
+          "MBBS,MD,",
+          "Anaesthesiology"
+        ],
+        "depertment": "ICU",
+        "specialization": "ICU",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Ruturaj Maniklal Kolhapure",
+        "qualification": [
+          "MBBS",
+          "M.D Microbiology"
+        ],
+        "depertment": "Microbiologist",
+        "specialization": "Microbiology",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Bopparaju Srinivas Rao",
+        "qualification": [
+          "MBBS,",
+          "DNB (Nephrology)"
+        ],
+        "depertment": "Nephrologist",
+        "specialization": "Nephrology ",
+        "work_location": "kothapet",
+        "experience": "14 Years",
+        "bio": [
+          "Dr. Bopparaju Srinivas Rao is an experienced Nephrologist specializing in the diagnosis and management of Acute Kidney Injury, Chronic Kidney Disease, and Hypertension. He has significant expertise in Clinical Nephrology, Kidney Stone management, and Renal Transplantation. Dr. Srinivas Rao is committed to providing comprehensive renal care with a focus on early intervention, patient education, and long-term kidney health."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "Acute Kidney Injury",
+          "Hypertension",
+          "Chronic Kidney Disease",
+          "Kidney stones",
+          "Clinical Nephrology",
+          "Transplantation"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Prabhu Charan. R",
+        "qualification": [
+          "MBBS,",
+          "MD General Medicine,",
+          "D M Nephrology"
+        ],
+        "depertment": "Nephrologist",
+        "specialization": "Nephrology ",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.A.Masthan Reddy",
+        "qualification": [
+          "MBBS,",
+          "M.S.General Surgery,",
+          "M.Ch.Neuro Surgery"
+        ],
+        "depertment": "Neuro Surgeon",
+        "specialization": "Neuro Surgery",
+        "work_location": "kothapet",
+        "experience": "25 Years",
+        "bio": [
+          "Dr. Mastan Reddy is a Neurosurgeon in Kothapet, Hyderabad, and has an experience of 17 years in this field. Dr. Mastan Reddy practices at Omni Hospitals in Kothapet, Hyderabad, Hyderabad. He completed MBBS, MS Gen. Surgery from Guntur Medical College, Guntur in 1995 and M.ch Neuro Surgery from Osmania Medical College in 2001. Some of the services provided by the doctor are: Aneurysm Surgery, Traumatic Brain Injury (TBI) Treatment, Epilepsy surgery, Deep Brain Stimulation, Gamma-Knife Radiosurgery, Base of the skull tumour like meningioma and other brain tumours, Spinal surgeries like disc surgery, CV Junction anamolies surgeries, Spinal fixation procedure, Spinal Cord tumour etc"
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/Dr_A_Masthan_Reddy.png",
+        "education": [
+          "MBBS – Guntur Medical College, Guntur, 1991",
+          "MS – Gen. Surgery – Guntur Medical College, Guntur, 1995",
+          "Mch – Neuro Surgery – Osmania Medical College, Hyd 2001"
+        ],
+        "area_expertise": [
+          "Special interest in – brain tumors",
+          "Vascular surgeries",
+          "Spine surgery"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Umesh Prasad Sharma",
+        "qualification": [
+          "MBBS, M.D;",
+          "DM.Neurology"
+        ],
+        "depertment": "Neurologist",
+        "specialization": "Neurology",
+        "work_location": "kothapet",
+        "experience": "19 Years",
+        "bio": [
+          "Dr. Umesh Prasad Sharma, a renowned Neuro Physician in Hyderabad, has 19 years of experience in neurology. Practicing at Omni Hospitals in Kothapet, Hyderabad, Dr. Sharma completed his MBBS from Patna Medical College, MD in General Medicine from Maulana Azad Medical College, and DM in Neurology from G. B. Pant Hospital, Delhi. As a trusted Neuro Physician in Hyderabad, he is a member of the Neurological Society of India and the Indian Academy of Neurology. His expertise includes stroke management, headache treatment, epilepsy care, and spinal disorder management."
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          "MBBS – Patna Medical College, Patna, 1990",
+          "MD (Medicine) 1994, MAMC, Delhi",
+          "DM (Neurology) 1998, G B Pant Hospital Delhi"
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Neela Madhavi",
+        "qualification": [
+          "MBBS,DCH "
+        ],
+        "depertment": "Nicu",
+        "specialization": "Nicu",
+        "work_location": "kothapet",
+        "experience": "Years",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Kotha Shyam Sunder Reddy",
+        "qualification": [
+          "MBBS,",
+          "DNB - Orthopaedic Surgery"
+        ],
+        "depertment": "Orthopaedic Surgeon",
+        "specialization": "Orthopaedics",
+        "work_location": "kothapet",
+        "experience": "13 Years",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/Dr_Kotha_Shyam_Sunder_Reddy.png",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "Polytrauma and joint replacement.",
+          "Has performed all major trauma and joint replacement surgeries."
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Vamshi Krishna Reddy .C",
+        "qualification": [
+          "MBBS,MS,",
+          "DNB Orthopedic Surgery"
+        ],
+        "depertment": "Orthopaedic Surgeon",
+        "specialization": "Orthopaedics",
+        "work_location": "kothapet",
+        "experience": "14 Years",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          "Presented many papers & posters at various national & international conferences"
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [
+          "Primary and Revision Joint Replacement Surgeries"
+        ],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Kandukuri Sasidhara Babu",
+        "qualification": [
+          "MBBS,",
+          "M.D Pathology"
+        ],
+        "depertment": "Pathologist",
+        "specialization": "Pathology",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Thandava krishna",
+        "qualification": [
+          "MBBS,",
+          "MD-PATHOLOGY"
+        ],
+        "depertment": "Pathologist",
+        "specialization": "Pathology",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr. Nandyala Sreekar",
+        "qualification": [
+          "MBBS,",
+          "M.ch Plastic Surgeon"
+        ],
+        "depertment": "Plastic Surgeon",
+        "specialization": "Plastic Surgery",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.PallA Raghu Deep",
+        "qualification": [
+          "MBBS,",
+          "M.D( Pulmonary Medicine )"
+        ],
+        "depertment": "Pulmonogist",
+        "specialization": "Pulmonogy",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Upendra Bhargav Mohan",
+        "qualification": [
+          "MBBS,DMRD,",
+          "DNB-Radiology"
+        ],
+        "depertment": "Radiologist",
+        "specialization": "Radiology",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Sireesha Prabhala",
+        "qualification": [
+          "MBBS,",
+          "DNB-Radiology"
+        ],
+        "depertment": "Radiologist",
+        "specialization": "Radiology",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
+        "fellowships": "",
+        "availability": "",
+        "publications": ""
+      },
+      {
+        "name": "Dr.Vijay Kumar Kurella",
+        "qualification": [
+          "MBBS,",
+          "M.Ch-Urology"
+        ],
+        "depertment": "Urologist",
+        "specialization": "Urology",
+        "work_location": "kothapet",
+        "experience": "",
+        "bio": [
+          ""
+        ],
+        "awards": [
+          ""
+        ],
+        "profile": "assets/kothapet_doctor_profiles_new/",
+        "education": [
+          ""
+        ],
+        "area_expertise": [],
         "fellowships": "",
         "availability": "",
         "publications": ""
@@ -43,7 +908,7 @@
         "doctor_experience": "19 years",
         "doctor_bio": "Dr B. Jaipal Reddy is a General Physician and Diabetologist in Kothapet, Hyderabad and has 19 years of experience in this field. Dr. Jaipal Reddy. He obtained an MBBS from Kakatiya Medical College, Warangal and in 2012, an MD in General Medicine from MNR Medical College, Sangareddy. In 2014, he received a PGDDM from Middle Sex University, UK WHO Certified, in Diabetology.",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": [
           "Management Of Pre – Diabetic Cases, Diabetic Complications",
           "Thyroid Disorders",
@@ -69,7 +934,7 @@
         "doctor_experience": "18 years",
         "doctor_bio": "",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/pavan_kumar_reddy.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/pavan_kumar_reddy.png",
         "expertise": [
           "MANAGEMENT OF PRE – DIABETIC CASES",
           "DIABETIC COMPLICATIONS",
@@ -90,7 +955,7 @@
         "doctor_experience": "19 years",
         "doctor_bio": "",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/U_P_sharma.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/U_P_sharma.png",
         "expertise": [
           "MANAGEMENT OF PRE – DIABETIC CASES",
           "DIABETIC COMPLICATIONS",
@@ -111,7 +976,7 @@
         "doctor_experience": "25 Years",
         "doctor_bio": "Dr. Mastan Reddy is a Neurosurgeon in Kothapet, Hyderabad, and has an experience of 17 years in this field. Dr. Mastan Reddy practices at Omni Hospitals in Kothapet, Hyderabad, Hyderabad. He completed MBBS, MS Gen. Surgery from Guntur Medical College, Guntur in 1995 and M.ch Neuro Surgery from Osmania Medical College in 2001. Some of the services provided by the doctor are: Aneurysm Surgery, Traumatic Brain Injury (TBI) Treatment, Epilepsy surgery, Deep Brain Stimulation, Gamma-Knife Radiosurgery, Base of the skull tumour like meningioma and other brain tumours, Spinal surgeries like disc surgery, CV Junction anamolies surgeries, Spinal fixation procedure, Spinal Cord tumour etc",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/mastan_reddy.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/mastan_reddy.png",
         "expertise": [
           "Special interest in – brain tumors",
           "Vascular surgeries",
@@ -128,7 +993,7 @@
         "doctor_experience": "10 years",
         "doctor_bio": "Dr Raghudeep Palla is a consultant pulmonologist at Omni Hospitals, Kothapet. He specialises in pulmonology, critical care and sleep medicine. He graduated from Osmania Medical College in 2010 and from Kamineni Institute of Medical Sciences in 2015. In 2016, he trained in Critical Care Medicine (ISCCM). Some of the services provided by the Dr Raghudeep are: bronchial asthma treatment, chronic obstructive pulmonary diseases, airway allergic diseases, tuberculosis treatment, interstitial lung diseases, bronchoscopy, ventilator management treatment of sleep apnea disorder, medical thoracoscopy, etc.",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/raghudeep_palla.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/Dr_Raghudeep_Palla.png",
         "expertise": [
           "Critical care",
           "interventional pulmonology",
@@ -147,7 +1012,7 @@
         "doctor_experience": "15 years",
         "doctor_bio": "Dr. K.V. Venugopal Reddy is a gastroenterologist who practices at Omni Hospital, Kothapet, Hyderabad. He obtained an MBBS & MD from Kurnool Medical College and DM in Gastroenterology from Osmania Medical College, Hyderabad in 2007. He is now a member of the Indian Medical Association (IMA). He Was Assistant Professor in Osmania Medical College Some of the services provided by Dr Reddy are: Endoscopy, colonoscopy, ERCP, specialist care for intestinal, gastric and liver diseases. Consultant: Gastroenterologist, Hepatologist, Endoscopist",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": [
           "Acid peptic disease: Jaundice",
           "Gas trouble, Management of acute and chronic – diseases like Liver",
@@ -171,7 +1036,7 @@
         "doctor_experience": "13 years",
         "doctor_bio": "Dr Jayasimha Nagella is a laparoscopic surgeon, bariatric surgeon and general surgeon at Omni Hospital in Kothapet, Hyderabad, with eight years of experience. He completed an MBBS from Kurnool Medical College, Kurnool in 2004. He later obtained a DNB in General Surgery from the National Board of Examinations, New Delhi in 2011 and a Fellowship in Minimal Access Surgery from ASICON in 2012. Some of the services provided by Dr Nagella are: All laparoscopic surgeries, stapled laser surgery for hemorrhoids, laser surgery for varicose veins, bariatric surgeries, etc.",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": [
           ""
         ]
@@ -186,7 +1051,7 @@
         "doctor_experience": "18 years",
         "doctor_bio": "MBBS-KAKATIYA MEDICAL COLLEGE, WARANGAL-1996 DNB (ENT)-DNB BOARD, NEW DELHI-2004 DLO (OTORHINOLARYNGOLOGY)-OSMANIA MEDICAL COLLEGE, HYDERABAD-2001",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": [
           "TONSIL AND ADENOID SURGERY",
           "MICROSCOPIC LARYNGEAL SURGERY",
@@ -214,7 +1079,7 @@
         "doctor_experience": "8 years",
         "doctor_bio": "Specialist in skin and hair.",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/vijay_bhaskar_mallela.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/vijay_bhaskar_mallela.png",
         "expertise": [
           "Dermatology",
           "trichology and laser specialist",
@@ -232,7 +1097,7 @@
         "doctor_experience": "26 years",
         "doctor_bio": "Dr. Padma Kumari is a Gynaecologist in Kothapet, Hyderabad, and has an experience of 26 years in this field. Dr. Padma Kumari practices at Omni Hospitals in Kothapet, Hyderabad. She completed her MBBS from Andhra Medical College, Visakhapatnam in 1991 and worked (DNB) in the Radiology Dept Nims 92 and 93. Later she completed an MD in obstetrics & Gynaecology from Gandhi Medical College, Hyderabad in 1997. Some of the services provided by the doctor are High-risk pregnancies, Pregnancy-induced Hypertension, Preeclampsia and Eclampsia, Elective and Emergency LSCS, and Normal deliveries. Life Member in FOGSI Hyderabad.",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/r_padma_kumari.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/r_padma_kumari.png",
         "expertise": [
           "High Risk Pregnancy",
           "Pregnancy Induced Hypertension",
@@ -252,7 +1117,7 @@
         "doctor_experience": "12 years",
         "doctor_bio": "",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/naveen.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/naveen.png",
         "expertise": [
           "Maxillofacial trauma",
           "orthognathic surgery",
@@ -275,7 +1140,7 @@
         "doctor_experience": "13 years",
         "doctor_bio": "Dr. Santhosh B is an Urologist in Kothapet, Hyderabad. Dr. Santhosh B practices at dr santhosh b Clinic in Kothapet, Hyderabad and Omni Hospitals in Kothapet, Hyderabad. He completed MBBS from Osmania Medical College, Hyderabad in 2001, MS – General Surgery from Gandhi Medical College, Hyderabad in 2005 and MCh – Urology from Gandhi Medical College, Hyderabad in 2013.Some of the services provided by the doctor are: Cystoscopy, URSL DJ stenting, Percutaneous Nephrololithotripsy(PCNL) ,Nephrectomy, treatment of bladder and Erectile Dysfunction etc..",
         "doctor_awards_honers": [],
-        "doctor_profile": "assets/kothapet_doctors_profiles/santhosh_bukya.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/santhosh_bukya.png",
         "expertise": [
           "Lap urology,",
           "Endourology",
@@ -298,7 +1163,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": []
       },
       {
@@ -314,7 +1179,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": [
           "EMERGENCY PSYCHIATRY",
           "PSYCHO PHARMACOTHERAPY",
@@ -337,7 +1202,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various national & international conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/J_janardhan_reddy.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/J_janardhan_reddy.png",
         "expertise": [
           "Anorectal surgery",
           "hernia",
@@ -361,7 +1226,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various national & international conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/vamshi_krishna_reddy.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/vamshi_krishna_reddy.png",
         "expertise": [
           "Primary and Revision Joint Replacement Surgeries"
         ]
@@ -379,7 +1244,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": [
           "Breast Cancer",
           "Gastrointestinal Cancers",
@@ -406,7 +1271,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/CH_NAGARAJ.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/Dr_Ch_Nagaraj.png",
         "expertise": [
           "Cardiac, neuro and vascular Anaesthesia",
           "Kidney transplant Anaesthesia",
@@ -426,7 +1291,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/b.sreenivas_rao.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/b.sreenivas_rao.png",
         "expertise": [
           "Acute Kidney Injury",
           "Hypertension",
@@ -448,7 +1313,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/shyam_sunder_reddy.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/shyam_sunder_reddy.png",
         "expertise": [
           "Polytrauma and joint replacement",
           "Has performed all major trauma and joint replacement surgeries."
@@ -467,7 +1332,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": []
       },
       {
@@ -482,7 +1347,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/surya_reddy.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/surya_reddy.png",
         "expertise": [
           "MANAGEMENT OF RESPIRATORY",
           "CARDIAC, NEURO AND RENAL",
@@ -506,7 +1371,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": [
           "Head & Neck Oncology",
           "Breast Oncology",
@@ -531,7 +1396,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/ch_ranjit_kumar.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/ch_ranjit_kumar.png",
         "expertise": []
       },
       {
@@ -546,7 +1411,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/s_ravinder.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/s_ravinder.png",
         "expertise": [
           "VENTILATORY MANAGEMENT",
           "MANAGEMENT OF RESPIRATORY",
@@ -572,7 +1437,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/N_srinivas.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/N_srinivas.png",
         "expertise": [
           "Coronary and carotid peripheral intervention",
           "Pacemaker installatio",
@@ -591,7 +1456,7 @@
         "doctor_awards_honers": [
           "Presented many papers & posters at various conferences"
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/",
         "expertise": [
           "Anaesthesia"
         ]
@@ -608,7 +1473,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/g_sudarsana.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/g_sudarsana.png",
         "expertise": [
           "Coronary and carotid peripheral intervention",
           "pacemaker installatio",
@@ -627,7 +1492,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/M_khallel.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/M_khallel.png",
         "expertise": []
       },
       {
@@ -643,7 +1508,7 @@
         "doctor_awards_honers": [
           ""
         ],
-        "doctor_profile": "assets/kothapet_doctors_profiles/saritha_t.png",
+        "doctor_profile": "assets/kothapet_doctor_profiles_new/saritha_t.png",
         "expertise": []
       }
     ]
@@ -1588,602 +2453,6 @@
           "Bifurcation Stenting",
           "Chronic Total Occlusion Stenting After Primary Angioplasty"
         ]
-      }
-    ]
-  },
-  {
-    "location": "vizag",
-    "doctors": [
-      {
-        "name": "Dr K RADHA KRISHNA",
-        "qualification": [
-          "MBBS,DCH,MD,",
-          "CHIEF CONSULTANT PEDIATRICS"
-        ],
-        "depertment": "Pediatrician",
-        "specialization": "pediatrics,pediatric emergency,infectious diseases",
-        "work_location": "vizag",
-        "experience": "32 Years",
-        "bio": [
-          "Pediatrician with 32 years of experience. More than 200 pediatricians are trained under him. He has served as Assistant Professor and Professor at AMC, GEMS & NIMS Medical Colleges.",
-          "Dr. Radha Krishna, the best pediatrician in Vizag, has made a name for himself in the city of Kandula. In the opinion of many, the doctor classified him as one of the ‘go-to’ general practitioners in the area. This physician is a stronghold in the medical field not only among patients in and around the city but also throughout the city. The best pediatrician to take medical care of children with mental health problems."
-        ],
-        "awards": [
-          "DR ALAHASINGARI MEDIACAL IN PHYSIOLOGY IN 1976",
-          "CERTIFICATE OF HONOURS IN PHARMACOLOGY IN 1977",
-          "RAO BAHADUR RAMMURTHY MEMORIALPRIZE IN Microbiology in 1978",
-          "VEMURI SHIVAJI RAO MEDAL IN MEDICINE IN 1979",
-          "VIKRAM DEO VARMA MEDAL IN MEDICINE IN 1979"
-        ],
-        "profile": "assets/vizag_doctors/Dr_K_RADHA_KRISHNA.png",
-        "education": [
-          "ANDHRA MEDICAL COLLEGE-VISAKHAPATNAM"
-        ],
-        "area_expertise": [
-          "GENERAL PEDIATRICS",
-          "DIFFICULT DIAGNOSIE ILLNESS",
-          "EVALUATION WITH MINIMAL INVESTIGATION",
-          "PEDIATRIC SKIN, GENETIC,HEMETOLOGIC, NEPHROLOGY DISEASES"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "Dr S V A S RAJU.K",
-        "qualification": [
-          "MBBS,",
-          "DCH(CMC VELLORE)",
-          "DAA(CMC VELLORE)"
-        ],
-        "depertment": "Pediatrician",
-        "specialization": "CONSULTANT PEADIATRICIAN, ASTHMA & ALLERGY SPECIALIST",
-        "work_location": "vizag",
-        "experience": "13 Years",
-        "bio": [
-          "Dr. S. V. A. S. Raju Kakarlapudi is an experienced pediatrician with a strong focus on managing recurrent respiratory infections and infectious diseases in children. He is also a firm advocate for preventive healthcare and offers expert guidance on immunization and vaccination schedules. Known for his gentle and thorough approach, Dr. Raju ensures that every child receives accurate diagnosis and timely care. His commitment to child wellness and family-centered care makes him a trusted healthcare partner for growing children."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/Dr_SVAS_RAJU_K.png",
-        "education": [
-          "CMC VELLORE"
-        ],
-        "area_expertise": [
-          "RECURRENT RESPIRATORY INFECTIOUS",
-          "INFECTIOUS DISEASES",
-          "IMMUNIZATION / VACCINATION"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR RUKMINI SOWMYA VELAGAPUDI",
-        "qualification": [
-          "MBBS,DNB,",
-          "OBG,FMAS,FCG"
-        ],
-        "depertment": "Gynaecologist",
-        "specialization": "OBGY",
-        "work_location": "vizag",
-        "experience": "4.7 Years",
-        "bio": [
-          "Dedicated and skilled Consultant Obstetrician and Gynecologist with 4 years of expertise in minimally invasive surgeries and aesthetic gynecology. With a strong foundation in women’s health, has extensive experience managing High-Risk Pregnancies, Gynecological Disorders, and Minimally Invasive Surgical procedures. Passionate about enhancing both functional and aesthetic aspects of Gynecological Care,committed to providing patient-centered, evidence-based treatments for optimal outcomes."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_RUKMINI_SOWMYA_VELAGAPUDI.png",
-        "education": [
-          "KIMS KADAPA"
-        ],
-        "area_expertise": [
-          "OBSTETRICS &GYNECOLOGY, LAPAROSCOPY COSMETIC GYNECOLOGY"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR KOLLA PAVANI",
-        "qualification": [
-          "MBBS,MS"
-        ],
-        "depertment": " Gynaecologist",
-        "specialization": "OBGY",
-        "work_location": "vizag",
-        "experience": "5 Years",
-        "bio": [
-          "Dr. Kolla Pavani is a dedicated and experienced obstetrician and gynecologist known for her expertise in comprehensive women’s healthcare. She specializes in pre-pregnancy counseling and postnatal care, with a strong focus on early diagnosis and management of pregnancy-related complications. Dr. Pavani has successfully handled various obstetric emergencies including eclampsia, antepartum and postpartum hemorrhage, ruptured ectopic pregnancies, and septic shock. She is proficient in performing normal deliveries, cesarean sections, abdominal hysterectomies, ovarian cystectomies, myomectomies, and advanced laparoscopic surgeries. Her compassionate approach also extends to managing infertility, where she offers thorough investigations and personalized treatment plans to support hopeful couples."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_KOLLA_PAVANI.png",
-        "education": [
-          "GSL MEDICAL COLLEGE"
-        ],
-        "area_expertise": [
-          "Expert in pre-pregnancy counseling and post-pregnancy care",
-          "Diagnosed and managed early pregnancy complications",
-          "Managed various obstetric and gynecological emergencies like Eclampsia, Postpartum Antepartum Hemorrhage, postnatal bleeding, ruptured ectopic pregnancy, and septic shock.",
-          "Conducted Normal vaginal deliveries, Cesarean sections, Abdominal Hysterectomies, ovarian Cystectomies, Myomectomies, and Laparoscopic Surgeries.",
-          "Good Experience in Investigating and treating infertile couples"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR S SAI PRATYUSHA",
-        "qualification": [
-          "MBBS,",
-          "DNB PEADIATRICS",
-          "IFPCCM FELLOWSHIP"
-        ],
-        "depertment": "Pediatrician",
-        "specialization": "PAEDIATRIC INTENSIVIST",
-        "work_location": "vizag",
-        "experience": "6 Years",
-        "bio": [
-          "Dr. S. Sai Pratyusha is a highly skilled Paediatric Intensivist with extensive expertise in managing critically ill children with complex medical needs. She is proficient in advanced life support techniques including invasive and noninvasive ventilation, high-frequency oscillatory ventilation (HFOV), and extracorporeal therapies such as hemodialysis, CRRT, and plasma exchange (PLEX). Dr. Pratyusha has significant experience in handling acute trauma, poisoning cases, and post-transplant care for bone marrow and renal transplant patients. Her clinical strengths also include point-of-care ultrasound for rapid diagnosis and precision treatment. With a calm, compassionate approach and evidence-based care, she ensures the highest standard of pediatric critical care."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_S_SAI_PRATYUSHA.png",
-        "education": [
-          "MAHARAJA MEDICAL COLLEGE",
-          "KANCHI KAMAKOTI CHILD TRUST HOSPITAL"
-        ],
-        "area_expertise": [
-          "INVASIVE, NONINVASIVE VENTILATION, HIGH FREQUENCY OSCILLATORY VENTILATION,",
-          "EXTRACORPOREAL  THERAPIES - HAEMODIALYSIS, CRRT, PLEX",
-          "ACUTE TRAUMA CARE",
-          "POST-TRANSPLANT CARE  - BONE MARROW, RENAL",
-          "ACUTE POISONING CARE",
-          "POINT OF CARE  ULTRASOUND"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR J N SRINIVASULU",
-        "qualification": [
-          "MD GENERAL MEDICINE",
-          "DM NEPHROLOGY"
-        ],
-        "depertment": "Nephrologist",
-        "specialization": "DM NEPHROLOGY",
-        "work_location": "vizag",
-        "experience": "10 Years",
-        "bio": [
-          "Dr. J. N. Srinivasulu is a Consultant Nephrologist and Transplant Physician at Omni RK. He has completed his MBBS from Guntur Medical College in 2006. He went on to acquire his MD from Kurnool Medical College in 2008. He further completed his DM from the prestigious King George Hospital, Vizag. He has published a paper titled, ‘Spectrum of postpartum kidney injury – A tertiary care-centre experience in a developing nation’ in International Organisation of Scientific Research Journal.",
-          "Dr. J.N. Srinivasulu has special interest towards renal transplantation. He has commendable recognition for his work in clinical nephrology like renal biopsies, optimising dialysis prescription to name a few. He has also done renal transplantations on both live and cadavers and has achieved a good success rate. He is a member of Indian Society of Nephrology and American Society of Nephrology.",
-          "He has been doing more than 500 dialyses at Omni RK and has completed 5000 plus real-time renal biopsies with less than 1% post-procedure complications. He has completed more than 100 permanent jugular catheterisations for dialysis purposes."
-        ],
-        "awards": [
-          "TOPPER OF APPG ENTRANCE 2008",
-          "HAS MANY PUBLICATIONS AND PRINTED MANY PAPERS AT SKILL & NATIONAL CONFERENCE"
-        ],
-        "profile": "assets/vizag_doctors/DR_J_N_SRINIVASULU.png",
-        "education": [
-          "ANDHRA MEDICAL COLLEGE-VISAKHAPATNAM"
-        ],
-        "area_expertise": [
-          "RENAL TRANSPLANTS",
-          "AV FISTULOPLASTY",
-          "TUNNELLED CATHETER INSERTIONS",
-          "CAPD CATHETERISATION",
-          "PREVENTION OF KIDNEY DISEASE"
-        ],
-        "fellowships": "",
-        "availability": "09:30 AM - 01:00 PM",
-        "publications": ""
-      },
-      {
-        "name": "DR B MOHAN KALYAN PHANI TEJA",
-        "qualification": [
-          "MBBS",
-          "DNB ORTHO,FIJR"
-        ],
-        "depertment": "Orthopedic Surgeon",
-        "specialization": "JOINT REPLACEMENT",
-        "work_location": "vizag",
-        "experience": "8 Years",
-        "bio": [
-          "Dr. B Mohan Kalyan Phani Teja is a skilled Orthopedic Surgeon with specialized training in joint replacements, including advanced robotic-assisted knee and hip surgeries. He is experienced in managing complex trauma cases and intra-articular fractures. His expertise also covers spinal conditions, sports injuries, and musculoskeletal disorders. Dr. Mohan is known for his patient-centric approach, precise communication, and evidence-based care."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_B_MOHAN_KALYAN_PHANI_TEJA.png",
-        "education": [
-          "AMC , KGH - VISAKHAPATNAM",
-          "BBH"
-        ],
-        "area_expertise": [
-          "JOINT REPLACEMENT - TRAINED IN ONE OF SOUTH ASIA,S HIGH VOLUME JOINT REPALCEMENT CENTERS",
-          "EXPERT IN HANDLING  BOTH KNEE AND HIP REPLACEMENT SURGERIES .",
-          "ROBOTICS -EXPERIENCE OF WORKING IN CENTRE WITH INDIA'S MOST ADVANCED ROBOTIC JOINT REPLACEMENT SYSTEM (MAKO)",
-          "TRAUMA -UPPER AND LOWER LIMB FRACTURES INCLUDING COMPLEX INTRA ARTICULAR FRACTURES",
-          "CLINICAL ACUMEN - WELL VERSED WITH DIAGNOSIS AND TREATMENT OF SPINAL",
-          "PROBLEMS, SPORTS MEDICINES AND MUSCULOSKELETAL ISSIUES.",
-          "RELIABLE , EMPATHETIC AND PRECISE COMMUNICATION WITH PATIENTS AND COLLEAGUES"
-        ],
-        "fellowships": "",
-        "availability": "10:00 AM - 08:00 PM",
-        "publications": ""
-      },
-      {
-        "name": "DR JADA AVINASH",
-        "qualification": [
-          "MBBS",
-          "MD,DM-NEUROLOGY"
-        ],
-        "depertment": "Neurologist",
-        "specialization": "CONSULTANT NEUROLOGIST",
-        "work_location": "vizag",
-        "experience": "4 Years",
-        "bio": [
-          "Dr. Jada Avinash is a dedicated and experienced Neurologist with expertise in diagnosing and managing a broad spectrum of neurological conditions. His core areas of focus include stroke management with golden hour thrombolysis and thrombectomy, epilepsy, headache disorders such as migraine, and spine-related conditions including neck and back pain, spondylosis, and sciatica. Dr. Avinash also specializes in treating Parkinson’s disease, movement disorders, muscle and nerve conditions like myopathy and neuropathy, vertigo, memory loss, and demyelinating disorders such as GBS, CIDP, MS, NMO, and MOG. He is proficient in the management of Myasthenia Gravis and provides comprehensive care for nerve diseases related to diabetes, hypertension, and alcohol use. With a patient-first approach and a commitment to clinical excellence, Dr. Avinash delivers personalized, evidence-based neurological care."
-        ],
-        "awards": [
-          "AP NEOUROCAN",
-          "API"
-        ],
-        "profile": "assets/vizag_doctors/DR_JADA_AVINASH.png",
-        "education": [
-          "MBBS-GMC,GUNTUR,AP",
-          "MD-GENERAL MEDICINE, DRPSIMS & RF, GANNAVARAM",
-          "DM-NEUROLOGY,NIMS,HYDERABAD",
-          "ER ASST PROFESSOR KGH, VIZAG"
-        ],
-        "area_expertise": [
-          "STROKE(GOLDEN  HOUR THROMBOLYSIS & THROMBECTOMY)",
-          "EPILEPSY",
-          "HEADACHE / MIGRAINE",
-          "NECK PAIN & BACK PAIN / SPONDYLOSIS & SCIATICA",
-          "PARKINSON'S DISEASE & MOVEMENT DISORDERS",
-          "WEAKNESS OF MUSCLE & NERVE / MYOPATHY&NEUROPATHY",
-          "VERTIGO",
-          "MEMORY LOSS/DEMENTIA",
-          "DEMYELINATING DISORDERS (GBS,CIDP,MS,NMO,MOG)",
-          "MYASTHENIA GRAVIS",
-          "DIABETES(DM)BLOOD PRESSUR(BP), & ALCOHOL-RELATED NERVE DISEASE"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR THALLURI PRASHANTH",
-        "qualification": [
-          "MBBS, MS, M CH"
-        ],
-        "depertment": "Neurosurgeon",
-        "specialization": "NEURO SURGERY",
-        "work_location": "vizag",
-        "experience": "12 Years",
-        "bio": [
-          "Dr. Thalluri Prashanth is a skilled Neurosurgeon with expertise in advanced surgical and non-surgical management of brain and spine conditions. He specializes in head and spine trauma surgery, pediatric neurosurgery, and minimally invasive brain and spine procedures, offering patients faster recovery with reduced risk. His clinical proficiency includes brain and spine tumor surgery, cerebrovascular interventions, spinal injection therapies such as epidural and transforaminal blocks, and vertebroplasty for osteoporotic compression fractures. Dr. Prashanth is also experienced in endoscopic spine surgery, addressing complex spinal issues with precision and care. Known for his patient-centered approach, he is committed to delivering safe, effective, and compassionate neurosurgical care."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_THALLURI_PRASHANTH.png",
-        "education": [
-          "MBBS:JJM MEDICAL COLLEGE IN DAVANGERE, KARNATAKA",
-          "MS(MASTERS OF GENERAL SURGERY):NRI ACADEMY OF MEDICAL SCIENCES MANGALAGIRI",
-          "M,CH(NEUROSURGERY):ANDHRA MEDICAL COLLEGE, VISAKHAPATNAM",
-          "ADVANCED MINIMALLY INVASIVE BRAIN AND SPINE SURGERY AT ADVANCED NEUROSURGERY, JABALPUR,MP"
-        ],
-        "area_expertise": [
-          "HEAD&SPINE TRAUMA SURGERY",
-          "HEAD,NECK&LOW BACKACHE TREATMENT",
-          "PAEDIATRIC NEUROSURGERY",
-          "MINIMALLY INVASIVE BRAIN & SPINE SURGERY",
-          "BRAIN AND SPINE TUMOR SURGERY",
-          "CEREBROVASCULAR SURGERY",
-          "SPINAL INJECTION THERAPY (EPIDURAL,TRANSFORMINAL etc...)",
-          "VERTEBROPLASTY (FOR OSTEOPOROTIC COMPRESSION FRACTURES)",
-          "ENDOSCOPIC SPINE SURGERY"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR MUDDADA RAVI KIRAN",
-        "qualification": [
-          "MD,DM CARDIOLOGY-CONSULTANT INTERVENTIONAL CARDIOLOGY"
-        ],
-        "depertment": "Cardiologist",
-        "specialization": "CONSULTANT INTERVENTIONAL CARDIOLOGY",
-        "work_location": "vizag",
-        "experience": "10 Years",
-        "bio": [
-          "Dr. Muddada Ravi Kiran is an experienced Interventional Cardiologist with expertise in advanced cardiac procedures such as coronary and peripheral angioplasty, permanent pacemaker implantation, and IABP-assisted heart failure management. He is skilled in performing percutaneous balloon mitral valvotomy, device closures for ASD and PDA, and utilizes IVUS and OCT guidance for precision in complex angioplasties. Dr. Ravi Kiran is dedicated to delivering patient-focused, cutting-edge cardiovascular care."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_MUDDADA_RAVI_KIRAN.png",
-        "education": [
-          "MBBS:ANDHRA MEDICAL COLLEGE",
-          "MD-GENERAL MEDICINE:ANDHRA MEDICAL COLLEGE.",
-          "DM-CARDIOLOGY NIMS HYDERABAD"
-        ],
-        "area_expertise": [
-          "CORONARY ANGIOPLASTY",
-          "PERIPHERAL ANGIOPLASTY",
-          "PERMANENT PACEMAKER IMPLANTATION",
-          "IABP,MANAGEMENT OF HEART FAILURE",
-          "PERCUTANEOUS BALLOON MITRAL VALVOTOMY",
-          "DEVICE CLOSURE FOR ASD AND PDA",
-          "IVUS,OCT GUIDED ANGIOPLASTY"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR SUBRAMANYAM S.S PENNERU",
-        "qualification": [
-          "MBBS,MD,",
-          "DM(NIMS)GLOD MEDALIST"
-        ],
-        "depertment": "Cardiologist",
-        "specialization": "Sr.CONSULTANT INERVENTIONAL CARDIOLOGIST&ENDOVASCULAR INTERVENTIONIST",
-        "work_location": "vizag",
-        "experience": "20 Years",
-        "bio": [
-          "Dr. Subramanyam S.S. Penneru is a highly skilled Cardiologist with expertise in diagnosing and managing coronary artery disease, heart failure, and complex valvular disorders. He is experienced in structural heart interventions such as TAVR and is proficient in arrhythmia management, including pacemaker and ICD implantation. With a strong focus on evidence-based care, Dr. Subramanyam is committed to improving cardiac outcomes through precision and compassion."
-        ],
-        "awards": [
-          "GLOD MEDALIST"
-        ],
-        "profile": "assets/vizag_doctors/DR_SUBRAMANYAM_S_S_PENNERU.png",
-        "education": [
-          "MBBS,MD,DM(NIMS)GLOD MEDALIST (NIZAM INSTITUTE OF MEDICAL SCIENCES)"
-        ],
-        "area_expertise": [
-          "EXPERT IN DIAGNOSING AND TREATING CORONARY DISEASE",
-          "MANAGING HEART FAILURE,VALVULAR DISEASE & STRUCTURAL INTERVENTIONS LIKE TAVR",
-          "PROFICIENT IN ARRHYTHMIA MANAGEMENT, INCLUDING PACEMAKER IMPLANTATION",
-          "ICD PLACEMENT"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR VIDYA SAGAR SAMANA",
-        "qualification": [
-          "MBBS",
-          "MS GENERAL AND LAPARSCOPIC SURGEON"
-        ],
-        "depertment": "General Surgery",
-        "specialization": " GENERAL AND LASER &  LAPAROSCOPIC SURGEON",
-        "work_location": "vizag",
-        "experience": "6 Years",
-        "bio": [
-          "Dr. Vidya Sagar Samana is an experienced General and Laparoscopic Surgeon with expertise in minimal access surgeries and a wide range of abdominal procedures. He specializes in advanced hernia repairs, laser proctology, and laser treatment for varicose veins. Known for his precision and patient-centered approach, Dr. Vidya Sagar is dedicated to delivering safe, minimally invasive solutions for faster recovery and improved outcomes."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_VIDYA_SAGAR_SAMANA.png",
-        "education": [
-          "KIMS - AMALAPURAM",
-          "AMC , KGH - VISAKHAPATNAM"
-        ],
-        "area_expertise": [
-          "ALL MINIMAL ACCESS SURGERIES,",
-          "ABDOMINAL SURGERIES,",
-          "ALL HERNIA REPAIRS,",
-          "LASER PROPTOLOGY,",
-          "LASER VARICOSVEINS"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR L VENKATESH",
-        "qualification": [
-          "M.D GEN. GENERAL MEDICINE"
-        ],
-        "depertment": "General Physician",
-        "specialization": "GENERAL MEDICINE",
-        "work_location": "vizag",
-        "experience": "20 Years",
-        "bio": [
-          "Dr. L. Venkattesh is a dedicated General Physician with broad clinical expertise in managing both acute and chronic medical conditions. He is particularly skilled in treating critical cases such as poisoning, snakebites, and alcohol intoxication, as well as complicated infections like cerebral malaria, dengue, scrub typhus, and leptospirosis. Dr. Venkattesh also focuses on the long-term management of chronic diseases including diabetes, hypertension, thyroid disorders, and asthma, offering personalized and evidence-based care. His holistic approach and commitment to accurate diagnosis make him a trusted physician for comprehensive internal medicine."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_L_VENKATESH.png",
-        "education": [
-          ""
-        ],
-        "area_expertise": [
-          "CRITICAL CASES LIKE POISONING,SNAKEBITES,AND ALCOHOL INTOXICATION",
-          "GENERAL MEDICINE, DIABETES",
-          "HYPERTENSION,THYROID DISORDER",
-          "COMPLICATED CASES OF CEREBRAL MALARIA,DENGUE,SCRUB TYPHUS AND LEPTOSPIROSIS",
-          "CHRONIC AILMENTS LIKE DIABETES,HYPERTENSION, THYROID DISORDERS AND ASTHMA"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR B V R N VARMA ",
-        "qualification": [
-          "MBBS,D.ORTHO,",
-          "MCH ORTHO"
-        ],
-        "depertment": "Orthopedic Surgeon",
-        "specialization": "CONSULTANT ORTHOPAEDIC SURGEON&JOINT REPLACEMENT SURGEON INSTITUTE OF BONE &JOINT CARE",
-        "work_location": "vizag",
-        "experience": "25 Years",
-        "bio": [
-          "Dr. B. V. R. N. Varma is an experienced Orthopedic Surgeon with expertise in joint replacement and revision joint replacement surgeries. He is skilled in managing a wide range of fracture cases, as well as performing arthroscopic and spine surgeries. Dr. Varma combines advanced surgical techniques with compassionate care to help patients regain mobility and improve their quality of life. He stays updated with the latest advancements in orthopedic care and emphasizes a patient-centric approach. His clinical acumen and precision in surgical execution make him a trusted name in the field of orthopedics."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_B_V_R_N _ARMA.png",
-        "education": [
-          ""
-        ],
-        "area_expertise": [
-          "JOINT REPLACEMENT SURGERY",
-          "REVISION JOINT REPLACEMENT SURGEON",
-          "FACTURE MANAGEMENT",
-          "ORTHOSCOPIC SURGERY/SPINE SURGERY"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR B RAJSEKHAR",
-        "qualification": [
-          "MBBS,MD(PEDIATRICS),",
-          "FIAP"
-        ],
-        "depertment": "Pediatrician",
-        "specialization": "Sr Consultant Pediatrician",
-        "work_location": "vizag",
-        "experience": "30 Years",
-        "bio": [
-          "Dr Rajsekhar Batchu is an eminent paediatrician with a rich experience of 26 years. His zeal towards paediatrics is evident from his efforts in organising many events related to it. Dr Rajsekhar also holds a post of President for the Indian Academy of Paediatrics, Andhra Pradesh. He has studied MBBS and MD from M K C G Medical College Berhampur, Odisha. He has completed his post-graduate programme in ‘Paediatric Nutrition’ from the esteemed Boston University and Columbia University."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_B_RAJSEKHAR.png",
-        "education": [
-          ""
-        ],
-        "area_expertise": [
-          "VACCINOLOGY",
-          "INFECTIOUS DISEASE",
-          "RESPIRATORY DISEASE",
-          "GROWTH AND DEVELOPMENT",
-          "NUTRITION"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR SANDEEP ANAND CHINTALA",
-        "qualification": [
-          "MBBS",
-          "DEM",
-          "DCH"
-        ],
-        "depertment": "Neonatalogist",
-        "specialization": "CONSULTANT NEONATALOGY",
-        "work_location": "vizag",
-        "experience": "",
-        "bio": [
-          "Dr. Sandeep Anand Chintala is a dedicated Neonatologist with expertise in managing a wide spectrum of newborn health conditions, including common neonatal problems and critical care emergencies. He has significant experience in providing care for extreme preterm babies, offering advanced respiratory support and ventilation when required. Dr. Sandeep specializes in the management of neonatal infections and sepsis, and conducts neurodevelopmental follow-up assessments to ensure healthy growth and development. With a strong focus on precision and compassionate care, he plays a key role in stabilizing and treating newborns in critical conditions."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_SANDEEP_ANAND_CHINTALA.png",
-        "education": [
-          "DEM:DIPLOMA IN EMERGENCY MEDICINE IN (UK)",
-          "DCH:NEONATAL FELLOW, NUS ,SINGAPORE",
-          "FIN:NEONATAL FELLOW, NUS ,SINGAPORE",
-          "FNNF:FELLOWSHIP IN NEONATOLOGY"
-        ],
-        "area_expertise": [
-          "COMMON NEONATAL PROBLEMS AND GENERAL NEONATAL DISEASES",
-          "EXTREME PRETERM CARE",
-          "NEONATAL EMERGENCIES",
-          "NEONATAL CRITICAL CARE",
-          "NEURODEVELOPMENTAL FOLLOW-UP ASSESSMENT AND CARE",
-          "MANAGEMENT OF NEONATAL INFECTIONS AND SEPSIS",
-          "RESPIRATORY DISTRESS AND VENTILATION SUPPORT IN NEONATES"
-        ],
-        "fellowships": "FNNF,FIN,FELLOWSHIP IN NEONATOLOGY",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR SRIDEVI NELLIMARLA",
-        "qualification": [
-          "MBBS",
-          " DGO,(DNB),",
-          "DRM(GERMANY)"
-        ],
-        "depertment": "Chief Fertility Consultant",
-        "specialization": "INFERTILITY SPECIALIST",
-        "work_location": "vizag",
-        "experience": "26 Years",
-        "bio": [
-          "Dr. Sridevi Nellimarla has worked with reputable IVF clinics for over a decade. Many patients have sought her help with their fertility issues.",
-          "In addition to performing all IVF-related procedures, she specializes in fertility enhancement surgeries and fertility evaluations.",
-          "Experienced as a Fertility Specialist at Shree clinic and Giggles by Omni RK Fertility Center, Vizag, with exemplary results.",
-          "With the use of state-of-the-art infrastructure, a laboratory supported by an in-house team of embryologists, andrologists, clinical psychologists, and support staff, Dr. Sridevi has been able to deliver good results."
-        ],
-        "awards": [
-          ""
-        ],
-        "profile": "assets/vizag_doctors/DR_SRIDEVI_NELLIMARLA.png",
-        "education": [
-          ""
-        ],
-        "area_expertise": [
-          "FEMALE FERTILITY",
-          "MALE FERTILITY",
-          "HORMONAL EVALUATION",
-          "UTERINE EVALUATIONS",
-          "HYSTEROSCOPY",
-          "LAPAROSCOPY",
-          "IUI, IVF, ICSI, TESE - ICSI",
-          "VARICOCELECTOMY",
-          "FERTILITY ENHANCING SURGERIES"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
-      },
-      {
-        "name": "DR M VIJAYKANTH",
-        "qualification": [
-          "MD(ANAESTHESIA)"
-        ],
-        "depertment": "Chief Anaesthesiologist",
-        "specialization": "ANAESTHESIA",
-        "work_location": "vizag",
-        "experience": "22 Years",
-        "bio": [
-          "Dr. M Vijaykanth is a skilled and experienced specialist in Pediatric Anesthesia, dedicated to ensuring safe and effective anesthesia care for infants, children, and adolescents. With a thorough understanding of pediatric physiology and advanced anesthetic techniques, he focuses on minimizing risk and ensuring comfort during surgical and diagnostic procedures. His expertise ensures optimal care tailored to the unique needs of young patients across various clinical settings."
-        ],
-        "awards": [
-          "Presented 2 papers on National Conference, Published 4 papers on Reputed Journals"
-        ],
-        "profile": "assets/vizag_doctors/DR_M_VIJAYKANTH.png",
-        "education": [
-          "KMC, MANGALORE"
-        ],
-        "area_expertise": [
-          "PEDIATRIC ANAESTHESIA"
-        ],
-        "fellowships": "",
-        "availability": "",
-        "publications": ""
       }
     ]
   },

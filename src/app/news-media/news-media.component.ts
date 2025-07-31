@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
 import { ActivatedRoute, Router } from '@angular/router';
 import { NewsService } from '../services/news.service';
+import { HttpBackend, HttpClient } from '@angular/common/http';
 
 @Component({
   selector: 'app-news-media',
@@ -10,47 +11,8 @@ import { NewsService } from '../services/news.service';
 })
 export class NewsMediaComponent {
   media_type = 1;
-  news: any[] = [];
-  // news = [
-  //   {
-  //     title: 'Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony',
-  //     description: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',
-  //     image: 'assets/images/news_images.png',
-  //     date: 'January 20, 2025'
-  //   },
-  //   {
-  //     title: 'Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony',
-  //     description: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',
-  //     image: 'assets/images/news_images.png',
-  //     date: 'January 20, 2025'
-
-  //   },
-  //   {
-  //     title: 'Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony',
-  //     description: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',
-  //     image: 'assets/images/news_images.png',
-  //     date: 'January 20, 2025'
-
-  //   },
-  //   {
-  //     title: 'Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony',
-  //     description: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',
-  //     image: 'assets/images/news_images.png',
-  //     date: 'January 20, 2025'
-  //   },
-  //   {
-  //     title: 'Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony',
-  //     description: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',
-  //     image: 'assets/images/news_images.png',
-  //     date: 'January 20, 2025'
-  //   },
-  //   {
-  //     title: 'Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony',
-  //     description: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...',
-  //     image: 'assets/images/news_images.png',
-  //     date: 'January 20, 2025'
-  //   }
-  // ];
+  allNews: any[] = [];
+  
   videos = [
     {
       id: 1,
@@ -127,7 +89,7 @@ export class NewsMediaComponent {
   playerWidth = window.innerWidth < 768 ? 320 : 640;
   playerHeight = window.innerWidth < 768 ? 180 : 360;
 
-  constructor(private activated_route:ActivatedRoute,private router: Router, public sanitizer: DomSanitizer, private newsservice: NewsService) {
+  constructor(private http:HttpClient, private activated_route:ActivatedRoute,private router: Router, public sanitizer: DomSanitizer, private newsservice: NewsService) {
   }
 
   ngOnInit() {
@@ -135,7 +97,8 @@ export class NewsMediaComponent {
       console.log('Query Params:', params);
     });
     window.scrollTo(0, 0)
-    this.getNewsDetails();
+    // this.getNewsDetails();
+    this.onLoadNews();
   }
 
   showMedia(index: number) {
@@ -160,16 +123,24 @@ export class NewsMediaComponent {
     return `${url}?autoplay=1&mute=0&modestbranding=1&rel=0&showinfo=0&enablejsapi=1`;
   }
 
-  getNewsDetails() {
-    this.newsservice.getAllNews().subscribe((response: any) => {
-      if (response && response.data && response.data.length > 0) {
-        this.news = response.data[0].news;
-      } else {
-        console.error('No data found in the response');
-      }
-    }, (error: any) => {
-      console.error('Error fetching news details:', error);
-    });
+  // getNewsDetails() {
+  //   this.newsservice.getAllNews().subscribe((response: any) => {
+  //     if (response && response.data && response.data.length > 0) {
+  //       this.allNews = response.data[0].news;
+  //     } else {
+  //       console.error('No data found in the response');
+  //     }
+  //   }, (error: any) => {
+  //     console.error('Error fetching news details:', error);
+  //   });
+  // }
+
+  onLoadNews(){
+    this.http.get<any>('assets/json_data_files/news.json').subscribe((news_json:any)=>{
+this.allNews = news_json.news;
+console.log(this.allNews,'testing...');
+
+    })
   }
 
 
