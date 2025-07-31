@@ -17,7 +17,7 @@
                     <div class="col-md-3 col-12 d-flex align-items-center justify-content-center mb-3 mb-md-0"
                         (click)="goToDoctorDetails(details['name'])">
                         <img [src]="details['profile'] ? details['profile'] : 'assets/our_doctors/doctor_dummy_image.svg'"
-                            [alt]="details['doctor_name'] || 'Doctor Profile Image'" class="img-fluid rounded-circle"
+                            [alt]="details['name'] || 'Doctor Profile Image'" class="img-fluid rounded-circle"
                             width="140" height="140">
                         <!-- <img src="assets/our_doctors/doctor_dummy_image.svg" alt=""> -->
                     </div>

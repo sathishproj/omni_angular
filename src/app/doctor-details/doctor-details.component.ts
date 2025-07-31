@@ -53,7 +53,9 @@ getDoctorDetails(): void {
       }
       this.doctors = allDoctors.filter((doctor: any) =>
         doctor.name?.trim().toLowerCase() === this.doctor_name.toLowerCase()
-      );
+      
+    );
+    console.log(this.doctors,'doctors...');
       if (this.doctors.length === 0) {
       }
     },

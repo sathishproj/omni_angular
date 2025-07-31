@@ -26,7 +26,8 @@
         <div class="col-lg-8">
           <div class="card p-4" style="box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);">
             <div>
-              <h5 class="section-title mt-4"><img class="me-3" src="assets/our_doctors/area_of_expert.svg" alt="">Area
+              <h5 class="section-title mt-4"><img class="me-3" src="assets/our_doctors/area_of_expertise.png"
+                  alt="" width="60px" height="69px">Area
                 of Expertise</h5>
               <!-- <ul class="">
                 <li>{{doctor['area_expertise']}}</li>
@@ -38,8 +39,7 @@
               </div>
             </div>
             <hr style="border: 2px solid #000 !important">
-            <h5 class="section-title mt-4"><img class="me-2" src="assets/our_doctors/education_image.svg"
-                alt="">Education
+            <h5 class="section-title mt-4"><img class="me-2" src="assets/our_doctors/education.png" alt="" width="60px" height="69px">Education
             </h5>
             <span>{{doctor['education']}}</span>
             <!-- <ul class="">
@@ -63,19 +63,29 @@
 
             <div class="card p-4 mx-4" style="box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);">
               <div class="d-flex align-items-center gap-2 mb-3">
-                <img src="assets/our_doctors/experience_icon.svg" alt="Experience Icon" class="img-fluid">
+                <img src="assets/our_doctors/experience.png" alt="Experience Icon" class="img-fluid" width="60px" height="69px">
                 <h6 class="mb-0 head">Experience: <span class="desc">{{doctor['experience']}}</span></h6>
               </div>
               <hr style="border: 2px solid #000 !important">
               <div class="d-flex align-items-center gap-2 mb-3">
-                <img src="assets/our_doctors/specialization_icon.svg" alt="Specialization Icon" class="img-fluid">
+                <img src="assets/our_doctors/specialization.png" alt="Specialization Icon" class="img-fluid" width="60px" height="69px">
                 <h6 class="mb-0 head">Specialization: <br> <span class="desc">{{doctor['specialization']}}</span></h6>
+              </div>
+              <hr style="border: 2px solid #000 !important" *ngIf="doctor['awards'] != ''">
+              <div *ngIf="doctor['awards'] != ''">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <img src="assets/our_doctors/awards.png" alt="Award Icon" class="img-fluid" width="60px" height="69px">
+                  <h6 class="mb-0 head">Awards</h6>
+                </div>
+                <p class="mb-0 about-text mt-2 small">
+                  {{doctor['awards']}}
+                </p>
               </div>
               <hr style="border: 2px solid #000 !important" *ngIf="doctor['fellowships'] != ''">
               <div *ngIf="doctor['fellowships'] != ''">
                 <div class="d-flex align-items-center gap-2 mb-2">
-                  <img src="assets/our_doctors/award_icon.svg" alt="Award Icon" class="img-fluid">
-                  <h6 class="mb-0 head">Fellowships Awarded</h6>
+                  <img src="assets/our_doctors/fellowship.png" alt="Award Icon" class="img-fluid" width="60px" height="69px">
+                  <h6 class="mb-0 head">fellowships</h6>
                 </div>
                 <p class="mb-0 about-text mt-2 small">
                   {{doctor['fellowships']}}
