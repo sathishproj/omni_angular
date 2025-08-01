@@ -162,3 +162,7 @@
     font-family: 'roboto';
 
 }
+select.form-select {
+  position: relative;
+  z-index: 1;
+}

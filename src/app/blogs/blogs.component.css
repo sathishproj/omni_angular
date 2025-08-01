@@ -42,7 +42,7 @@ h2 {
 }
 /*** Banner End ***/
 .sidebar {
-  background: linear-gradient(to right, #70bf45,  rgb(15, 157, 204));
+  background: rgb(15, 157, 204);
   border-radius: 12px;
   padding: 20px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
@@ -74,7 +74,7 @@ h2 {
   font-size: 1.1rem;
   cursor: pointer;
   border-radius: 8px;
-  background-color: rgba(24, 235, 196, 0.1); /* Transparent white background */
+  background-color: rgb(40 171 215); /* Transparent white background */
   color: white; /* White text on dark background */
   transition: background-color 0.3s, transform 0.3s, color 0.3s;
 }

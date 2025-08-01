@@ -12,7 +12,7 @@ export class OurDoctorsComponent {
   doctors: any[] = [];
   selectedLocation = '';
   selectedSpeciality = '';
-  searchTerm = ''; // ✅ NEW for doctor name input
+  searchTerm = '';
   specialities: string[] = [];
   locations: string[] = [];
 
@@ -22,45 +22,95 @@ export class OurDoctorsComponent {
     this.getDoctorDetails();
   }
 
-getDoctorDetails() {
-  this.doctorservice.getDoctors().subscribe((data: any) => {
-    this.allDoctorData = data.data || [];
-    this.doctors = this.allDoctorData.flatMap(loc => loc.doctors);
+  getDoctorDetails() {
+    this.doctorservice.getDoctors().subscribe((data: any) => {
+      this.allDoctorData = data.data || [];
+      this.doctors = this.allDoctorData.flatMap(loc =>
+        loc.doctors.map((doc: any) => ({
+          ...doc,
+          doctor_name: doc.name,
+          doctor_location: doc.work_location.trim() || '',
+          doctor_designation: doc.depertment,
+          profile: doc.profile,
+          qualification: doc.qualification,
+          experience: doc.experience,
+          id: doc.id
+        }))
+      );
 
-    // Extract unique doctor_location values
-    this.locations = [...new Set(this.doctors.map(d => d.location?.[0]?.trim()).filter(Boolean))];
+      this.locations = [...new Set(this.doctors.map(d => d.doctor_location.trim()).filter(Boolean))];
+      console.log(this.locations, 'locations checking..');
 
-    // Extract unique doctor_designation values
-    this.specialities = [...new Set(this.doctors.map(d => d.doctor_designation?.trim()).filter(Boolean))];
-  });
-}
+      this.specialities = [...new Set(this.doctors.map(d => d.doctor_designation.trim()).filter(Boolean))];
+    });
+  }
 
-applyFilters() {
-  const name = this.searchTerm?.toLowerCase().trim() || '';
-  const location = this.selectedLocation?.toLowerCase().trim() || '';
-  const speciality = this.selectedSpeciality?.toLowerCase().trim() || '';
-
-  // Get all doctors from all locations
-  const allDoctors = this.allDoctorData.flatMap(loc => loc.doctors);
-
-  // Filter by all 3 conditions
-  this.doctors = allDoctors.filter(doc => {
-    const matchesName = !name || doc.doctor_name?.toLowerCase().includes(name);
-    const matchesLocation = !location || doc.doctor_location?.toLowerCase().trim() === location;
-    const matchesSpeciality = !speciality || doc.doctor_designation?.toLowerCase().includes(speciality);
-    return matchesName && matchesLocation && matchesSpeciality;
-  });
-}
-
+  onLocationChange() {
+    this.selectedSpeciality = ''; // Optional: reset selected specialty
+    this.updateSpecialitiesByLocation();
+    this.applyFilters();
+  }
 
 
 
-  goToDoctorDetails(doctor_name:string) {
-    console.log(doctor_name,'doctor_name...');
+  updateSpecialitiesByLocation() {
+    const location = this.selectedLocation.toLowerCase().trim();
+
+    const filteredByLocation = this.allDoctorData.flatMap(loc =>
+      loc.doctors
+        .filter((doc: any) =>
+          !location || doc.work_location?.toLowerCase().trim() === location // 👈 include all if empty
+        )
+        .map((doc: any) => doc.depertment?.trim())
+        .filter(Boolean)
+    );
+
+    this.specialities = [...new Set(filteredByLocation)];
+
+    // 🔄 Reset selected specialty if it doesn't exist in the updated list
+    if (!this.specialities.includes(this.selectedSpeciality)) {
+      this.selectedSpeciality = '';
+    }
+  }
+
+
+
+
+
+  applyFilters() {
+    this.updateSpecialitiesByLocation();
+    const name = this.searchTerm.toLowerCase().trim();
+    const location = this.selectedLocation.toLowerCase().trim();
+    const speciality = this.selectedSpeciality.toLowerCase().trim();
+
+    const allDoctors = this.allDoctorData.flatMap(loc =>
+      loc.doctors.map((doc: any) => ({
+        ...doc,
+        doctor_name: doc.name,
+        doctor_location: doc.work_location?.trim() || '',
+        doctor_designation: doc.depertment,
+        profile: doc.profile,
+        qualification: doc.qualification,
+        experience: doc.experience,
+        id: doc.id
+      }))
+    );
+
+    this.doctors = allDoctors.filter(doc => {
+      const matchesName = !name || doc.doctor_name?.toLowerCase().includes(name);
+      const matchesLocation = !location || doc.doctor_location?.toLowerCase() === location;
+      const matchesSpeciality = !speciality || doc.doctor_designation?.toLowerCase().includes(speciality);
+      return matchesName && matchesLocation && matchesSpeciality;
+    });
+  }
+
+
+
+
+
+  goToDoctorDetails(doctor_name: string) {
     this.router.navigate(['/doctor-details'], {
-      queryParams: {
-        selected_doctor: doctor_name
-      }
+      queryParams: { selected_doctor: doctor_name }
     });
   }
 

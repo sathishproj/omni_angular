@@ -12,7 +12,7 @@ import { HttpBackend, HttpClient } from '@angular/common/http';
 export class NewsMediaComponent {
   media_type = 1;
   allNews: any[] = [];
-  
+
   videos = [
     {
       id: 1,
@@ -48,6 +48,101 @@ export class NewsMediaComponent {
   ]
 
   testimonials = [
+    // <iframe width="560" height="315" src="https://www.youtube.com/embed/cU69sod1Cxw?si=BUSiADVxNlWPhtVW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    {
+      name: "",
+      profession: "",
+      text: "Omni Hospitals, Kukatpally | Trusted Multispeciality Hospital for Every Generation",
+      date: "Jun 13, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'ab1njKIEnfQ',
+      videoUrl: "https://www.youtube.com/embed/ab1njKIEnfQ"
+    },
+    {
+      name: "Mr. Diva Prasad ",
+      profession: "",
+      text: "From Near Death to Recovery | A Story of Hope and Healing",
+      date: "Apr 12, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'CM_y3X06Nkc',
+      videoUrl: "https://www.youtube.com/embed/CM_y3X06Nkc"
+    },
+    {
+      name: "",
+      profession: "",
+      text: "Miraculous Recovery After Total Knee Replacement Surgery || Omni Hospitals, Kukatpally",
+      date: "May 3, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'bxB3DoF2oYM',
+      videoUrl: "https://www.youtube.com/embed/bxB3DoF2oYM"
+    },
+    {
+      name: "",
+      profession: "",
+      text: "Successful Knee Pain Surgery | Koteshwar Rao's Recovery Story",
+      date: "Apr 15, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'dwNxv9xVl08',
+      videoUrl: "https://www.youtube.com/embed/dwNxv9xVl08"
+    },
+    {
+      name: "",
+      profession: "",
+      text: "Successful Knee Pain Surgery | Koteshwar Rao's Recovery Story",
+      date: "Apr 15, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'pSc6uKMEBo8',
+      videoUrl: "https://www.youtube.com/embed/pSc6uKMEBo8"
+    },
+    {
+      name: "Dr. Vinay Kumar",
+      profession: "General Physician",
+      text: "Monsoon Dengue Fever || Dr. Vinay Kumar Explained Symptoms & Prevention!",
+      date: "Jul 29, 2025 ",
+      videoPlayed: false,
+      thumbnailUrl: 'o2B35_wBzRs',
+      videoUrl: "https://www.youtube.com/embed/o2B35_wBzRs"
+    },
+    {
+      name: "Dr. Ranjith",
+      profession: "Pediatric Orthopedic Specialist",
+      text: "What is Clubfoot and How is it Treated? | Dr. Ranjith Nellore Mahesh Explains",
+      date: "Jun 11, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'zWpwfj3dUZg',
+      videoUrl: "https://www.youtube.com/embed/zWpwfj3dUZg"
+    },
+    {
+      name: "Dr. Sandeep Perima",
+      profession: "Nephrologist",
+      text: "Protect Your Kidneys Before It's Too Late!",
+      date: "Feb 22, 2025",
+      videoPlayed: false,
+      thumbnailUrl: '7K1n2aJBvTg',
+      videoUrl: "https://www.youtube.com/embed/7K1n2aJBvTg"
+    },
+    {
+      name: "Dr. Rajendar Byshetty",
+      profession: "Consultant",
+      text: "International Childhood Cancer Day",
+      date: "Feb 15, 2024",
+      videoPlayed: false,
+      thumbnailUrl: 'HX2yOEx7h1A',
+      videoUrl: "https://www.youtube.com/embed/HX2yOEx7h1A"
+    },
+    // above are given links ************************
+
+
+
+    {
+      name: "",
+      profession: "",
+      text: "Omni Hospital - Services",
+      date: "Dec 14, 2017",
+      videoPlayed: false,
+      thumbnailUrl: 'LH0L1P6CV9k',
+      videoUrl: "https://www.youtube.com/embed/LH0L1P6CV9k"
+    },
     {
       name: "Mr. S. A. Jeelan",
       profession: "Healthcare Provider",
@@ -67,29 +162,94 @@ export class NewsMediaComponent {
       videoUrl: "https://www.youtube.com/embed/5mGb2WtElQc"
     },
     {
-      name: "Murali Doe",
-      profession: "Software Engineer",
-      text: "Very helpful for career development and opportunities...",
-      date: "March 10, 2025",
+      name: "",
+      profession: "",
+      text: "Manaswini condition critical : Omni hospital doctors release health bulletin - TV9",
+      date: "Jul 10, 2019",
       videoPlayed: false,
-      thumbnailUrl: 'UjQpbG_qnnw',
-      videoUrl: "https://www.youtube.com/embed/UjQpbG_qnnw"
+      thumbnailUrl: '4CGEzSPNork',
+      videoUrl: "https://www.youtube.com/embed/4CGEzSPNork"
     },
     {
-      name: "Anil Doe",
-      profession: "Software Engineer",
-      text: "Top-notch services and great experience overall...",
-      date: "March 10, 2025",
+      name: "",
+      profession: "",
+      text: "Preventing Surgical Site Infection | Dr Udai Prakash | UDAI OMNI Hospital",
+      date: "Oct 11, 2023",
       videoPlayed: false,
-      thumbnailUrl: 'w6uX9jamcwQ',
-      videoUrl: "https://www.youtube.com/embed/w6uX9jamcwQ"
-    }
+      thumbnailUrl: 'DDfEhp4izqg',
+      videoUrl: "https://www.youtube.com/embed/DDfEhp4izqg"
+    },
+    {
+      name: "Omni Hospital - Kurnool",
+      profession: "",
+      text: "Omni Super Speciality Hospital, Kurnool aims to give the best healthcare service with new-age technology to all its patients.",
+      date: "Mar 20, 2018",
+      videoPlayed: false,
+      thumbnailUrl: 'ONIym0wzQXc',
+      videoUrl: "https://www.youtube.com/embed/ONIym0wzQXc"
+    },
+    {
+      name: "Dr Pramod Kumar Rao",
+      profession: "Cardiology",
+      text: "Heart Problems | Reasons And Treatment",
+      date: " Aug 14, 2018",
+      videoPlayed: false,
+      thumbnailUrl: 'ZhuYCbC5Stw',
+      videoUrl: "https://www.youtube.com/embed/ZhuYCbC5Stw"
+    },
+    {
+      name: "Dr Padmaja Subramanjum",
+      profession: "Gynaecologist",
+      text: "Talk about various woman health issues, their causes and other lesser known facts about the gynaecological issues.",
+      date: "Jun 1, 2018",
+      videoPlayed: false,
+      thumbnailUrl: 'C-dgATnDnGI',
+      videoUrl: "https://www.youtube.com/embed/C-dgATnDnGI"
+    },
+    {
+      name: " Dr. Srinivasulu Talacheru",
+      profession: "General Physician & Diabetologist",
+      text: "How to Control High Blood Pressure",
+      date: "May 17, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'CVkURb6Jz_E',
+      videoUrl: "https://www.youtube.com/embed/CVkURb6Jz_E"
+    },
+    {
+      name: "Dr Pramod Kumar Rao",
+      profession: "Cardiology",
+      text: "Listen to Dr Pramod Kumar Rao - Sr. Consultant - Dept. of Cardiology at Omni Hospital, Kukatpally talk about Cardiology treatments.",
+      date: " Aug 14, 2018",
+      videoPlayed: false,
+      thumbnailUrl: 'BjO0-aou74I',
+      videoUrl: "https://www.youtube.com/embed/BjO0-aou74I"
+    },
+
+
+    // {
+    //   name: "Murali Doe",
+    //   profession: "Software Engineer",
+    //   text: "Very helpful for career development and opportunities...",
+    //   date: "March 10, 2025",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'UjQpbG_qnnw',
+    //   videoUrl: "https://www.youtube.com/embed/UjQpbG_qnnw"
+    // },
+    // {
+    //   name: "Anil Doe",
+    //   profession: "Software Engineer",
+    //   text: "Top-notch services and great experience overall...",
+    //   date: "March 10, 2025",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'w6uX9jamcwQ',
+    //   videoUrl: "https://www.youtube.com/embed/w6uX9jamcwQ"
+    // }
   ];
 
   playerWidth = window.innerWidth < 768 ? 320 : 640;
   playerHeight = window.innerWidth < 768 ? 180 : 360;
 
-  constructor(private http:HttpClient, private activated_route:ActivatedRoute,private router: Router, public sanitizer: DomSanitizer, private newsservice: NewsService) {
+  constructor(private http: HttpClient, private activated_route: ActivatedRoute, private router: Router, public sanitizer: DomSanitizer, private newsservice: NewsService) {
   }
 
   ngOnInit() {
@@ -135,16 +295,16 @@ export class NewsMediaComponent {
   //   });
   // }
 
-  onLoadNews(){
-    this.http.get<any>('assets/json_data_files/news.json').subscribe((news_json:any)=>{
-this.allNews = news_json.news;
-console.log(this.allNews,'testing...');
+  onLoadNews() {
+    this.http.get<any>('assets/json_data_files/news.json').subscribe((news_json: any) => {
+      this.allNews = news_json.news;
+      console.log(this.allNews, 'testing...');
 
     })
   }
 
 
-  removeDuplicates(){
+  removeDuplicates() {
     const xamparray = ["banana", "apple", "orange", "guva", "pinapple", "banana", "apple", "orange"];
 
   }
