@@ -12,7 +12,7 @@ import { HttpBackend, HttpClient } from '@angular/common/http';
 export class NewsMediaComponent {
   media_type = 1;
   allNews: any[] = [];
-
+  
   videos = [
     {
       id: 1,
@@ -49,7 +49,7 @@ export class NewsMediaComponent {
 
   testimonials = [
     // <iframe width="560" height="315" src="https://www.youtube.com/embed/cU69sod1Cxw?si=BUSiADVxNlWPhtVW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    {
+     {
       name: "",
       profession: "",
       text: "Omni Hospitals, Kukatpally | Trusted Multispeciality Hospital for Every Generation",
@@ -58,7 +58,7 @@ export class NewsMediaComponent {
       thumbnailUrl: 'ab1njKIEnfQ',
       videoUrl: "https://www.youtube.com/embed/ab1njKIEnfQ"
     },
-    {
+{
       name: "Mr. Diva Prasad ",
       profession: "",
       text: "From Near Death to Recovery | A Story of Hope and Healing",
@@ -67,7 +67,7 @@ export class NewsMediaComponent {
       thumbnailUrl: 'CM_y3X06Nkc',
       videoUrl: "https://www.youtube.com/embed/CM_y3X06Nkc"
     },
-    {
+{
       name: "",
       profession: "",
       text: "Miraculous Recovery After Total Knee Replacement Surgery || Omni Hospitals, Kukatpally",
@@ -76,7 +76,7 @@ export class NewsMediaComponent {
       thumbnailUrl: 'bxB3DoF2oYM',
       videoUrl: "https://www.youtube.com/embed/bxB3DoF2oYM"
     },
-    {
+{
       name: "",
       profession: "",
       text: "Successful Knee Pain Surgery | Koteshwar Rao's Recovery Story",
@@ -103,7 +103,7 @@ export class NewsMediaComponent {
       thumbnailUrl: 'o2B35_wBzRs',
       videoUrl: "https://www.youtube.com/embed/o2B35_wBzRs"
     },
-    {
+ {
       name: "Dr. Ranjith",
       profession: "Pediatric Orthopedic Specialist",
       text: "What is Clubfoot and How is it Treated? | Dr. Ranjith Nellore Mahesh Explains",
@@ -112,7 +112,7 @@ export class NewsMediaComponent {
       thumbnailUrl: 'zWpwfj3dUZg',
       videoUrl: "https://www.youtube.com/embed/zWpwfj3dUZg"
     },
-    {
+ {
       name: "Dr. Sandeep Perima",
       profession: "Nephrologist",
       text: "Protect Your Kidneys Before It's Too Late!",
@@ -121,111 +121,216 @@ export class NewsMediaComponent {
       thumbnailUrl: '7K1n2aJBvTg',
       videoUrl: "https://www.youtube.com/embed/7K1n2aJBvTg"
     },
-    {
+ {
       name: "Dr. Rajendar Byshetty",
       profession: "Consultant",
       text: "International Childhood Cancer Day",
       date: "Feb 15, 2024",
       videoPlayed: false,
       thumbnailUrl: 'HX2yOEx7h1A',
-      videoUrl: "https://www.youtube.com/embed/HX2yOEx7h1A"
+      videoUrl: "https://www.youtube.com/embed/HX2yOEx7h1A" 
     },
-    // above are given links ************************
-
-
-
+     {
+      name: "Dr. Vijay Kumar Loya",
+      profession: "Orthospine Surgeon",
+      text: "Why Do Adults Suffer from Back Pain? ",
+      date: "Jan 23, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'YNd6Gl4a9bU',
+      videoUrl: "https://www.youtube.com/embed/YNd6Gl4a9bU"
+    },
+    {
+      name: "Dr. Neelima",
+      profession: "Plastic surgeon",
+      text: "Breaking Myths About Plastic Surgery with Dr. Neelima",
+      date: "Jan 2, 2025",
+      videoPlayed: false,
+      thumbnailUrl: 'LkkpdltkSD4',
+      videoUrl: "https://www.youtube.com/embed/LkkpdltkSD4"
+    },
+    {
+      name: "Dr. Vijay Kumar Loya",
+      profession: "orthopedic spine surgeon",
+      text: "Say Goodbye to Back & Neck Pain! | Expert Spine Care with Dr. Vijay Kumar Loya.",
+      date: "Dec 26, 2024",
+      videoPlayed: false,
+      thumbnailUrl: 'VFi7xqWEYdk',
+      videoUrl: "https://www.youtube.com/embed/VFi7xqWEYdk"
+    },
+    {
+      name: "Dr. Anudeep",
+      profession: "Consultant Neurologist",
+      text: "National Epilepsy Awareness Day 💜 | Take Action to Break the Stigma",
+      date: "Nov 17, 2024",
+      videoPlayed: false,
+      thumbnailUrl: 'E4nunyyFoV0',
+      videoUrl: "https://www.youtube.com/embed/E4nunyyFoV0"
+    },
+    {
+      name: "Dr. Bhanu Manjeera",
+      profession: "General and Laparoscopic Surgeon",
+      text: "Say Goodbye to Piles | Dr. Bhanu Manjeera Revised Treatment Guide at OMNI Hospitals",
+      date: "Nov 6, 2024",
+      videoPlayed: false,
+      thumbnailUrl: 'KcSBTsbjdHc',
+      videoUrl: "https://www.youtube.com/embed/KcSBTsbjdHc"
+    },
+    {
+      name: "",
+      profession: "Orthopaedic experts",
+      text: "Let's Prevent The Alarming Rise Of Arthritis India",
+      date: "Nov 1, 2024",
+      videoPlayed: false,
+      thumbnailUrl: 'xLSKOiq6gdo',
+      videoUrl: "https://www.youtube.com/embed/xLSKOiq6gdo"
+    },
     {
       name: "",
       profession: "",
-      text: "Omni Hospital - Services",
-      date: "Dec 14, 2017",
+      text: "A Remarkable Accident Recovery: #OmniSuccessStories",
+      date: "Oct 24, 2024",
       videoPlayed: false,
-      thumbnailUrl: 'LH0L1P6CV9k',
-      videoUrl: "https://www.youtube.com/embed/LH0L1P6CV9k"
+      thumbnailUrl: 'wuR_fkYqn2o',
+      videoUrl: "https://www.youtube.com/embed/wuR_fkYqn2o"
     },
-    {
-      name: "Mr. S. A. Jeelan",
-      profession: "Healthcare Provider",
-      text: "Omni Hospitals proudly inaugurated station naming rights...",
-      date: "January 20, 2025",
-      videoPlayed: false,
-      thumbnailUrl: 'F6PTu29AhUE',
-      videoUrl: "https://www.youtube.com/embed/F6PTu29AhUE"
-    },
-    {
-      name: "Anand Doe",
-      profession: "Software Engineer",
-      text: "This platform helped me a lot in my career growth...",
-      date: "March 10, 2025",
-      videoPlayed: false,
-      thumbnailUrl: '5mGb2WtElQc',
-      videoUrl: "https://www.youtube.com/embed/5mGb2WtElQc"
-    },
-    {
+      {
       name: "",
       profession: "",
-      text: "Manaswini condition critical : Omni hospital doctors release health bulletin - TV9",
-      date: "Jul 10, 2019",
+      text: "A Successful Anterior Cervical Discectomy and Fusion #OmniSuccessStories",
+      date: "Sep 12, 2024",
       videoPlayed: false,
-      thumbnailUrl: '4CGEzSPNork',
-      videoUrl: "https://www.youtube.com/embed/4CGEzSPNork"
+      thumbnailUrl: '9JaQSyLqIjw',
+      videoUrl: "https://www.youtube.com/embed/9JaQSyLqIjw"
     },
-    {
+      {
       name: "",
       profession: "",
-      text: "Preventing Surgical Site Infection | Dr Udai Prakash | UDAI OMNI Hospital",
-      date: "Oct 11, 2023",
+      text: "Say Goodbye to Knee Pain: Discover the Power of Minimally Invasive Knee Injections",
+      date: "Aug 31, 2024",
       videoPlayed: false,
-      thumbnailUrl: 'DDfEhp4izqg',
-      videoUrl: "https://www.youtube.com/embed/DDfEhp4izqg"
+      thumbnailUrl: '1kyh9eLBBI8',
+      videoUrl: "https://www.youtube.com/embed/1kyh9eLBBI8"
+    },
+      {
+      name: "Dr. Payal Chitransi",
+      profession: "Sr. Consultant - Department of ENT",
+      text: "Let's Understand About Allergic Rhinitis",
+      date: "Aug 20, 2024",
+      videoPlayed: false,
+      thumbnailUrl: '2oIZVtGQWuc',
+      videoUrl: "https://www.youtube.com/embed/2oIZVtGQWuc"
     },
     {
-      name: "Omni Hospital - Kurnool",
+      name: "Dr. Raju Kakarla",
+      profession: "Consultant Pediatrician",
+      text: "Let's Understand About The Right Use Of Paracetamol From Our Expert's Desk",
+      date: "May 30, 2024",
+      videoPlayed: false,
+      thumbnailUrl: 'q86AX-CPJbo',
+      videoUrl: "https://www.youtube.com/embed/q86AX-CPJbo"
+    },
+     {
+      name: "",
       profession: "",
-      text: "Omni Super Speciality Hospital, Kurnool aims to give the best healthcare service with new-age technology to all its patients.",
-      date: "Mar 20, 2018",
+      text: "Let's Understand About Gangrene With A Patient Success Story #OmniSuccessStories",
+      date: "May 17, 2024",
       videoPlayed: false,
-      thumbnailUrl: 'ONIym0wzQXc',
-      videoUrl: "https://www.youtube.com/embed/ONIym0wzQXc"
+      thumbnailUrl: 'VghI8dKGgb8',
+      videoUrl: "https://www.youtube.com/embed/VghI8dKGgb8"
     },
-    {
-      name: "Dr Pramod Kumar Rao",
-      profession: "Cardiology",
-      text: "Heart Problems | Reasons And Treatment",
-      date: " Aug 14, 2018",
-      videoPlayed: false,
-      thumbnailUrl: 'ZhuYCbC5Stw',
-      videoUrl: "https://www.youtube.com/embed/ZhuYCbC5Stw"
-    },
-    {
-      name: "Dr Padmaja Subramanjum",
-      profession: "Gynaecologist",
-      text: "Talk about various woman health issues, their causes and other lesser known facts about the gynaecological issues.",
-      date: "Jun 1, 2018",
-      videoPlayed: false,
-      thumbnailUrl: 'C-dgATnDnGI',
-      videoUrl: "https://www.youtube.com/embed/C-dgATnDnGI"
-    },
-    {
-      name: " Dr. Srinivasulu Talacheru",
-      profession: "General Physician & Diabetologist",
-      text: "How to Control High Blood Pressure",
-      date: "May 17, 2025",
-      videoPlayed: false,
-      thumbnailUrl: 'CVkURb6Jz_E',
-      videoUrl: "https://www.youtube.com/embed/CVkURb6Jz_E"
-    },
-    {
-      name: "Dr Pramod Kumar Rao",
-      profession: "Cardiology",
-      text: "Listen to Dr Pramod Kumar Rao - Sr. Consultant - Dept. of Cardiology at Omni Hospital, Kukatpally talk about Cardiology treatments.",
-      date: " Aug 14, 2018",
-      videoPlayed: false,
-      thumbnailUrl: 'BjO0-aou74I',
-      videoUrl: "https://www.youtube.com/embed/BjO0-aou74I"
-    },
-
-
+// above are given links ************************
+    // {
+    //   name: "",
+    //   profession: "",
+    //   text: "Omni Hospital - Services",
+    //   date: "Dec 14, 2017",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'LH0L1P6CV9k',
+    //   videoUrl: "https://www.youtube.com/embed/LH0L1P6CV9k"
+    // },
+    // {
+    //   name: "Mr. S. A. Jeelan",
+    //   profession: "Healthcare Provider",
+    //   text: "Omni Hospitals proudly inaugurated station naming rights...",
+    //   date: "January 20, 2025",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'F6PTu29AhUE',
+    //   videoUrl: "https://www.youtube.com/embed/F6PTu29AhUE"
+    // },
+    // {
+    //   name: "Anand Doe",
+    //   profession: "Software Engineer",
+    //   text: "This platform helped me a lot in my career growth...",
+    //   date: "March 10, 2025",
+    //   videoPlayed: false,
+    //   thumbnailUrl: '5mGb2WtElQc',
+    //   videoUrl: "https://www.youtube.com/embed/5mGb2WtElQc"
+    // },
+    //  {
+    //   name: "",
+    //   profession: "",
+    //   text: "Manaswini condition critical : Omni hospital doctors release health bulletin - TV9",
+    //   date: "Jul 10, 2019",
+    //   videoPlayed: false,
+    //   thumbnailUrl: '4CGEzSPNork',
+    //   videoUrl: "https://www.youtube.com/embed/4CGEzSPNork"
+    // },
+    // {
+    //   name: "",
+    //   profession: "",
+    //   text: "Preventing Surgical Site Infection | Dr Udai Prakash | UDAI OMNI Hospital",
+    //   date: "Oct 11, 2023",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'DDfEhp4izqg',
+    //   videoUrl: "https://www.youtube.com/embed/DDfEhp4izqg"
+    // },
+    //  {
+    //   name: "Omni Hospital - Kurnool",
+    //   profession: "",
+    //   text: "Omni Super Speciality Hospital, Kurnool aims to give the best healthcare service with new-age technology to all its patients.",
+    //   date: "Mar 20, 2018",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'ONIym0wzQXc',
+    //   videoUrl: "https://www.youtube.com/embed/ONIym0wzQXc"
+    // },
+    // {
+    //   name: "Dr Pramod Kumar Rao",
+    //   profession: "Cardiology",
+    //   text: "Heart Problems | Reasons And Treatment",
+    //   date: " Aug 14, 2018",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'ZhuYCbC5Stw',
+    //   videoUrl: "https://www.youtube.com/embed/ZhuYCbC5Stw"
+    // },
+    // {
+    //   name: "Dr Padmaja Subramanjum",
+    //   profession: "Gynaecologist",
+    //   text: "Talk about various woman health issues, their causes and other lesser known facts about the gynaecological issues.",
+    //   date: "Jun 1, 2018",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'C-dgATnDnGI',
+    //   videoUrl: "https://www.youtube.com/embed/C-dgATnDnGI"
+    // },
+    // {
+    //   name: " Dr. Srinivasulu Talacheru",
+    //   profession: "General Physician & Diabetologist",
+    //   text: "How to Control High Blood Pressure",
+    //   date: "May 17, 2025",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'CVkURb6Jz_E',
+    //   videoUrl: "https://www.youtube.com/embed/CVkURb6Jz_E"
+    // },
+    // {
+    //   name: "Dr Pramod Kumar Rao",
+    //   profession: "Cardiology",
+    //   text: "Listen to Dr Pramod Kumar Rao - Sr. Consultant - Dept. of Cardiology at Omni Hospital, Kukatpally talk about Cardiology treatments.",
+    //   date: " Aug 14, 2018",
+    //   videoPlayed: false,
+    //   thumbnailUrl: 'BjO0-aou74I',
+    //   videoUrl: "https://www.youtube.com/embed/BjO0-aou74I"
+    // },
+    
+    
     // {
     //   name: "Murali Doe",
     //   profession: "Software Engineer",
@@ -249,7 +354,7 @@ export class NewsMediaComponent {
   playerWidth = window.innerWidth < 768 ? 320 : 640;
   playerHeight = window.innerWidth < 768 ? 180 : 360;
 
-  constructor(private http: HttpClient, private activated_route: ActivatedRoute, private router: Router, public sanitizer: DomSanitizer, private newsservice: NewsService) {
+  constructor(private http:HttpClient, private activated_route:ActivatedRoute,private router: Router, public sanitizer: DomSanitizer, private newsservice: NewsService) {
   }
 
   ngOnInit() {
@@ -295,16 +400,16 @@ export class NewsMediaComponent {
   //   });
   // }
 
-  onLoadNews() {
-    this.http.get<any>('assets/json_data_files/news.json').subscribe((news_json: any) => {
-      this.allNews = news_json.news;
-      console.log(this.allNews, 'testing...');
+  onLoadNews(){
+    this.http.get<any>('assets/json_data_files/news.json').subscribe((news_json:any)=>{
+this.allNews = news_json.news;
+console.log(this.allNews,'testing...');
 
     })
   }
 
 
-  removeDuplicates() {
+  removeDuplicates(){
     const xamparray = ["banana", "apple", "orange", "guva", "pinapple", "banana", "apple", "orange"];
 
   }
