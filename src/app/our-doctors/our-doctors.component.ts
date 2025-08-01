@@ -30,7 +30,7 @@ export class OurDoctorsComponent {
           ...doc,
           doctor_name: doc.name,
           doctor_location: doc.work_location.trim() || '',
-          doctor_designation: doc.depertment,
+          doctor_designation: doc.specialization,
           profile: doc.profile,
           qualification: doc.qualification,
           experience: doc.experience,
@@ -61,7 +61,7 @@ export class OurDoctorsComponent {
         .filter((doc: any) =>
           !location || doc.work_location?.toLowerCase().trim() === location // 👈 include all if empty
         )
-        .map((doc: any) => doc.depertment?.trim())
+        .map((doc: any) => doc.specialization?.trim())
         .filter(Boolean)
     );
 
@@ -88,7 +88,7 @@ export class OurDoctorsComponent {
         ...doc,
         doctor_name: doc.name,
         doctor_location: doc.work_location?.trim() || '',
-        doctor_designation: doc.depertment,
+        doctor_designation: doc.specialization,
         profile: doc.profile,
         qualification: doc.qualification,
         experience: doc.experience,
