@@ -52,9 +52,12 @@
             <hr style="border: 2px solid #000 !important">
 
             <h5 class="section-title">Bio</h5>
-            <p class="">
-              {{doctor['bio']}}
-            </p>
+            <span class="">
+              <div *ngFor="let item of doctor['bio']">
+                {{item}}
+              </div>
+              <!-- {{doctor['bio']}} -->
+            </span>
           </div>
         </div>
 
