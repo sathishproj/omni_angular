@@ -8,5 +8,5 @@ import { Component } from '@angular/core';
 export class FooterComponent {
   hoveredIcon:string = '';
   test = ''
-  
+  email="info@omnihospitals.in"
 } 
