@@ -61,6 +61,8 @@ export class AboutUsComponent {
   }
 
   closeModal() {
+    console.log('fuction calling..');
+    
     this.showModal = false;
     this.selectedLeader = null;
     document.body.classList.remove('modal-open');
