@@ -407,21 +407,10 @@ export class HomeComponent {
 
   ngOnInit(): void {
     this.spanizedHeading = this.banner_one_text.split('');
-    // this.spanizedParagraph = this.textParagraph.split('');
     this.onBackendIntigration()
     this.onUserDetails()
     this.getUsers();
     this.getNewsDetails()
-
-    // this.router.events.subscribe(event => {
-    //   if (event instanceof NavigationEnd) {
-    //     if (event.url === '/home') {
-    //       this.renderer.setStyle(document.body, 'background-color', 'rgb(234, 232, 232)');
-    //     } else {
-    //       this.renderer.setStyle(document.body, 'background-color', 'white'); // Reset for other routes
-    //     }
-    //   }
-    // });
     this.updateSlidesPerView();
     window.addEventListener('resize', this.updateSlidesPerView.bind(this));
     register();
