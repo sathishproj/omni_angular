@@ -1,42 +1,109 @@
-.footer_bg{
-    background:rgba(0, 143, 213, 1);
-    background-color: rgba(0, 143, 213, 1);
-}
-.sec_footer_bg{
-    background: rgba(140, 198, 63, 1);
-    /* background: rgba(140, 198, 63, 1); */
-    color: rgba(0, 0, 0, 1) !important;
-    font-weight: 500;
-}
-.text_prm{
-    color: rgba(255, 255, 255, 1);
-}
-ul li{
-    color: rgba(255, 255, 255, 1);
-    font-family: 'roboto';
-    font-weight: 500;
-}
-ul li a{
-    text-decoration: none;
+/* Footer Base */
+.footer {
+  background: linear-gradient(90deg, #008FD5 0%, #0F9DCC 100%);
+  color: #fff;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  font-family: 'Roboto', sans-serif;
 }
 
-.footer-top input::placeholder {
-    color: white;
-  }
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 50px 60px;
+}
 
-  .footer-top{
-    background-color:rgba(140, 198, 63, 1);
-  }
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
 
-  .footer-top input.form-control {
-    background-color: rgba(140, 198, 63, 1);
-    outline: none !important;
-    box-shadow: none !important;
-    border: 1px solid white;
+.footer-col ul li {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.footer-heading {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.footer-desc {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer-contact {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.footer-divider {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.3);
+  margin: 15px 0;
+}
+
+.logo {
+  max-width: 230px;
+  margin-bottom: 10px;
+}
+
+.nabh-logo {
+  max-width: 60px;
+  margin-bottom: 15px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.footer-social img {
+  width: 30px;
+  height: 30px;
+  transition: 0.3s;
+}
+
+.footer-social img:hover {
+  transform: scale(1.1);
+}
+
+/* Bottom Strip */
+.footer-bottom {
+  background-color: #fff;
+  color: #000;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 60px;
+}
+
+.footer-bottom a {
+  color: #000;
+  text-decoration: underline;
+  margin-left: 20px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
   }
-  .sub_btn{
-    background-color: rgba(140, 198, 63, 1);
-    outline: none !important;
-    box-shadow: none !important;
-    border: 1px solid white;
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
   }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

@@ -39,14 +39,12 @@ export class OurDoctorsComponent {
       );
 
       this.locations = [...new Set(this.doctors.map(d => d.doctor_location.trim()).filter(Boolean))];
-      console.log(this.locations, 'locations checking..');
-
       this.specialities = [...new Set(this.doctors.map(d => d.doctor_designation.trim()).filter(Boolean))];
     });
   }
 
   onLocationChange() {
-    this.selectedSpeciality = ''; // Optional: reset selected specialty
+    this.selectedSpeciality = '';
     this.updateSpecialitiesByLocation();
     this.applyFilters();
   }
@@ -55,19 +53,15 @@ export class OurDoctorsComponent {
 
   updateSpecialitiesByLocation() {
     const location = this.selectedLocation.toLowerCase().trim();
-
     const filteredByLocation = this.allDoctorData.flatMap(loc =>
       loc.doctors
         .filter((doc: any) =>
-          !location || doc.work_location?.toLowerCase().trim() === location // 👈 include all if empty
+          !location || doc.work_location?.toLowerCase().trim() === location
         )
         .map((doc: any) => doc.specialization?.trim())
         .filter(Boolean)
     );
-
     this.specialities = [...new Set(filteredByLocation)];
-
-    // 🔄 Reset selected specialty if it doesn't exist in the updated list
     if (!this.specialities.includes(this.selectedSpeciality)) {
       this.selectedSpeciality = '';
     }
@@ -82,7 +76,6 @@ export class OurDoctorsComponent {
     const name = this.searchTerm.toLowerCase().trim();
     const location = this.selectedLocation.toLowerCase().trim();
     const speciality = this.selectedSpeciality.toLowerCase().trim();
-
     const allDoctors = this.allDoctorData.flatMap(loc =>
       loc.doctors.map((doc: any) => ({
         ...doc,

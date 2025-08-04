@@ -23,12 +23,13 @@ export class HomeComponent {
   @ViewChild('newsMediaCarousel', { static: false }) newsMediaCarousel!: ElementRef;
   @ViewChild('blogCarousel', { static: false }) blogCarousel!: ElementRef;
   @ViewChild('swiperContainer', { static: false }) swiperContainer!: ElementRef;
-
+  readMoreVisible = false;
   banner_one_text = 'Best Multispeciality Hospitals in Andhra Pradesh, Telangana';
   carouselInitialized = false;
   spanizedHeading: string[] = [];
   spanizedParagraph: string[] = [];
   newsMedia: any[] = [];
+  showFullText = false;
 
   videoPlayed: boolean = false;
   sanitizedVideoUrl!: SafeResourceUrl;
@@ -66,32 +67,49 @@ export class HomeComponent {
       id: 1, spe_name: 'Our Specialities'
     },
     {
-      id: 2, spe_name: 'Key Surgeries',
-    },
-    {
-      id: 3, spe_name: 'Technologies',
+      id: 2, spe_name: 'Key Surgeries'
     }
   ]
 
-  our_specialities = [
-    { id: 1, dep_name: 'Cardiology', img_blue: 'assets/our_specialities/Cardio_blue.svg', img: "assets/our_specialities/Cardio_gray.svg" },
-    { id: 2, dep_name: 'ENT', img_blue: 'assets/our_specialities/ENT_blue.svg', img: "assets/our_specialities/ENT.svg" },
-    { id: 3, dep_name: 'General Medicine', img_blue: 'assets/our_specialities/Internal_medic_blue.svg', img: "assets/our_specialities/general_medicine.svg" },
-    { id: 4, dep_name: 'General Surgery', img_blue: 'assets/our_specialities/General_Surgery_blue.svg', img: "assets/our_specialities/General_Surgery.svg" },
-    { id: 5, dep_name: 'Gastroenterology', img_blue: 'assets/our_specialities/Gastro_blue.svg', img: "assets/our_specialities/Gastro.svg" },
-    { id: 6, dep_name: 'Neurology', img_blue: 'assets/our_specialities/brain_blue.svg', img: "assets/our_specialities/brain.svg" },
+  faqs = [
     {
-      id: 7, dep_name: 'Nephrology', img_blue: 'assets/our_specialities/Nephrology_Urology_blue.svg', img: "assets/our_specialities/Nephrology_Urology.svg"
+      question: 'How do preventive health check-ups help?',
+      answer: `Preventive check-ups assist in early detection of diseases, risk assessment, and timely intervention, helping reduce long-term complications and healthcare costs.`,
+      expanded: true
     },
-    { id: 8, dep_name: 'Gynaecology', img_blue: 'assets/our_specialities/Gynaecology_blue.svg', img: "assets/our_specialities/Gynaecology.svg" },
-    { id: 9, dep_name: 'Paediatrics', img_blue: 'assets/our_specialities/Paediatrics_blue.svg', img: "assets/our_specialities/Paediatrics.svg" },
-    { id: 10, dep_name: 'Pulmonology', img_blue: 'assets/our_specialities/Pulmonology_blue.svg', img: "assets/our_specialities/Pulmonology.svg" },
-    { id: 11, dep_name: 'Psychiatry', img_blue: 'assets/our_specialities/Psychiatry_blue.svg', img: "assets/our_specialities/Psychiatry.svg" },
-    { id: 12, dep_name: 'Orthopaedics', img_blue: 'assets/our_specialities/Orthopedic_blue.svg', img: "assets/our_specialities/Orthopedic.svg" },
+    { question: 'Are emergency services available 24/7 in Omni Hospitals?', answer: 'Yes, we are equipped with round-the-clock emergency services, including trauma care, intensive care units, and emergency surgeries.', expanded: false },
+    { question: 'How to Find the Best Hospital in Hyderabad?', answer: 'To find the best hospital in Hyderabad, consider factors like medical specialties offered, reputation of doctors, quality certifications (e.g., NABH), emergency response time, and patient feedback. A multispecialty hospital offering round-the-clock services is often a preferred choice.', expanded: false },
+    { question: 'How to Know If a Hospital Visit Is Necessary?', answer: 'A hospital visit is necessary when symptoms are sudden, severe, or unmanageable at home. Warning signs include high or persistent fever, difficulty breathing, chest pain, loss of consciousness, severe abdominal pain, sudden weakness or numbness, uncontrolled bleeding, or injuries from falls or accidents.', expanded: false },
+  ];
+  our_specialities = [
+    { id: 1, dep_name: 'Cardiology', img: "assets/our_specialities_new/Cardio_gray.svg" },
+    { id: 2, dep_name: 'ENT', img: "assets/our_specialities_new/ENT.svg" },
+    { id: 3, dep_name: 'General Medicine', img: "assets/our_specialities_new/general_medicine.svg" },
+    { id: 4, dep_name: 'General Surgery', img: "assets/our_specialities_new/General_Surgery.svg" },
+    { id: 5, dep_name: 'Gastroenterology', img: "assets/our_specialities_new/Gastro.svg" },
+    { id: 6, dep_name: 'Neurology', img: "assets/our_specialities_new/brain.svg" },
     {
-      id: 13, dep_name: 'Vascular Surgery', img_blue: 'assets/our_specialities/Vascular-Surgery_blue.svg', img: "assets/our_specialities/Vascular_Surgery.svg"
+      id: 7, dep_name: 'Nephrology & Urology', img: "assets/our_specialities_new/Nephrology_Urology.svg"
+    },
+    { id: 8, dep_name: 'Obstetrics & Gynaecology', img: "assets/our_specialities_new/Gynaecology.svg" },
+    { id: 9, dep_name: 'Paediatrics', img: "assets/our_specialities_new/Paediatrics.svg" },
+    { id: 10, dep_name: 'Pulmonology', img: "assets/our_specialities_new/Pulmonology.svg" },
+    { id: 11, dep_name: 'Psychiatry', img: "assets/our_specialities_new/Psychiatry.svg" },
+    { id: 12, dep_name: 'Orthopedics & Sports Medicine', img: "assets/our_specialities_new/Orthopedic.svg" },
+    {
+      id: 13, dep_name: 'Vascular Surgery', img: "assets/our_specialities_new/vascular.svg"
     }
   ]
+
+  awards = [
+    { img: 'assets/images/awards/award1.png' },
+    { img: 'assets/images/awards/award2.png' },
+    { img: 'assets/images/awards/award3.png' },
+    { img: 'assets/images/awards/award4.png' },
+    { img: 'assets/images/awards/award5.png' },
+    { img: 'assets/images/awards/award6.png' }
+  ];
+
   selectedIndex: number = 0;
   counters = [
     { id: 1, img: 'why_choose_hospitals.svg', label: 'Hospitals', target: 6, value: 0 },
@@ -99,13 +117,16 @@ export class HomeComponent {
     { id: 3, img: 'why_choose_doctors.svg', label: 'Doctors', target: 200, value: 0 },
     { id: 4, img: 'pharmacy.svg', label: 'Pharmacy', target: 6, value: 0 }
   ];
-  // newsMedia = [
-  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-  //   // { image: 'assets/images/news_media/news.png', title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights with Grand Ceremony", location: 'Hyderabad, 7/01/2025– Omni Hospitals, a leading multi-specialty healthcare provider, proudly inaugurated the station naming rights...', posted_date: 'January 20, 2025' },
-  // ];
+  shortText = 'OMNI hospitals was established with an intention of being a comprehensive & cost-effective chain of hospitals that provides super-specialty services with warmth and care.';
+  fullText = 'OMNI hospitals was established with an intention of being a comprehensive & cost-effective chain of hospitals that provides super-specialty services with warmth and care. Omni hospitals is Owned by the healthcare division of incor group. OMNI hospitals was established with an intention of being a comprehensive & cost-effective chain of hospitals that provides super-specialty services with warmth and care. Omni hospitals is Owned by the healthcare division of incor group.';
+
+  why_choose_omni = [
+    { title: 'Hospitals', value: '6+', img: 'assets/icons/hospitals.svg' },
+    { title: 'Beds', value: '750+', img: 'assets/icons/beds.svg' },
+    { title: 'Doctors', value: '450+', img: 'assets/icons/doctors.svg' },
+    { title: 'Pharmacies', value: '10+', img: 'assets/icons/pharmacies.svg' }
+  ];
+
   technologies = [
     { id: 1, img: 'assets/technologies/ct_scan_tech.jpg', label: 'CT Scan', short_desc: 'At OMNI Hospitals, we use advanced CT scan technology to provide fast, accurate and safe diagnostic imaging...' },
     { id: 2, img: 'assets/technologies/Technologies_Ultrasound.jpg', label: 'Ultra Sound', short_desc: 'Ultrasound is commonly used to assess the abdomen, pelvis, kidneys, liver, thyroid, and during pregnancy...' },
@@ -117,22 +138,76 @@ export class HomeComponent {
 
   userTestimonials = [
     {
-      name: 'Vikshitha V',
-      location: 'Hyderabad',
-      image: 'assets/technologies/women_dummy_profile.svg',
-      text: 'Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. Lorem Ipsum Has Been The Industry\'s Standard Dummy Text Ever Since The 1500s...'
-    },
-    {
-      name: 'Anil Kumar',
-      location: 'Bangalore',
+      name: 'Raji Reddy',
+      location: 'Kukatpally',
       image: 'assets/technologies/men_dummy_profile.svg',
-      text: 'Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. It Has Survived Not Only Five Centuries, But Also The Leap Into Electronic Typesetting...'
+      text: 'I have consulted dr vinay kumar he was very nice and patient during examination thanks to omni hospitals'
     },
     {
-      name: 'Sneha Reddy',
-      location: 'Chennai',
+      name: 'Anasuya Kummari',
+      location: 'Kukatpally',
       image: 'assets/technologies/women_dummy_profile.svg',
-      text: 'Contrary To Popular Belief, Lorem Ipsum Is Not Simply Random Text. It Has Roots In A Piece Of Classical Latin Literature From 45 BC...'
+      text: 'Dr Praneeth Reddy consolation is very comfortable for me thank you omni'
+    },
+    {
+      name: 'Srihari Patnaik',
+      location: 'Kukatpally',
+      image: 'assets/technologies/men_dummy_profile.svg',
+      text: 'Last 5yrs Iam consulted DR nagavender rao .his treatment was good.Good facility and treatment.'
+    },
+    {
+      name: 'Ambica M',
+      location: 'Kukatpally',
+      image: 'assets/technologies/women_dummy_profile.svg',
+      text: 'All over service is amazing and my consultant doctor neelima mam is amazing doctor im fully satisfied'
+    },
+    {
+      name: 'sruthi spandana',
+      location: 'Kukatpally',
+      image: 'assets/technologies/women_dummy_profile.svg',
+      text: 'Dr. Avinash Sir treatment is Very Good Hospital Services are VERY EXCELLENT'
+    },
+    {
+      name: 'Kalyan Kalyan',
+      location: 'OMNI Vizag',
+      image: 'assets/technologies/men_dummy_profile.svg',
+      text: 'Dr. Avinash Sir treatment is Very Good Hospital Services are VERY EXCELLENT'
+    },
+    {
+      name: 'Rongali Swathi',
+      location: 'Vizag',
+      image: 'assets/technologies/women_dummy_profile.svg',
+      text: 'Excellent experience in terms of hospital, nursing care, service is very good maintenance was top.Truly appreciated'
+    },
+    {
+      name: 'RAVI KUMAR BANGARI',
+      location: 'Vizag',
+      image: 'assets/technologies/men_dummy_profile.svg',
+      text: 'Iam very happy with treatment Dr. Subramanyam sir cardiologist and Dr. Satish sir'
+    },
+    {
+      name: 'lakshman Reddy',
+      location: 'Kukatpally',
+      image: 'assets/technologies/men_dummy_profile.svg',
+      text: 'Excellent services the nursing staffs doctors and management staff is excellent they are very supportive overall Iam fully satisfied'
+    },
+    {
+      name: 'ravindar fca',
+      location: 'Kothapet',
+      image: 'assets/technologies/men_dummy_profile.svg',
+      text: 'Excellant service is provided by DR ANUD IN DIALYSIS DEPT DURING DIALYSIS WHILE I WAS HAVING CRAMPS PROBLEM. ...M RAVINDAR KUMAR'
+    },
+    {
+      name:'Shobha Rani',
+      location:'Kothapet',
+      image:'assets/technologies/women_dummy_profile.svg',
+      text:'I had a nose surgery in omni hospital kothapet, and was extremely impressed with the care we received'
+    },
+        {
+      name:'Nandikonda Rajeshwar',
+      location:'Kothapet',
+      image:'assets/technologies/men_dummy_profile.svg',
+      text:'I had surgery in this hospital,excellent hospitality and good response for every moment'
     }
   ];
 
@@ -142,63 +217,102 @@ export class HomeComponent {
 
   testimonials = [
     {
-      name: "Mr. S. A. Jeelan",
-      profession: "Healthcare Provider",
-      text: "Hyderabad, 7/01/2025 – Omni Hospitals, A Leading Multi-Specialty Healthcare Provider, Proudly Inaugurated The Station Naming Rights...",
-      date: "January 20, 2025",
+      name: "Kanakamma",
+      text: "Rapid Recovery After Total Knee Replacement (TKR) Surgery by Dr. Ranjith",
+      date: "Jun 5, 2025",
       videoPlayed: false,
-      thumbnailUrl: 'F6PTu29AhUE',
-      videoUrl: "https://youtu.be/F6PTu29AhUE?si=3zt7ke9vCpQbV-BB"
+      thumbnailUrl: 'pSc6uKMEBo8',
+      videoUrl: "https://youtu.be/pSc6uKMEBo8?si=WWYcawWnMmSgiNHN"
     },
     {
-      name: "Anand Doe",
-      profession: "Software Engineer",
-      text: "This platform helped me a lot in my career growth. The services provided are top-notch...",
-      date: "March 10, 2025",
+      name: "Vijaya Laxmi",
+      text: "Miraculous Recovery After Total Knee Replacement Surgery",
+      date: "May 3, 2025",
       videoPlayed: false,
-      thumbnailUrl: '5mGb2WtElQc',
-      videoUrl: "https://youtu.be/5mGb2WtElQc?si=MTgUM8LR5sX31bfn"
+      thumbnailUrl: 'bxB3DoF2oYM',
+      videoUrl: "https://youtu.be/bxB3DoF2oYM?si=iBRTW5Sfxp1aEGrd"
     },
     {
-      name: "Murali Doe",
-      profession: "Software Engineer",
+      name: "Koteshwar Rao",
       text: "This platform helped me a lot in my career growth. The services provided are top-notch...",
-      date: "March 10, 2025",
+      date: "Apr 15, 2025",
       videoPlayed: false,
-      thumbnailUrl: 'UjQpbG_qnnw',
-      videoUrl: "https://www.youtube.com/embed/UjQpbG_qnnw?autoplay=1&mute=1&modestbranding=1&rel=0&showinfo=0&si=T9ethVDyz4_WxnYL"
+      thumbnailUrl: 'dwNxv9xVl08',
+      videoUrl: "https://youtu.be/dwNxv9xVl08?si=X4qBKD_7aJfQKxQG"
     },
     {
-      name: "Anil Doe",
-      profession: "Software Engineer",
-      text: "This platform helped me a lot in my career growth. The services provided are top-notch...",
-      date: "March 10, 2025",
+      name: "Diva Prasad",
+      text: " From Near Death to Recovery | A Story of Hope and Healing",
+      date: "Apr 12, 2025",
       videoPlayed: false,
-      thumbnailUrl: 'w6uX9jamcwQ',
-      videoUrl: "https://www.youtube.com/embed/w6uX9jamcwQ?autoplay=1&mute=1&modestbranding=1&rel=0&showinfo=0&si=h-9ae17vDrjSGg5f"
+      thumbnailUrl: 'CM_y3X06Nkc',
+      videoUrl: " https://youtu.be/CM_y3X06Nkc?si=83cR8ryQYPfB8Qd-"
+    },
+    {
+      name: "Ranjith Kumar Yadav",
+      text: " A Remarkable Accident Recovery",
+      date: "Oct 24, 2024",
+      videoPlayed: false,
+      thumbnailUrl: 'wuR_fkYqn2o',
+      videoUrl: " https://youtu.be/wuR_fkYqn2o?si=3eHUMIi5A-fc7Wkj"
     }
   ];
 
   blogs = [
     {
-      image: "assets/images/blogs_header.jpg",
-      title: "Omni Hospitals Kukatpally Inaugurates Station Naming Rights",
-      description: "Hyderabad, 7/01/2025 - Omni Hospitals, A Leading Multi-Specialty Healthcare Provider...",
+      image: "assets/blogs_main/total_knee_replacement_banner_home.jpeg",
+      title: "How Total Knee Replacement Surgery Improves Quality of Life",
+      description: "Constant knee pain can make daily life feel like a struggle. Every day tasks like walking...",
+      date: "June 4, 2025",
+      link: "#"
+    },
+    {
+      image: "assets/blogs_main/impact_air_pollution_on.jpg",
+      title: "The Impact of Air Pollution on Lung Health",
+      description: "Air pollution isn’t just an environmental concern, it’s a serious threat to your health...",
+      date: "May 27, 2025",
+      link: "#"
+    },
+    {
+      image: "assets/blogs_main/Stress-and-Heart-Health.jpg",
+      title: "Stress and Heart Health: Understanding the Connection...",
+      description: "Stress is a common part of normal life, it is something that you cannot inherently...",
+      date: "May 13, 2025",
+      link: "#"
+    },
+    {
+      image: "assets/blogs_main/gi_bleeding_.jpg",
+      title: "Managing Gastrointestinal Bleeding: Surgical & Non-Surgical Approaches",
+      description: "Gastrointestinal (GI) bleeding is a serious medical condition that can occur anywhere...",
+      date: "April 30, 2025",
+      link: "#"
+    },
+    {
+      image: "assets/blogs_main/step_by_step_chronic_kidney_disease.jpeg",
+      title: "Step-by-Step Guide to Managing Chronic Kidney Disease (CKD)",
+      description: "Chronic Kidney Disease (CKD) is a progressive condition where the kidneys gradually...",
+      date: "March 3, 2025",
+      link: "#"
+    },
+    {
+      image: "assets/blogs_main/the_science_behind.jpg",
+      title: "The Science Behind Sleep and Brain Health",
+      description: "Sleep is not just time for the body to rest, it is actually a vital aspect of brain...",
       date: "January 20, 2025",
       link: "#"
     },
     {
-      image: "assets/images/blogs_header.jpg",
-      title: "Another Blog Title Here",
-      description: "Short description of the blog goes here...",
-      date: "February 10, 2025",
+      image: "assets/blogs_main/common_summer_skin_problems.jpg",
+      title: "Common Summer Skin Problems and How to Prevent Them",
+      description: "When the temperature rises, so do the chances of developing skin issues. Summer...",
+      date: "May 7, 2025",
       link: "#"
     },
     {
-      image: "assets/images/blogs_header.jpg",
-      title: "Another Blog Title Here",
-      description: "Short description of the blog goes here...",
-      date: "February 10, 2025",
+      image: "assets/blogs_main/summer_heat.jpg",
+      title: "The Management of Chronic Illness During Summer Heat",
+      description: "Summer is typically viewed as the season of rest, relaxation, and enjoyment...",
+      date: "May 9, 2025",
       link: "#"
     }
   ];
@@ -299,15 +413,15 @@ export class HomeComponent {
     this.getUsers();
     this.getNewsDetails()
 
-    this.router.events.subscribe(event => {
-      if (event instanceof NavigationEnd) {
-        if (event.url === '/home') {
-          this.renderer.setStyle(document.body, 'background-color', 'rgb(234, 232, 232)');
-        } else {
-          this.renderer.setStyle(document.body, 'background-color', 'white'); // Reset for other routes
-        }
-      }
-    });
+    // this.router.events.subscribe(event => {
+    //   if (event instanceof NavigationEnd) {
+    //     if (event.url === '/home') {
+    //       this.renderer.setStyle(document.body, 'background-color', 'rgb(234, 232, 232)');
+    //     } else {
+    //       this.renderer.setStyle(document.body, 'background-color', 'white'); // Reset for other routes
+    //     }
+    //   }
+    // });
     this.updateSlidesPerView();
     window.addEventListener('resize', this.updateSlidesPerView.bind(this));
     register();
@@ -544,7 +658,7 @@ export class HomeComponent {
     } else if (screenWidth >= 768 && screenWidth < 1024) {
       this.slidesPerView = 2; // Tablet view
     } else {
-      this.slidesPerView = 3; // Desktop view
+      this.slidesPerView = 4; // Desktop view
     }
   }
 
@@ -574,14 +688,12 @@ export class HomeComponent {
       }
     }).catch(error => console.error('Navigation error:', error));
   }
-  goToBlogs() {
-    this.router.navigate(['/blogs']).then(success => {
-      if (success) {
-        console.log('Navigation to technologies successful');
-      } else {
-        console.log('Navigation failed');
+  goToBlogDetails(blog_name: any) {
+    this.router.navigate(['/blogs-details-data'], {
+      queryParams: {
+        blog_name: blog_name
       }
-    }).catch(error => console.error('Navigation error:', error));
+    });
   }
 
   initSwiper(reset: boolean = false) {
@@ -771,5 +883,14 @@ export class HomeComponent {
         selected_obj: JSON.stringify(obj)
       }
     });
+  }
+
+
+  toggleFaq(index: number) {
+    // If only one open at a time, use this logic:
+    this.faqs.forEach((faq, i) => faq.expanded = i === index ? !faq.expanded : false);
+
+    // If you want to allow multiple open at once, just toggle one:
+    // this.faqs[index].expanded = !this.faqs[index].expanded;
   }
 }

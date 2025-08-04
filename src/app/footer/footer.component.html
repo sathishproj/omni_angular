@@ -1,93 +1,130 @@
-<section>
-  <div class="footer-top py-3 px-2 px-md-5 text-white">
-    <div class="container">
-      <div class="row align-items-center g-2">
-        <div class="col-12 col-md-auto mb-2 mb-md-0">
-          <h5 class="mb-0 fw-bold">Enquire Now</h5>
-        </div>
-        <div class="col-12 col-md">
-          <input type="text" class="form-control rounded-pill" placeholder="Name*" />
-        </div>
-        <div class="col-12 col-md">
-          <input type="text" class="form-control rounded-pill" placeholder="Phone Number*" />
-        </div>
-        <div class="col-12 col-md">
-          <input type="email" class="form-control rounded-pill" placeholder="Email ID*" />
-        </div>
-        <div class="col-12 col-md-auto">
-          <button class="btn btn-light rounded-pill text-white px-4 sub_btn">Submit</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Left Column -->
+    <div class="footer-col">
+      <img src="assets/icons/Omni_Logo_White.png" alt="OMNI Logo" class="logo" />
+      <img src="assets/icons/nabh_patient_safety_and_quality_of care_.svg" alt="NABH Logo" class="nabh-logo" />
+      <p class="footer-desc">
+        Omni Hospitals is a leading multi-specialty healthcare provider in Andhra Pradesh and Telangana,
+        known for expert care, advanced infrastructure, and a patient-first approach.
+      </p>
 
-<footer class="footer_bg pt-4">
-  <section class="container">
-    <div class="row d-flex align-items-center text-center text-md-start">
-      <div class="col-md-3 d-flex flex-column align-items-center align-items-md-start me-md-3 p-0 mb-4 mb-md-0">
-        <img src="assets/images/omni_footer_white_logo.svg" alt="Footer Logo" class="img-fluid mb-2">
-        <div class="d-flex gap-2 justify-content-center ms-lg-4">
-          <div class="d-flex gap-2 text_center">
-            <img ocial_media
+      <div><img src="assets/icons/horizontal_bar.png" alt=""></div>
+      <div class="mt-3">
+        <h6 class="fw-bold mb-3"> <img src="assets/icons/right_arrow.svg" alt=""> Contact Us</h6>
+        <p class="mb-1"><img src="assets/icons/call.png" alt=""> We're here for you 24×7.<br>088801 01000</p>
+        <p class="mb-1"><img src="assets/icons/email.png" alt=""> Email us at<br>info@omnihospitals.in</p>
+        <div class="d-flex gap-3 pt-3">
+          <!-- <div class="d-flex gap-2 text_center"> -->
+          <a href="https://www.facebook.com/INCORHospitals" target="_blank"> <img
               [src]="hoveredIcon === 'fb' ? 'assets/images/social_media/facebook.svg':'assets/icons/fac_white.svg' "
               alt="Facebook" (mouseenter)="hoveredIcon = 'fb'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
-              style="width: 30px; height: 30px;">
+              style="width: 30px; height: 30px;"></a>
 
-            <img
+          <a href="https://x.com/INCORHospitals" target="_blank"> <img
               [src]="hoveredIcon === 'tw' ? 'assets/images/social_media/cross_icon.svg':'assets/icons/twite_white.svg' "
               alt="Twitter" (mouseenter)="hoveredIcon = 'tw'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
               style="width: 30px; height: 30px;">
-
-            <img
+          </a>
+          <a href="https://www.instagram.com/omni_hospital/" target="_blank"> <img
               [src]="hoveredIcon === 'ig' ? 'assets/images/social_media/instagram.svg':'assets/icons/inst_white.svg' "
               alt="Instagram" (mouseenter)="hoveredIcon = 'ig'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
               style="width: 30px; height: 30px;">
-
-            <img [src]="hoveredIcon === 'yt' ? 'assets/images/social_media/youtube.svg':'assets/icons/you_white.svg' "
+          </a>
+          <a href="https://www.youtube.com/channel/UCLaU7cDfvVTbh4PO6GDI0ew" target="_blank"><img
+              [src]="hoveredIcon === 'yt' ? 'assets/images/social_media/youtube.svg':'assets/icons/you_white.svg' "
               alt="YouTube" (mouseenter)="hoveredIcon = 'yt'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
-              style="width: 30px; height: 30px;">
-
-            <img [src]="hoveredIcon === 'ln' ? 'assets/images/social_media/linkedin.svg':'assets/icons/link_white.svg' "
+              style="width: 30px; height: 30px;"></a>
+          <a href="https://www.linkedin.com/company/30885967/admin/dashboard/" target="_blank"> <img
+              [src]="hoveredIcon === 'ln' ? 'assets/images/social_media/linkedin.svg':'assets/icons/link_white.svg' "
               alt="LinkedIn" (mouseenter)="hoveredIcon = 'ln'" (mouseleave)="hoveredIcon = ''" class="img-fluid"
               style="width: 30px; height: 30px;">
-          </div>
+          </a>
+          <!-- </div> -->
         </div>
-      </div>
-
-      <div class="col-md-5 d-flex flex-column align-items-center align-items-md-start mb-4 mb-md-0">
-        <ul class="list-unstyled mb-0 mt-3 text-start">
-          <h6 class="text_prm fw-bold mb-2">OUR HOSPITALS</h6>
-          <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kukatpally</a></li>
-          <li class="mb-1 ms-3">• <a href="#" class="text-white">UDAI OMNI Hospitals, Chapel Road</a></li>
-          <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kothapet</a></li>
-          <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Vizag</a></li>
-          <li class="mb-1 ms-3">• <a href="#" class="text-white">OMNI Hospitals, Kurnool</a></li>
-          <li class="mb-1 ms-3">• <a href="#" class="text-white">Giggles by OMNI, Vizag</a></li>
-        </ul>
-      </div>
-
-      <div class="col-md-3 d-flex flex-column align-items-center align-items-md-start">
-        <ul class="list-unstyled mb-0 p-0 mt-3 text-start">
-          <h6 class="text_prm fw-bold mb-2">PATIENT SERVICES</h6>
-          <li class="mb-1 ms-2">• <a routerLink="/book-an-appointment" class="text-white ">Request an appointment</a>
-          </li>
-          <li class="mb-1 ms-2">• <a routerLink="/feedback" class="text-white ">Feedback</a></li>
-          <li class="mb-1 ms-2">• <a routerLink="/news-media" class="text-white ">Media</a></li>
-        </ul>
       </div>
     </div>
 
-  </section>
+    <!-- Center of Excellence -->
+    <div class="footer-col">
+      
+      <h6 class="footer-heading"><img src="assets/icons/right_arrow.svg" alt="">Center Of Excellence</h6>
+      <ul>
+        <li>Anaesthesiology</li>
+        <li>Critical Care</li>
+        <li>Emergency Care</li>
+        <li>ENT</li>
+        <li>Gastroenterology</li>
+        <li>General Surgery</li>
+        <li>Internal Medicine</li>
+        <li>Nephrology & Urology</li>
+        <li>Neurology & Neuro Surgery</li>
+        <li>Obstetrics & Gynaecology</li>
+        <li>Oncology</li>
+        <li>Orthopedics</li>
+        <li>Paediatrics & Neonatology</li>
+        <li>Plastic & Cosmetic Surgery</li>
+        <li>Psychiatry</li>
+        <li>Pulmonology</li>
+        <li>Radiology</li>
+        <li>Vascular Surgery</li>
+      </ul>
+    </div>
 
-  <div class="sec_footer_bg py-2 mt-3">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center">
-      <span>2025 Incor Hospitals Pvt Ltd</span>
-      <span>
-        <a href="#" class="text-black text-decoration-none">Terms of Service</a> |
-        <a href="#" class="text-black text-decoration-none">Privacy Policy</a> |
-        <a href="#" class="text-black text-decoration-none">Disclaimer</a>
-      </span>
+    <!-- Our Hospitals & Patient Services -->
+    <div class="footer-col">
+      <h6 class="footer-heading"><img src="assets/icons/right_arrow.svg" alt="">Our Hospitals</h6>
+      <ul>
+        <li>OMNI Hospitals, Kukatpally</li>
+        <li>UDAI OMNI Hospitals, Chapel Road</li>
+        <li>OMNI Hospitals, Kothapet</li>
+        <li>OMNI Hospitals, Vizag</li>
+        <li>OMNI Hospitals, Kurnool</li>
+        <li>Giggles by OMNI, Vizag</li>
+      </ul>
+
+      <div><img src="assets/icons/horizontal_bar.png" alt=""></div>
+
+      <h6 class="footer-heading"><img src="assets/icons/right_arrow.svg" alt="">Patient Services</h6>
+      <ul>
+        <li>Request an appointment</li>
+        <li>International Patients</li>
+        <li>Feedback</li>
+        <li>Blogs</li>
+        <li>News</li>
+      </ul>
+    </div>
+
+    <!-- For Patients & Enquiry -->
+    <div class="footer-col">
+      <h6 class="footer-heading"><img src="assets/icons/right_arrow.svg" alt="">For Patients</h6>
+      <ul>
+        <li>About us</li>
+        <li>Find a Doctor</li>
+        <li>Our Branches</li>
+        <li>Book Appointment</li>
+        <li>Facilities</li>
+      </ul>
+
+      <div><img src="assets/icons/horizontal_bar.png" alt=""></div>
+
+      <h6 class="footer-heading"><img src="assets/icons/right_arrow.svg" alt="">Enquiry</h6>
+      <ul>
+        <li>Careers</li>
+        <li>Contact Us</li>
+        <li>Insurance & Billing</li>
+        <li>International Patient Service</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom Strip -->
+  <div class="footer-bottom">
+    <p>© 2025 Incor Hospitals Pvt Ltd</p>
+    <div class="footer-links">
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Disclaimer</a>
     </div>
   </div>
 </footer>

@@ -3,10 +3,10 @@
   <div class="owl-carousel banner-slider owl-theme position-relative m-0" style="margin: 0px !important;">
     <div class="banner-item position-relative">
       <div class="banner-caption">
-        <h2 class="banner_one_text">Best <span class="multi_txt">Multispeciality</span> Hospitals in Andhra Pradesh,
-          Telangana</h2>
+        <!-- <h2 class="banner_one_text">Best <span class="multi_txt">Multispeciality</span> Hospitals in Andhra Pradesh,
+          Telangana</h2> -->
       </div>
-      <img src="assets/images/branches_banner_white.jpg" class="w-100" alt="Banner 1">
+      <img src="assets/images/Not Sure About Surgery-01.jpg" class="w-100" alt="Banner 1">
 
       <!-- <div class="banner-caption">
         <h2>
@@ -39,47 +39,28 @@
 </header>
 
 
-
-
-<section class="text-center pt-4" style="background-color: #b0d8f4;">
+<!-- section two strips code starts from here -->
+<section class="text-center pt-4" style="background-color: white;">
   <ng-container>
-    <div class="row g-3 location_section d-flex justify-content-center gap-5">
+    <div class="row g-2 location_section d-flex justify-content-center gap-3">
       <div class="col-md-2 col-12 col-sm-12 width_height" data-bs-toggle="modal" data-bs-target="#locationModal"
         style="cursor: pointer;">
-        <!-- <img class="gray-icon" src="assets/images/location_gray.svg" alt="">
-        <img class="blue-icon" src="assets/images/location_blue.svg" alt="">
-        <h6 class="mt-3">Our Locations</h6> -->
-        <img class="img-fluid" src="assets/icons/our_locations.svg" alt="">
+        <img class="img-fluid" src="assets/icons/our_locations.svg" alt="" width="130" height="">
       </div>
-
-
       <div class="col-md-2 col-12 col-sm-12 width_height " data-bs-toggle="modal" data-bs-target="#appointmentModal"
         style="cursor: pointer;">
-        <!-- <img class="gray-icon" src="assets/images/calender_gray.svg" alt="">
-        <img class="blue-icon" src="assets/images/calender_blue.svg" alt="">
-        <h6 class="mt-3">Book an Appointment</h6> -->
-        <img class="img-fluid" src="assets/icons/book_an_appointment_new_home_logo.svg" alt="">
+        <img class="img-fluid" src="assets/icons/book_an_appointment_new_home_logo.svg" alt="" width="130" height="">
       </div>
       <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="openSecondOpinion()"
         style="cursor: pointer;">
-        <!-- <img class="gray-icon" src="assets/images/second_opeanion_gray.svg" alt="">
-        <img class="blue-icon" src="assets/images/second opeanion_blue.svg" alt="">
-        <h6 class="mt-3">Free Second
-          Opinion </h6> -->
-        <img class="img-fluid" src="assets/icons/Images_Second_Opinion.svg" alt="">
+        <img class="img-fluid" src="assets/icons/Images_Second_Opinion.svg" alt="" width="130" height="">
       </div>
       <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="healthCheckup()" style="cursor: pointer;">
-        <!-- <img class="gray-icon" src="assets/images/health_checkup_gray.svg" alt="">
-        <img class="blue-icon" src="assets/images/health_checkup_blue.svg" alt="">
-        <h6 class="mt-3">Health Checkup</h6> -->
-        <img class="img-fluid" src="assets/icons/Images_Health_Checkup.svg" alt="">
+        <img class="img-fluid" src="assets/icons/Images_Health_Checkup.svg" alt="" width="130" height="">
       </div>
       <div class="col-md-2 col-12 col-sm-12 rounded width_height" (click)="goToFixedSurgical()"
         style="cursor: pointer;">
-        <!-- <img class="gray-icon" src="assets/images/doctor_gray.svg" alt="">
-        <img class="blue-icon" src="assets/images/doctor_blue.svg" alt="">
-        <h6 class="mt-3">Fixed Surgical Packages</h6> -->
-        <img class="img-fluid" src="assets/icons/Images_Fixed_Surgical_Packges.svg" alt="">
+        <img class="img-fluid" src="assets/icons/Images_Fixed_Surgical_Packges.svg" alt="" width="130" height="">
       </div>
     </div>
   </ng-container>
@@ -90,38 +71,27 @@
       <span>{{ spe.spe_name }}</span>
     </div>
   </div>
-
 </section>
 
 <section class="bg_lgt_blue">
-
   <!--************** Start Form Here OUR SPECIALITIES -->
   <div class="py-1" *ngIf="activeIndex === 0">
-    <div class="text-center specialities-container container-fluid">
-      <div class="title-container mb-4 py-3">
-        <div class="line line-left"></div>
-        <span class="title_text section_title">Center of Excellence</span>
-        <div class="line line-right"></div>
-      </div>
-
-      <div class="row justify-content-center gx-3 gy-4 px-2 px-sm-4 pb-4">
-        <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-1-7 d-flex justify-content-center"
-          *ngFor="let data of our_specialities">
-          <div class="speciality-card text-center" [ngClass]="{'active': selectedIndex === data.id}"
-            (mouseenter)="hoveredCard = data.dep_name" (mouseleave)="hoveredCard = ''"
-            (click)="goToDetails(data['dep_name'])">
-            <img class="speciality-img mt-2 mb-3" [src]="hoveredCard === data.dep_name ? data.img_blue : data.img"
-              alt="" width="100" height="80" />
-            <p class="speciality-text" [class.active-text]="hoveredCard === data.dep_name">{{ data.dep_name }}</p>
+    <div class="container py-2">
+      <div class="row gx-4 gy-4 justify-content-center">
+        <div class="col-6 col-lg-3 h-100" *ngFor="let item of our_specialities; let i = index"
+          [ngClass]="{ 'mx-auto': i === 12 }">
+          <div class="specialty-card d-flex flex-column flex-lg-row align-items-center p-3 h-100"
+            (click)="goToDetails(item.dep_name)">
+            <img [src]="item.img" [alt]="item.dep_name" class="img-fluid specialty-icon mb-2 mb-lg-0 me-lg-3" />
+            <h6 class="specialty-title text-center text-lg-start">{{ item.dep_name }}</h6>
           </div>
         </div>
       </div>
     </div>
+
+
   </div>
   <!--************** Start End Here OUR SPECIALITIES -->
-
-  <!-- Key Surgories code start from here -->
-
 
   <div class="" *ngIf="activeIndex==1">
     <div class="carousel-container pt-1 pb-5">
@@ -155,9 +125,6 @@
 
           </div>
         </div>
-        <!-- <div class="d-flex justify-content-end align-items-center">
-          <img src="assets/images/farward_gray.svg" alt="">
-        </div> -->
       </div>
       <div class="carousel-buttons px-3">
         <img class="me-1" src="assets/images/{{index!=0?'back_black.svg':'back_gray.svg'}}" alt=""
@@ -170,41 +137,63 @@
   </div>
 
 
-  <ng-container *ngIf="activeIndex === 2">
-    <div class="title-container mb-4 py-3">
-      <div class="line line-left"></div>
-      <span class="title_text">Technologies</span>
-      <div class="line line-right"></div>
-    </div>
-    <div class="swiper-wrapper-container position-relative pb-4">
-      <img src="assets/images/back_black.svg" class="custom-arrow left-arrow ms-5" [class.disabled]="!canSlidePrev"
-        (click)="swiperPrev()" />
-
-      <img src="assets/images/farward_black.svg" class="custom-arrow right-arrow me-5" [class.disabled]="!canSlideNext"
-        (click)="swiperNext()" />
-
-      <swiper-container #swiperContainer class="custom-swiper" [attr.slides-per-view]="slidesPerView" space-between="20"
-        navigation="false" allow-touch-move="true" [attr.breakpoints]="breakpointsJson">
-        <swiper-slide *ngFor="let tech of technologies" class="tech-slide" (click)="onClickTechno(tech['label'])">
-          <img [src]="tech.img" [alt]="tech.label" class="img-fluid img_rad" />
-          <h3 class="ps-2 pt-2 tech-title">{{ tech.label }}</h3>
-          <p class="ps-2 tech-desc">
-            {{tech.short_desc}}
-          </p>
-          <a class="text-black ps-2 pb-3 read_btn">Read More >></a>
-        </swiper-slide>
-      </swiper-container>
-
-    </div>
-  </ng-container>
-
 
   <!-- Technologies code end here -->
 </section>
+<!-- WHY CHOOSE OMNI SECTION -->
+<div class="why-choose-container my-5 mx-4 p-4 rounded-4">
+  <div class="row g-4 align-items-center px-lg-4 px-2">
+    <!-- Left Image -->
+    <div class="col-lg-5 text-center text-lg-start">
+      <img src="assets/images/why_choosi_omni.jpg" alt="Why Choose Omni Hospitals"
+        class="img-fluid rounded-5 w-100 h-100 object-fit-cover" style="max-height: 400px;">
+    </div>
+
+    <!-- Right Content -->
+    <div class="col-lg-7">
+      <h5 class="section-title px-4 py-2 d-inline-block fw-bold mb-3" style="border-radius: 28px;">
+        WHY CHOOSE OMNI HOSPITALS?
+      </h5>
+
+      <p class="text-dark fs-6 lh-lg"
+        [ngStyle]="{ 'max-height': showFullText ? 'none' : '6.2em', 'overflow': showFullText ? 'visible' : 'hidden' }">
+        {{ fullText }}
+      </p>
+
+      <a href="javascript:void(0)" (click)="showFullText = !showFullText"
+        class="btn btn-sm px-3 py-1 fw-semibold rounded-pill text-dark read-more-btn">
+        {{ showFullText ? 'Show Less <<' : 'Read More >>' }} </a>
+
+          <!-- Stats Strip -->
+          <div class="stats-strip mt-4 d-flex flex-wrap justify-content-between align-items-center gap-1">
+            <div *ngFor="let item of why_choose_omni; let i = index"
+              class="stat-box d-flex align-items-center justify-content-center flex-fill text-center" [ngClass]="{
+      'justify-content-start': i == 0,
+      'justify-content-end': i == why_choose_omni.length - 1
+    }">
+              <div class="inner-box d-flex align-items-center gap-2">
+                <img [src]="item.img" [alt]="item.title" width="80" height="80">
+                <div class="text-start">
+                  <h5 class="mb-0 fw-bold text-primary">{{ item.value }}</h5>
+                  <small class="text-dark fw-medium">{{ item.title }}</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
 
 
 <!-- Why Choose Us Section -->
-<section class="bg_choose d-flex align-items-center">
+<!-- <section class="bg_choose d-flex align-items-center">
   <div class="container-fluid">
     <div class="row">
       <div class="col-md-4 mb-4 mb-md-0 position-relative">
@@ -212,7 +201,6 @@
           class="img-fluid doctor-img-custom" />
       </div>
 
-      <!-- Text and Counters -->
       <div class="col-md-8">
         <h4 class="choose_txt fw-bold mt-5">WHY CHOOSE OMNI HOSPITALS?</h4>
         <p class="text-justify">
@@ -225,8 +213,6 @@
           <button (click)="toggleReadMore()" class="btn btn-link choose_txt fw-bold p-0">
             {{ showMore ? 'Read Less <<' : 'Read More >>' }} </button>
         </p>
-
-        <!-- COUNTER GRID -->
         <div class="row text-center mt-4">
           <div class="col-6 col-md-6 mb-4 d-flex align-items-center justify-content-center"
             *ngFor="let counter of counters">
@@ -243,63 +229,44 @@
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </div>
-</section>
+</section> -->
 
+<section>
+  <div class="title-container mb-3 mt-1">
+    <h1 class="px-5 py-1"
+      style="font-size:30px; font-family: 'roboto'; color: #ffff; font-weight: 500; background-color: #008FD5; border-radius: 27px;">
+      Technologies</h1>
+  </div>
+  <div class="swiper-wrapper-container position-relative pb-4">
+    <img src="assets/images/back_black.svg" class="custom-arrow left-arrow ms-5" [class.disabled]="!canSlidePrev"
+      (click)="swiperPrev()" />
 
+    <img src="assets/images/farward_black.svg" class="custom-arrow right-arrow me-5" [class.disabled]="!canSlideNext"
+      (click)="swiperNext()" />
 
-
-<!-- News And Media Start -->
-<section class="bg-white">
-  <div class="py-3 wow fadeInUp mx-3" data-wow-delay="0.1s">
-    <div class="title-container mb-3 mt-1">
-      <div class="line line-left"></div>
-      <h1 class="news-title section_title">
-        News & Media
-      </h1>
-      <div class="line line-right"></div>
-    </div>
-
-    <!-- Owl Carousel -->
-    <div class="owl-carousel" #newsMediaCarousel>
-      <div *ngFor="let news of newsMedia; let idx = index" class="news-item ">
-        <div class="row g-0">
-          <!-- Image Section (Full Width) -->
-          <div class="col-12 d-flex flex-column justify-content-center" (click)="onNewsCLick()">
-            <img src="assets/images/news_media/news.png" class="rounded news-image" width="150px" height="80px" alt="News Image"
-              style="object-fit: cover;">
-            <div class="d-flex flex-column px-4 py-2 bg-white">
-              <p class="pt-2 border_top fw-medium m-0" style="font-size:15px">{{news.title}}</p>
-              <address class="fw-medium m-0 py-2" style="font-size:10px">{{news.location}}</address>
-              <label class="fw-medium" style="font-size:13px;text-decoration:underline">{{news.posted_date}}</label>
-              <label class="fw-medium" style="font-size:13px;text-decoration:underline">Read More</label>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Pagination Dots -->
-    <div class="d-flex justify-content-center mt-3">
-      <span *ngFor="let news of newsMedia; let idx = index" (click)="goToNewsSlide(idx)" class="news-dot"
-        [class.active]="idx === currentNewsIndex"></span>
-    </div>
-    
+    <swiper-container #swiperContainer class="custom-swiper" [attr.slides-per-view]="slidesPerView" space-between="20"
+      navigation="false" allow-touch-move="true" [attr.breakpoints]="breakpointsJson">
+      <swiper-slide *ngFor="let tech of technologies" class="tech-slide">
+        <img [src]="tech.img" [alt]="tech.label" class="img-fluid img_rad" />
+        <h3 class="tech-title text-center" style="color:#008FD5">{{ tech.label }}</h3>
+        <p class="tech-desc">{{ tech.short_desc }}</p>
+        <a class="text-center "><span class="read_btn px-3 py-2" (click)="onClickTechno(tech['label'])">Read More
+            >></span></a>
+      </swiper-slide>
+    </swiper-container>
   </div>
 </section>
 
-<!-- News And Media End -->
 
 <!-- Testimonial Section -->
-<section style="background-color: #d9eef9;">
+<section style="background: linear-gradient(0deg, #0F9DCC 0%, #008FD5 100%);
+">
   <div class="py-3 wow fadeInUp mx-3" data-wow-delay="0.1s">
     <div class="title-container mb-3 mt-1">
-      <div class="line line-left"></div>
-      <h1 class="" style="font-size:30px; font-family: 'roboto'; color: #000000; font-weight: 500;">Testimonials</h1>
-      <div class="line line-right"></div>
+      <h1 class="" style="font-size:30px; font-family: 'roboto'; color: #ffff; font-weight: 500;">Testimonials</h1>
     </div>
     <!-- Owl Carousel -->
     <div class="row">
@@ -354,28 +321,30 @@
 <!-- Testimonial Section End -->
 
 <!-- Blogs code start from here -->
-<section class="bg_blog">
-  <div class="py-3 wow fadeInUp mx-3" data-wow-delay="0.1s">
+<section class="bg_blog container-fluid">
+  <div class="py-3 wow fadeInUp mx-3 cont" data-wow-delay="0.1s">
     <div class="title-container mb-3 mt-1">
-      <div class="line line-left"></div>
-      <h1 class="blog-title" style="font-size: 30px; font-family: 'roboto'; color: #000000; font-weight: 500;">
+      <!-- <div class="line line-left"></div> -->
+      <h1 class="blog-title" style="font-size: 30px; font-family: 'roboto'; color: #0E9CCD; font-weight: 500;">
         Blogs
       </h1>
-      <div class="line line-right"></div>
+      <!-- <div class="line line-right"></div> -->
     </div>
 
     <!-- Owl Carousel -->
-    <div class="owl-carousel" #blogCarousel (click)="goToBlogs()">
+    <div class="owl-carousel" #blogCarousel>
       <div *ngFor="let blog of blogs; let idx = index" class="blog-item card">
         <!-- Image Section (Top) -->
-        <img [src]="blog.image" class="blog-image rounded-top" alt="Blog Image">
+        <div class="p-2">
+          <img [src]="blog.image" class="blog-image img_rounded" alt="Blog Image">
+        </div>
         <!-- Description Section (Bottom) -->
         <div class="blog-content">
           <h5 class="blog-title">{{ blog.title }}</h5>
           <p class="blog-text">{{ blog.description }}</p>
           <p class="blog-date p-0 m-0">{{ blog.date }}</p>
-          <a href="" class="blog-read-more p-0 m-0"
-            style="color: #000000 !important; font-size: 10px; font-weight: 500; font-family: 'roboto';"><span>Read
+          <a class="blog-read-more p-0 m-0 px-3 py-1 mb-2" (click)="goToBlogDetails(blog['title'])"
+            style="color: #ffff !important; font-size: 10px; font-weight: 500; font-family: 'roboto'; background-color: #008FD5; border-radius: 25px;"><span>Read
               More</span></a>
         </div>
       </div>
@@ -392,88 +361,100 @@
 
 
 <!-- FAQ Section -->
-<section class="mrgin_bottm bg-white py-3">
-  <div class="title-container pt-4">
-    <div class="line line-left"></div>
-    <span class="title_text">FREQUENTLY ASKED QUESTIONS</span>
-    <div class="line line-right"></div>
+<section>
+  <div class="title-container mb-3 mt-1 text-center text-md-start">
+    <h1 class="faq-title px-3 px-md-5 py-2 mx-auto mx-md-0">
+      FREQUENTLY ASKED QUESTIONS
+    </h1>
   </div>
-  <!-- <h2 class="text-center">FREQUENTLY ASKED QUESTIONS</h2> -->
-  <div class="container my-5">
-    <div class="accordion" id="faqAccordion">
 
-      <!-- FAQ Item 1 -->
-      <div class="accordion-item ps-3">
-        <h2 class="accordion-header" id="headingOne">
-          <button class="accordion-button collapsed accordion_head" [ngClass]="" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
-            How do preventive health check-ups help?
-          </button>
-        </h2>
-        <div id="collapseOne" class="accordion-collapse collapse padding_top" aria-labelledby="headingOne"
-          data-bs-parent="#faqAccordion">
-          <div class="accordion-body padding_top">
-            Preventive check-ups assist in early detection of diseases, risk assessment, and timely intervention,
-            helping reduce long-term complications and healthcare costs.
-          </div>
-        </div>
+  <div class="p-4 bg_blue pb-4">
+    <div *ngFor="let faq of faqs; let i = index" class="faq-item mb-3">
+      <div class="faq-header d-flex justify-content-between align-items-center px-3 py-3" (click)="toggleFaq(i)"
+        [ngClass]="{ 'opened': faq.expanded }" tabindex="0" role="button" [attr.aria-expanded]="faq.expanded">
+        <span class="faq-question fw-semibold">
+          {{ faq.question }}
+        </span>
+        <img [src]="faq.expanded ? 'assets/icons/minus.svg' : 'assets/icons/plus.svg'" alt="Toggle"
+          class="toggle-icon" />
       </div>
-
-      <!-- FAQ Item 2 -->
-      <div class="accordion-item ps-3">
-        <h2 class="accordion-header" id="headingTwo">
-          <button class="accordion-button collapsed accordion_head" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-            Are emergency services available 24/7 in Omni Hospitals?
-          </button>
-        </h2>
-        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
-          data-bs-parent="#faqAccordion">
-          <div class="accordion-body padding_top">
-            Yes, we are equipped with round-the-clock emergency services, including trauma care, intensive care units,
-            and emergency surgeries.
-          </div>
-        </div>
-      </div>
-
-      <!-- FAQ Item 3 -->
-      <div class="accordion-item ps-3">
-        <h2 class="accordion-header" id="headingThree">
-          <button class="accordion-button collapsed accordion_head" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-            How to Find the Best Hospital in Hyderabad?
-          </button>
-        </h2>
-        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
-          data-bs-parent="#faqAccordion">
-          <div class="accordion-body padding_top">
-            To find the best hospital in Hyderabad, consider factors like medical specialties offered, reputation of
-            doctors, quality certifications (e.g., NABH), emergency response time, and patient feedback. A
-            multispecialty hospital offering round-the-clock services is often a preferred choice.
-          </div>
-        </div>
-      </div>
-
-      <!-- FAQ Item 4 -->
-      <div class="accordion-item ps-3">
-        <h2 class="accordion-header" id="headingFour">
-          <button class="accordion-button collapsed accordion_head" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-            How to Know If a Hospital Visit Is Necessary?
-          </button>
-        </h2>
-        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
-          data-bs-parent="#faqAccordion">
-          <div class="accordion-body padding_top">
-            A hospital visit is necessary when symptoms are sudden, severe, or unmanageable at home. Warning signs
-            include high or persistent fever, difficulty breathing, chest pain, loss of consciousness, severe abdominal
-            pain, sudden weakness or numbness, uncontrolled bleeding, or injuries from falls or accidents.
-          </div>
+      <div class="faq-body px-3 pb-3" *ngIf="faq.expanded">
+        <div class="faq-answer" *ngIf="faq.answer">
+          {{ faq.answer }}
         </div>
       </div>
     </div>
   </div>
 </section>
+
+<div class="py-5" style="background-color: #f8fcff;">
+  <!-- Awards Section -->
+  <div class="text-center mb-5">
+    <h4 class="text-uppercase fw-bold text-white d-inline-block px-4 py-2 rounded-pill"
+      style="font-size:25px; font-family: 'roboto'; color: #ffff; font-weight: 500; background-color: #008FD5;">Awards
+    </h4>
+    <div class="row justify-content-center align-items-center mt-4 g-4">
+      <div class="col-6 col-sm-4 col-md-2 text-center" *ngFor="let award of awards">
+        <img [src]="award.img" alt="Award" class="img-fluid" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="row align-items-center text-center" *ngIf="false">
+    <div class="col-12">
+      <h5 class="fw-bold mb-3">Have Questions Or Need Assistance?</h5>
+    </div>
+    <div class="col-md-10 col-lg-8">
+      <div class="row g-3">
+        <!-- Footer Text -->
+        <div class="text-center fw-bold fs-4 col-md-3">
+          WE'RE HERE FOR <br />YOU, ANYTIME!
+        </div>
+        <div class="col-md-3">
+          <input type="text" class="form-control" placeholder="Name*" />
+        </div>
+        <div class="col-md-3">
+          <input type="text" class="form-control" placeholder="Phone Number*" />
+        </div>
+        <div class="col-md-3">
+          <input type="email" class="form-control" placeholder="Email" />
+        </div>
+        <div class="col-12 mt-3">
+          <button class="btn btn-primary px-5">Submit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- contact-form.component.html -->
+  <div class="bg-light py-5 px-3 px-md-5">
+    <div class="row align-items-center">
+      <h5 class="fw-bold mb-3 text-center">Have Questions Or Need Assistance?</h5>
+      <!-- Left Text -->
+      <div class="col-md-2">
+        <h2 class="fw-bold lh-sm m-0 fs-4">WE'RE HERE FOR<br>YOU, ANYTIME!</h2>
+      </div>
+
+      <!-- Form Section -->
+      <div class="col-md-10">
+        <form class="d-flex flex-nowrap justify-content-start gap-5 flex-wrap flex-md-nowrap">
+          <input type="text" class="form-control" placeholder="Name*"
+            style="width: 300px; height: 42px; border: 1px solid #0B99CE;">
+          <input type="text" class="form-control" placeholder="Phone Number*"
+            style="width: 300px; height: 42px; border: 1px solid #0B99CE;">
+          <input type="email" class="form-control" placeholder="Email"
+            style="width: 300px; height: 42px; border: 1px solid #0B99CE;">
+        </form>
+        <button type="submit" class="btn px-5 py-1 text-center mt-3"
+          style="white-space: nowrap; background-color: #0291D5; color: white;">Submit</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
 
 
 <div class="modal fade" id="locationModal" tabindex="-1" aria-labelledby="locationModalLabel" aria-hidden="true"
