@@ -1615,6 +1615,8 @@ a {
 
 .bg_blue {
   background-color: #ebf1f4;
+  /* padding-top: 80px !important; */
+  padding-bottom: 40px !important;
 }
 
 .faq_bt {
@@ -1667,6 +1669,7 @@ a {
 .min-w-150px {
   min-width: 150px;
 }
+
 .faq-title {
   font-size: 22px;
   font-family: 'Roboto', sans-serif;

@@ -166,7 +166,7 @@
               <div class="inner-box d-flex align-items-center gap-2">
                 <img [src]="item.img" [alt]="item.title" width="80" height="80">
                 <div class="text-start">
-                  <h5 class="mb-0 fw-bold text-primary">{{ item.value }}</h5>
+                  <h5 class="mb-0 fw-bold" style="color: #008FD5; font-weight: 500;">{{ item.value }}</h5>
                   <small class="text-dark fw-medium">{{ item.title }}</small>
                 </div>
               </div>
@@ -354,13 +354,12 @@
 
 <!-- FAQ Section -->
 <section>
-  <div class="title-container mb-3 mt-1 text-center text-md-start">
+  <div class="p-4 bg_blue">
+      <div class="title-container mb-3 mt-1 text-center text-md-start">
     <h1 class="faq-title px-3 px-md-5 py-2 mx-auto mx-md-0">
       FREQUENTLY ASKED QUESTIONS
     </h1>
   </div>
-
-  <div class="p-4 bg_blue pb-4">
     <div *ngFor="let faq of faqs; let i = index" class="faq-item mb-3">
       <div class="faq-header d-flex justify-content-between align-items-center px-3 py-3" (click)="toggleFaq(i)"
         [ngClass]="{ 'opened': faq.expanded }" tabindex="0" role="button" [attr.aria-expanded]="faq.expanded">
