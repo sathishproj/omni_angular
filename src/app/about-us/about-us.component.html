@@ -1,9 +1,8 @@
-<app-header></app-header>
+<!-- <app-header></app-header>
 <section style="background-color: #f2f9fd;">
   <section class="">
     <div class="container py-4">
       <div class="row">
-        <!-- ========== LEFT SIDE NAVIGATION ========== -->
         <div class="col-12 col-md-3 col-lg-2 mb-4">
           <div class="side-nav p-0">
             <ul class="nav flex-column">
@@ -16,13 +15,9 @@
             </ul>
           </div>
         </div>
-        <!-- ========== RIGHT CONTENT AREA ========== -->
         <div class="col-12 col-md-9 col-lg-10">
           <div class="section_container">
 
-            <!-- =========================
-           ABOUT OMNI HOSPITALS
-           ========================= -->
             <div *ngIf="activeSection === 'aboutOmni'">
               <div class="section-container mb-4">
                 <div class="row d-flex  justify-content-center">
@@ -52,10 +47,8 @@
                 </div>
               </div>
               <div class="gradient-border mb-4"></div>
-              <!-- Our Charman Message -->
               <div class="section-container d-flex flex-column align-items-center text-center w-100">
                 <div class="row d-flex justify-content-center">
-                  <!-- Text -->
                   <div class="col-12 col-md-9 mission_txt">
                     <h2 class="section-title">Our Charman Message</h2>
                     <p class="section-text">
@@ -85,13 +78,11 @@
                       software like Aldus PageMaker including versions of Lorem Ipsum.
                     </p>
                   </div>
-                  <!-- Image -->
                   <div class="col-12 col-md-3 text-center mb-3 mb-md-0">
                     <img src="assets/about_us/our_chairman.svg" class="img-fluid" alt="Mission Image" />
                   </div>
                 </div>
               </div>
-              <!-- OUR CEO MESSAGE -->
               <div class="section-container mb-4">
                 <div class="row d-flex  justify-content-center">
                   <div class="col-12 col-md-3 mb-3 mb-md-0">
@@ -129,16 +120,10 @@
                 </div>
               </div>
             </div>
-
-
-            <!-- =========================
-           OUR CHAIRMAN
-           ========================= -->
             <div *ngIf="activeSection === 'ourChairman'">
               <div class="section-container">
 
                 <div class="row align-items-start">
-                  <!-- Image -->
                   <div class="col-12 col-md-3 text-center mb-3 mb-md-0">
                     <img src="assets/images/our_chairman.png" class="img-fluid" alt="Chairman" />
                     <div class="d-flex flex-column pt-3">
@@ -146,7 +131,6 @@
                       <small class="chairman_role">Chairman & Managing Director Incor Group</small>
                     </div>
                   </div>
-                  <!-- Text -->
                   <div class="col-12 col-md-9">
                     <h2 class="section-title">OUR CHAIRMAN</h2>
                     <p class="section-text">
@@ -170,9 +154,6 @@
               </div>
             </div>
 
-            <!-- =========================
-           BOARD MEMBERS
-           ========================= -->
             <div *ngIf="activeSection === 'boardMembers'">
               <div class="section-container d-flex flex-column align-items-center text-center w-100">
                 <div class="d-flex align-items-center justify-content-center my-4 w-100">
@@ -180,7 +161,6 @@
                   <h2 class="section-title mx-3" style="color:#000000 !important">BOARD MEMBERS</h2>
                   <div class="flex-grow-1 blue_line mb-3"></div>
                 </div>
-                <!-- <h2 class="section-title">BOARD MEMBERS</h2> -->
                 <div class="row d-flex justify-content-center gap-5 padding_none ">
                   <div class="col-12 col-sm-6 col-md-4 mb-4 board_container" *ngFor="let member of boardMembers"
                     (click)="openProfileModal(member)">
@@ -194,9 +174,6 @@
               </div>
             </div>
 
-            <!-- =========================
-           LEADERSHIP TEAM
-           ========================= -->
             <div *ngIf="activeSection === 'leadershipTeam'">
               <div class="section-container d-flex flex-column align-items-center text-center w-100">
                 <div class="d-flex align-items-center justify-content-center my-4 w-100">
@@ -224,18 +201,13 @@
               </div>
             </div>
 
-            <!-- =========================
-           ABOUT INCOR
-           ========================= -->
             <div *ngIf="activeSection === 'aboutIncor'">
               <div class="section-container">
                 <h2 class="section-title">ABOUT INCOR HOSPITALS</h2>
                 <div class="row align-items-center">
-                  <!-- Image -->
                   <div class="col-12 col-md-3 text-center mb-3 mb-md-0">
                     <img src="assets/incor.jpg" class="img-fluid" alt="INCOR Hospitals" />
                   </div>
-                  <!-- Text -->
                   <div class="col-12 col-md-9">
                     <p class="section-text">
                       Lorem ipsum is simply dummy text of the printing and typesetting
@@ -246,18 +218,13 @@
               </div>
             </div>
 
-            <!-- =========================
-           BEYOND BUSINESS
-           ========================= -->
             <div *ngIf="activeSection === 'beyondBusiness'">
               <div class="section-container">
                 <h2 class="section-title">BEYOND BUSINESS</h2>
                 <div class="row align-items-center">
-                  <!-- Image -->
                   <div class="col-12 col-md-3 text-center mb-3 mb-md-0">
                     <img src="assets/beyond.jpg" class="img-fluid" alt="Beyond Business" />
                   </div>
-                  <!-- Text -->
                   <div class="col-12 col-md-9">
                     <p class="section-text">
                       Lorem ipsum is simply dummy text of the printing and typesetting
@@ -303,7 +270,6 @@
     </div>
   </section>
   <section class="pb-3 px-0" *ngIf="activeSection === 'aboutOmni'">
-    <!-- Mobile Tabs -->
     <ul class="nav d-md-none tabs_scroll border-none" id="mobileTab" role="tablist">
       <li class="nav-item" role="presentation">
         <button class="nav-link active" id="vision-tab" data-bs-toggle="tab" data-bs-target="#vision" type="button"
@@ -337,7 +303,6 @@
       </li>
     </ul>
 
-    <!-- Tab Content for Mobile -->
     <div class="tab-content d-md-none p-3 bg_gray" id="mobileTabContent">
       <div class="tab-pane fade show active" id="vision" role="tabpanel" aria-labelledby="vision-tab">
         <p class="vision_fz">To build a healthcare institution that provides the best-in-class treatment at the most
@@ -362,7 +327,6 @@
       </div>
     </div>
 
-    <!-- Desktop Layout -->
     <div class="d-none d-md-flex flex-column " style="background-color: #f2f9fd;">
       <div class="d-flex mb-2 bg_gray">
         <div
@@ -418,4 +382,182 @@
   </section>
 </section>
 
-<app-footer></app-footer>
+<app-footer></app-footer> -->
+
+
+
+<app-header></app-header>
+
+<div class="container-fluid my-5">
+  <div class="row g-4 align-items-start bg-white p-4 rounded-4 shadow-sm ms-lg-5">
+    <div class="col-lg-5">
+      <img src="https://images.pexels.com/photos/1133957/pexels-photo-1133957.jpeg" alt="Growth Over The Years"
+        class="rounded-3" width="" height="400">
+    </div>
+    <div class="col-lg-7">
+      <div class="bg-white p-3">
+        <h5 class="badge bg_primary text-white py-2 px-3 rounded-pill mb-3" style="font-size: 22px;">
+          About OMNI Hospitals
+        </h5>
+        <p style="text-align: justify; font-size: 18px;">
+          Omni Hospitals is a multi-specialty healthcare provider aimed at delivering the best patient care and
+          innovative medical solutions. Omni Hospitals is a unit of Incor Group. Omni began its journey in 2010 at
+          Kothapet. Over the last 15 years, it expanded its wings into 6 branches across 2 states, Telangana & Andhra
+          Pradesh. In Hyderabad, we have branches in Kothapet, Kukatpally, and Nampally. In Andhra Pradesh, Kurnool and
+          Vizag. It also offers Women & Childcare services through Giggles, which is located in Kukatpally & Vizag. Omni
+          Hospitals is a leading multi-super specialty healthcare provider with world-class medical services across a
+          wide range of specialties. Omni Hospitals has a team of 500 doctors and more than 1,000-bed capacity with
+          2000+ employees to provide exceptional care and support to patients.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid my-5">
+  <div class="row g-4 align-items-center p-4 rounded-4">
+    <div class="col-lg-7">
+      <div class="container my-4">
+        <div class="mb-3 d-flex align-items-center gap-3 flex-wrap">
+          <span *ngFor="let chr of about_chairman; index as i" class="badge px-3 py-2 rounded-pill" [ngClass]="{
+            'bg_primary text-white': selectedIndex === i,
+            'bg-light text-dark border': selectedIndex !== i
+          }" style="cursor: pointer; font-size: 22px;" (click)="selectChairman(i)">
+            {{ chr.title }}
+          </span>
+        </div>
+
+        <div *ngIf="selectedIndex === 0">
+          <p class="mb-2" style="text-align: justify; font-size: 18px;">
+            Welcome to Omni Hospitals, where our dedication to patient care, innovation, and excellence defines our
+            mission. At Omni, we believe that healthcare is a partnership built on trust, compassion, and quality, and
+            we are honored to serve our communities with these guiding principles.
+          </p>
+          <p class="mb-2" style="text-align: justify; font-size: 18px;">
+            Throughout our journey, we have focused on delivering healthcare that not only meets but exceeds
+            expectations, adapting to the evolving needs of our patients. With specialized services ranging from
+            comprehensive maternal and pediatric care at Giggles to advanced medical and surgical treatments, our
+            facilities are designed to provide comprehensive, world-class care for individuals and families at every
+            stage of life. Our team of skilled professionals and state-of-the-art infrastructure ensure a seamless,
+            supportive experience from consultation to recovery.
+          </p>
+          <p class="mb-2" style="text-align: justify; font-size: 18px;">
+            Thank you for choosing Omni Hospitals as your trusted healthcare provider. We are here to serve you and your
+            loved ones with a commitment to excellence, every step of the way.
+          </p>
+        </div>
+
+        <div *ngIf="selectedIndex === 1">
+          <p class="mb-2" style="text-align: justify; font-size: 18px;">
+            Mr. Surya is a seasoned entrepreneur with over 20 years of experience spanning healthcare, IT, real estate,
+            insurance, and entertainment. His career reflects a commitment to innovation and excellence across
+            industries. In the early 2000s, Mr. Surya co-founded Harej Solutions, a trailblazer in mobile gaming
+            software, which was acquired by JAMDAT Mobile (USA) in 2004. His background in engineering, with a BE from
+            JMIT, Kuvempu University in Karnataka, underpins his passion for leveraging technology and operational
+            expertise to drive impactful ventures.
+          </p>
+          <p class="" style="text-align: justify; font-size: 18px;">
+            With Omni Hospitals, Mr. Surya has focused on building a healthcare network known for its patient-centered
+            approach, cutting-edge technology, and commitment to making quality healthcare accessible to communities.
+            His leadership continues to inspire a culture of innovation and dedication to healthcare excellence.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-5 text-center text-lg-start d-flex flex-column align-items-end align-items-lg-end">
+      <div class="position-relative d-inline-block" style="max-width: 280px;">
+        <img src="assets/about_us/suryanarayana_chairman.svg" alt="Chairman"
+          class="img-fluid rounded-circle border border-3" style="z-index: 2; position: relative; width: 100%;" />
+
+        <img src="assets/about_us/right_circle_chairman.svg" alt="Circle Background"
+          class="position-absolute top-50 start-50 translate-middle" style="width: 80%; z-index: 1;" />
+      </div>
+
+      <h6 class="mt-4 mb-1 fw-semibold" style="color: #6ABD45; font-size: 18px;">
+        Suryanarayana Reddy Pulagam
+      </h6>
+
+      <p class="text-muted mb-0" style="font-size: 14px;">
+        Chairman & Managing Director Incor Group
+      </p>
+    </div>
+  </div>
+  <img class="mb-5" src="assets/about_us/rectangle.jpg" alt="">
+  <div class="row my-5">
+    <div class="col-lg-4">
+      <div class="position-relative d-inline-block" style="max-width: 280px;">
+        <img src="assets/about_us/ceo.png" alt="CEO" class="img-fluid rounded-circle border border-3"
+          style="z-index: 2; position: relative; width: 100%;" />
+        <img src="assets/about_us/left_circle.svg" alt="Circle Background"
+          class="position-absolute top-50 start-50 translate-middle" style="width: 80%; z-index: 1;" />
+      </div>
+    </div>
+    <div class="col-lg-8 text-lg-start d-flex flex-column align-items-start">
+      <p class="mb-2" style="text-align: justify; font-size: 18px;">
+        Dr. Durgesh Shiva is a seasoned healthcare professional with over 20 years of vast experience in spanning
+        operations, strategic planning, and business growth in leading healthcare institutions. An alumnus of Santosh
+        Medical College Delhi, he furthered his expertise in an healthcare and management at the Symbiosis Institute of
+        Management Studies Pune and IHMR Jaipur.
+      </p>
+      <p class="mb-2" style="text-align: justify; font-size: 18px;">
+        Before joining Omni Hospitals, Dr. Durgesh Shiva held the Senior leadership roles at Medicover Hospitals
+        Hyderabad, where he served as Director for Telangana and Karnataka state operations. He also held the key
+        positions at Krishna Shalby Hospital, BAPS Group of Hospitals and Sahyadri Ram Krishna Hospital. His expertise
+        in profit and loss management, consultant recruitment and operational excellence has positioned him as a trusted
+        leader in the healthcare sector, dedicated to improve the patient outcomes and expanding an access to the
+        quality care.
+      </p>
+    </div>
+  </div>
+
+  <div class="container-fluid my-5">
+    <div class="owl-carousel owl-theme px-3 py-4" style="background-color: #008FD5;" #boardCarousel>
+      <div class="item" *ngFor="let member of boardMembers">
+        <div class="card text-center shadow-sm border-0 overflow-hidden rounded-4 team-card">
+          <img [src]="member.image" class="img-fluid team-img" alt="{{ member.name }}">
+          <div class="card-body py-3">
+            <h5 class="text-primary fw-semibold mb-1">{{ member.name }}</h5>
+            <span class="text-muted">(Medical Director)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid py-5" style="background-color: #F7FBFD;">
+    <div class="row g-4">
+      <!-- Column 1: Title + Description -->
+      <div class="col-lg-4 d-flex flex-column align-items-center">
+        <h2 class="fw-bold text-primary mb-3">
+          Delivering Compassionate Care <br> with Clinical Excellence
+        </h2>
+        <p class="text-secondary ms-lg-5">
+          At OMNI Hospitals, we go beyond treatment, we ensure every patient receives the highest standard of care
+          backed by advanced technology and expert professionals. Our commitment to transparency, quality, and safety
+          makes us a preferred healthcare partner across Andhra Pradesh and Telangana.
+        </p>
+      </div>
+
+      <!-- Column 2: Bullet Points -->
+      <div class="col-lg-4 d-flex flex-column align-items-center">
+        <ul class="list-unstyled text-dark lh-lg mb-0">
+          <li>• Infection free environment</li>
+          <li>• Qualified nursing staff</li>
+          <li>• Cutting-edge technology</li>
+          <li>• Transparent billing</li>
+          <li>• State-of-the-art infrastructure</li>
+          <li>• Highly experienced doctors</li>
+          <li>• Trained emergency management team</li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Image -->
+      <div class="col-lg-4 text-center">
+        <img src="assets/about_us/delivering_compassionate_care.svg" alt="Compassionate Care" class="img-fluid" style="max-width: 90%;">
+      </div>
+    </div>
+  </div>
+
+
+  <app-footer></app-footer>

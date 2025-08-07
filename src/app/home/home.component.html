@@ -166,7 +166,7 @@
               <div class="inner-box d-flex align-items-center gap-2">
                 <img [src]="item.img" [alt]="item.title" width="80" height="80">
                 <div class="text-start">
-                  <h5 class="mb-0 fw-bold" style="color: #008FD5; font-weight: 500;">{{ item.value }}</h5>
+                  <h5 class="mb-0 fw-bold text-primary">{{ item.value }}</h5>
                   <small class="text-dark fw-medium">{{ item.title }}</small>
                 </div>
               </div>
@@ -278,10 +278,10 @@
               <div class="col-md-8  d-flex flex-column align-items-start p-3 position-relative">
                 <img class="position-absolute" style="width:29px;height:26px;right:0px;top:2px"
                   src="assets/images/quote.svg" alt="">
-                <div class="d-flex flex-column">
-                  <h5 class="p-0 m-0 ms-2 ps-4" style="font-size: 15px;">{{ testimonial.name }}</h5>
-                  <p class="m-0 py-2 ps-4" style="font-size: 12px; color: #828282;">{{ testimonial.text }}</p>
-                  <p class="m-0 ps-4" style="font-size: 12px; color: #000;">{{ testimonial.date }}</p>
+                <div class="d-flex flex-column ps-3">
+                  <h5 class="p-0 m-0" style="font-size: 15px;">{{ testimonial.name }}</h5>
+                  <p class="m-0 py-2" style="font-size: 12px; color: #828282;">{{ testimonial.text }}</p>
+                  <p class="m-0" style="font-size: 12px; color: #000;">{{ testimonial.date }}</p>
                 </div>
               </div>
             </div>
@@ -325,25 +325,23 @@
 
     <!-- Owl Carousel -->
     <div class="owl-carousel" #blogCarousel>
-      <div *ngFor="let blog of blogs; let idx = index" class="blog-item card">
+      <div *ngFor="let blog of blogs; let idx = index" class="blog-item card p-2">
         <!-- Image Section (Top) -->
-        <div class="p-2">
-          <img [src]="blog.image" class="blog-image img_rounded" alt="Blog Image">
-        </div>
+        <img [src]="blog.image" class="blog-image img_rounded" alt="Blog Image">
         <!-- Description Section (Bottom) -->
-        <div class="blog-content">
-          <h5 class="blog-title">{{ blog.title }}</h5>
-          <p class="blog-text">{{ blog.description }}</p>
+        <div class="blog-content pt-3 gap-1 d-flex flex-column">
+          <h5 class="blog-title p-0 m-0">{{ blog.title }}</h5>
+          <p class="blog-text p-0 m-0">{{ blog.description }}</p>
           <p class="blog-date p-0 m-0">{{ blog.date }}</p>
-          <a class="blog-read-more p-0 m-0 px-3 py-1 mb-2" (click)="goToBlogDetails(blog['title'])"
-            style="color: #ffff !important; font-size: 10px; font-weight: 500; font-family: 'roboto'; background-color: #008FD5; border-radius: 25px;"><span>Read
-              More</span></a>
+          <a class="blog-read-more m-0 px-3 py-1" (click)="goToBlogDetails(blog['title'])"
+            style="width: fit-content;color: #ffff !important; font-size: 10px; font-weight: 500; font-family: 'roboto'; background-color: #008FD5; border-radius: 25px;"><span>Read
+              More >></span></a>
         </div>
       </div>
     </div>
 
     <!-- Pagination Dots -->
-    <div class="d-flex justify-content-center mt-3">
+    <div class="d-flex justify-content-center my-3">
       <span *ngFor="let blog of blogs; let idx = index" (click)="goToBlogSlide(idx)" class="blog-dot"
         [class.active]="idx === currentBlogIndex"></span>
     </div>
@@ -354,13 +352,16 @@
 
 <!-- FAQ Section -->
 <section>
-  <div class="p-4 bg_blue">
-      <div class="title-container mb-3 mt-1 text-center text-md-start">
-    <h1 class="faq-title px-3 px-md-5 py-2 mx-auto mx-md-0">
-      FREQUENTLY ASKED QUESTIONS
-    </h1>
-  </div>
-    <div *ngFor="let faq of faqs; let i = index" class="faq-item mb-3">
+  <div class="p-4 bg_blue position-relative mt-4">
+    <div class="title-container">
+      <div class=" mb-3 mt-1 text-center text-md-start position-absolute top_32">
+        <h1 class="faq-title px-3 px-md-5 py-2 mx-auto mx-md-0">
+          FREQUENTLY ASKED QUESTIONS
+        </h1>
+      </div>
+
+    </div>
+    <div *ngFor="let faq of faqs; let i = index" class="faq-item mb-3" [ngClass]="{'mt-4':i ==0}">
       <div class="faq-header d-flex justify-content-between align-items-center px-3 py-3" (click)="toggleFaq(i)"
         [ngClass]="{ 'opened': faq.expanded }" tabindex="0" role="button" [attr.aria-expanded]="faq.expanded">
         <span class="faq-question fw-semibold">
@@ -380,7 +381,7 @@
 
 <div class="py-5" style="background-color: #f8fcff;">
   <!-- Awards Section -->
-  <div class="text-center mb-5">
+  <div class="text-center">
     <h4 class="text-uppercase fw-bold text-white d-inline-block px-4 py-2 rounded-pill"
       style="font-size:25px; font-family: 'roboto'; color: #ffff; font-weight: 500; background-color: #008FD5;">Awards
     </h4>
@@ -391,54 +392,58 @@
     </div>
   </div>
 
-  <!-- Contact Section -->
-  <div class="row align-items-center text-center" *ngIf="false">
-    <div class="col-12">
-      <h5 class="fw-bold mb-3">Have Questions Or Need Assistance?</h5>
-    </div>
-    <div class="col-md-10 col-lg-8">
-      <div class="row g-3">
-        <!-- Footer Text -->
-        <div class="text-center fw-bold fs-4 col-md-3">
-          WE'RE HERE FOR <br />YOU, ANYTIME!
-        </div>
-        <div class="col-md-3">
-          <input type="text" class="form-control" placeholder="Name*" />
-        </div>
-        <div class="col-md-3">
-          <input type="text" class="form-control" placeholder="Phone Number*" />
-        </div>
-        <div class="col-md-3">
-          <input type="email" class="form-control" placeholder="Email" />
-        </div>
-        <div class="col-12 mt-3">
-          <button class="btn btn-primary px-5">Submit</button>
-        </div>
-      </div>
-    </div>
-  </div>
+
 
   <!-- contact-form.component.html -->
-  <div class="bg-light py-5 px-3 px-md-5">
-    <div class="row align-items-center">
+  <div class="py-5 px-3 px-md-5">
+    <div class="row">
       <h5 class="fw-bold mb-3 text-center">Have Questions Or Need Assistance?</h5>
       <!-- Left Text -->
-      <div class="col-md-2">
-        <h2 class="fw-bold lh-sm m-0 fs-4">WE'RE HERE FOR<br>YOU, ANYTIME!</h2>
-      </div>
+      <!-- <div class="col-md-2 text-end"> -->
+        <h2 class=" col-md-2 fw-bold lh-sm m-0 fs-4">WE'RE HERE FOR YOU, ANYTIME!</h2>
+      <!-- </div> -->
 
       <!-- Form Section -->
       <div class="col-md-10">
-        <form class="d-flex flex-nowrap justify-content-start gap-5 flex-wrap flex-md-nowrap">
-          <input type="text" class="form-control" placeholder="Name*"
-            style="width: 300px; height: 42px; border: 1px solid #0B99CE;">
-          <input type="text" class="form-control" placeholder="Phone Number*"
-            style="width: 300px; height: 42px; border: 1px solid #0B99CE;">
-          <input type="email" class="form-control" placeholder="Email"
-            style="width: 300px; height: 42px; border: 1px solid #0B99CE;">
+        <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)"
+          class="d-flex flex-column gap-2 flex-wrap flex-md-nowrap">
+          <div class="d-flex w-100 gap-3">
+            <!-- Name Field -->
+             <div>
+            <input type="text" class="form-control" name="name" placeholder="Name*"
+              style="width: 300px; height: 42px; border: 1px solid #0B99CE;" [(ngModel)]="formData.name" required
+              #name="ngModel">
+            <div *ngIf="name.invalid && name.touched" class="text-danger mt-1">Name is required</div>
+          </div>
+
+          <!-- Phone Field -->
+          <div>
+            <input type="text" class="form-control" name="phone" placeholder="Phone Number*"
+              style="width: 300px; height: 42px; border: 1px solid #0B99CE;" [(ngModel)]="formData.phone" required
+              #phone="ngModel">
+            <div *ngIf="phone.invalid && phone.touched" class="text-danger mt-1">Phone number is required</div>
+          </div>
+
+          <!-- Email Field -->
+          <div>
+            <input type="email" class="form-control" name="email" placeholder="Email"
+              style="width: 300px; height: 42px; border: 1px solid #0B99CE;" [(ngModel)]="formData.email" email
+              #email="ngModel">
+            <div *ngIf="email.invalid && email.touched" class="text-danger mt-1">Enter a valid email</div>
+          </div>
+
+          </div>
+          
+
+          <!-- Submit button moved inside form -->
+          <div class="w-100">
+          <button type="submit" class="btn px-5 py-1 text-center mt-3"
+            style="white-space: nowrap; background-color: #0291D5; color: white;">Submit</button>
+          </div>
         </form>
-        <button type="submit" class="btn px-5 py-1 text-center mt-3"
-          style="white-space: nowrap; background-color: #0291D5; color: white;">Submit</button>
+
+        <!-- <button type="submit" class="btn px-5 py-1 text-center mt-3"
+          style="white-space: nowrap; background-color: #0291D5; color: white;">Submit</button> -->
       </div>
     </div>
   </div>
@@ -499,9 +504,12 @@
 
       <div class="form-container rounded">
         <form>
-          <div class="form-floating mb-3">
-            <input type="text" class="form-control" id="fullName" placeholder=" " required>
-            <label for="fullName" class="ps-0">Full Name</label>
+          <div class="d-flex flex-column">
+            <div class="form-floating mb-3">
+              <input type="text" class="form-control" id="fullName" placeholder=" " required>
+              <label for="fullName" class="ps-0">Full Name</label>
+            </div>
+<button type="submit" class="btn btn_outline_dark submit-btn">Submit</button>
           </div>
 
           <div class="form-floating mb-3">
@@ -537,7 +545,7 @@
           </div>
         </form>
       </div>
-      <button type="submit" class="btn btn_outline_dark submit-btn">Submit</button>
+      
     </div>
   </div>
 </div>

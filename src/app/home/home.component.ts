@@ -401,6 +401,12 @@ export class HomeComponent {
     },
   ];
   index = 0;
+
+  formData = {
+  name: '',
+  phone: '',
+  email: ''
+};
   constructor(private newsservice: NewsService, private http: HttpClient, private sanitizer: DomSanitizer, private router: Router, private renderer: Renderer2, private cdr: ChangeDetectorRef, private UsersService: UsersService) {
 
   }
@@ -882,4 +888,16 @@ export class HomeComponent {
     // If you want to allow multiple open at once, just toggle one:
     // this.faqs[index].expanded = !this.faqs[index].expanded;
   }
+
+  onSubmit(form: any) {
+  if (form.valid) {
+    console.log('Form Submitted:', this.formData);
+    // Perform your submit logic here
+  } else {
+    // Mark all controls as touched to show errors
+    Object.keys(form.controls).forEach(field => {
+      form.controls[field].markAsTouched();
+    });
+  }
+}
 }

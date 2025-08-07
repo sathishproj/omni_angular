@@ -662,10 +662,10 @@ h6 {
   padding-top: 0px !important;
 }
 
-.testimonial-card {
+/* .testimonial-card {
   flex: 0 0 33.33%;
   padding: 10px;
-}
+} */
 
 .card {
   height: 100%;
@@ -688,7 +688,7 @@ h6 {
 
 .testimonial-item {
   padding: 20px 15px;
-  max-width: 580px;
+  /* max-width: 580px; */
   height: 100%;
   border-radius: 15px;
   overflow: hidden;
@@ -715,6 +715,11 @@ h6 {
     flex: 0 0 100%;
     max-width: 100%;
   }
+  .blog-item {
+  /* height: 295px !important; */
+  border-radius: 1.8rem;
+  overflow: hidden;
+}
 }
 
 
@@ -772,20 +777,20 @@ h6 {
 }
 
 .blog-item {
-  height: 295px !important;
-  border-radius: 10px;
+  /* height: 295px !important; */
+  border-radius: 1.8rem;
   overflow: hidden;
 }
 
 .blog-image {
   height: 180px !important;
-  /* object-fit: cover; */
+  object-fit: cover;
 }
 
 .blog-content {
   padding: 10px 15px;
   background: #fff;
-  height: calc(289px - 180px);
+  /* height: calc(289px - 180px); */
 }
 
 .blog-title {
@@ -1615,8 +1620,6 @@ a {
 
 .bg_blue {
   background-color: #ebf1f4;
-  /* padding-top: 80px !important; */
-  padding-bottom: 40px !important;
 }
 
 .faq_bt {
@@ -1669,7 +1672,6 @@ a {
 .min-w-150px {
   min-width: 150px;
 }
-
 .faq-title {
   font-size: 22px;
   font-family: 'Roboto', sans-serif;
@@ -1687,4 +1689,7 @@ a {
   .faq-title {
     font-size: 30px;
   }
+}
+.top_32{
+  top: -32px;
 }
