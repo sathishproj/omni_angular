@@ -253,10 +253,7 @@
   height: 40px;
 }
 
-.bg_ltgreen {
-  background-color: #8CC63F;
-  border-top-right-radius: 70px;
-}
+
 
 .bg_blue {
   background-color: #008FD5;
@@ -280,20 +277,11 @@
   font-weight: 500;
 }
 
-.mobile_left_box {
-  width: 110px;
-}
 
-.mobile_eye_wh {
-  width: 30px;
-  height: 30px;
-}
 
-.tabs_scroll {
-  display: flex;
-  flex-wrap: nowrap;
-  overflow-x: scroll;
-}
+
+
+
 
 #mobileTab .nav-link.active .mobile_left_box {
   background-color: #008FD5 !important;
@@ -374,4 +362,96 @@ p {
 .card-body span {
   font-size: 14px;
   color: #666;
+}
+
+.tabs_scroll {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+}
+
+.bg_ltgreen {
+  background-color: #008FD5;
+  border-radius: 20px;
+}
+
+.mobile_left_box {
+  width: 110px;
+}
+
+.mobile_eye_wh {
+  width: 30px;
+  height: 30px;
+}
+
+.bg_gray {
+  background-color: #fafafa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.clinical_txt {
+  color: #0291D4;
+}
+
+#mobileTab .nav-link.active .mobile_left_box {
+  background-color: #008FD5 !important;
+}
+
+.team_select {
+  background-color: #D9D9D9;
+}
+
+.profile-img-wrapper {
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.profile-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.text_success {
+  color: #8FC64E;
+  font-size: 28px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: semibold;
+
+}
+
+.dep_text {
+  color: #008FD5;
+  font-family: 'Lato', sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+.profile-img-container {
+  width: 230px;
+  height: 230px;
+  position: relative;
+}
+
+.half-circle-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 230px;
+  height: 230px;
+  z-index: 1;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: 2;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
 }

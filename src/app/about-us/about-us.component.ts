@@ -11,6 +11,7 @@ export class AboutUsComponent {
   @ViewChild('boardCarousel', { static: false }) boardCarousel!: ElementRef;
 
   selectedIndex: number = 0;
+  selected_team = 1;
   about_chairman = [
     {
       id: 1, title: 'Chairman Message',
@@ -89,7 +90,34 @@ export class AboutUsComponent {
     { name: 'Dr Raghava Dutt M', image: 'assets/about_us/dr_raghava_dutt_mulukutla.jpg', label: 'Medical Director' },
     { name: 'Dr Udai Prakash', image: 'assets/about_us/dr_udai_prakash.jpg', label: 'Medical Director' }
   ];
-
+  managementteam = [
+    {
+      id: 1, label: 'Board Members'
+    },
+    {
+      id: 2, label: 'Leadership Team'
+    }
+  ]
+  leadershipTeam = [
+    {
+      name: 'Dr. Durgesh Shiva',
+      designation: 'Group Chief Executive Officer',
+      img: 'assets/about_us/ceo.png',
+      description: `Dr. Durgesh Shiva is a seasoned healthcare professional with over 20 years of vast experience in spanning operations, strategic planning, and business growth in leading healthcare institutions. His expertise in profit and loss management, consultant recruitment and operational excellence has positioned him as a trusted leader in the healthcare sector, dedicated to improving patient outcomes and expanding access to quality care.`
+    },
+    {
+      name: 'Dr. Aloke Chandra Mullick',
+      designation: 'Group Chief Growth Officer',
+      img: 'assets/about_us/ceo.png',
+      description: `Dr. Aloke Chandra is a seasoned healthcare leader with global experience. Dr. Aloke Mullick drives strategic growth and transformation at Omni Hospitals. Passionate about healthcare technology, he founded India’s first standalone EHR company and advises several HealthTech firms. A frequent international speaker and certified Heartfulness Meditation Trainer, he brings clarity, purpose, and innovation to everything he does.`
+    },
+    {
+      name: 'Ankit Shah',
+      designation: 'Group Chief Financial Officer',
+      img: 'assets/about_us/ceo.png',
+      description: `Mr. Shah is an accomplished finance and strategy leader with over 20 years of experience across healthcare, life sciences, biotech, and infrastructure. His expertise includes risk management, investment planning, and strategic business development. He has held leadership roles at Alexandria Real Estate Equities Inc. and Ernst & Young. A Chartered Accountant (ICAI), Mr. Shah leads Omni’s financial strategy and governance.`
+    }
+  ];
   ngAfterViewInit(): void {
     setTimeout(() => this.initBoardCarousel(), 0);
   }
@@ -122,6 +150,16 @@ export class AboutUsComponent {
     this.selectedIndex = index
   }
 
+  selectedTeam(index: number) {
+    this.selected_team = index
+    console.log(this.selected_team,'selected_team...');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  goBack() {
+    this.selected_team = 1
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 }
 
 
